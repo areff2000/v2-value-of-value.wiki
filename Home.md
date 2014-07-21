@@ -7,7 +7,7 @@ Chapters
 
 What is value?<br>
 The History of Value<br>
-The Value of Value
+The Value of Value<br>
 Value Management<br>
 Value Leadership<br>
 Hard Cases<br>
