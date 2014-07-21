@@ -9,8 +9,8 @@ Chapters
 What is value?<br>
 The History of Value<br>
 The Value of Value<br>
-Value Management<br>
-Value Leadership<br>
+The impact of value: Value Management<br>
+The impact of value: Value Leadership<br>
 Hard Cases<br>
 Value in Practice<br>
 - Lean filmmaking: the value of agile filmmaking [@kylieeddy](http://www.twitter.com/kylieeddy)
