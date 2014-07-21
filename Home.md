@@ -12,7 +12,9 @@ Value Management<br>
 Value Leadership<br>
 Hard Cases<br>
 Value in Practice<br>
-- Lean filmmaking
-- Layer'd
-- [Hazel Dooney](http://www.hazeldooney.com), artist
-- Value of Research Data (ANDS)
+- Lean filmmaking: the value of quick and dirty filmmaking @kylieeddy
+- Layer'd: the value of lean fashion
+- [Hazel Dooney](http://www.hazeldooney.com) the value of artist as art
+- ANDS: the Value of Research Data 
+- Apple: the value of denting the universe
+- Nemo: the value of street art
