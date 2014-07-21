@@ -12,7 +12,7 @@ Value Management<br>
 Value Leadership<br>
 Hard Cases<br>
 Value in Practice<br>
-- Lean filmmaking: the value of quick and dirty filmmaking @kylieeddy
+- Lean filmmaking: the value of agile filmmaking @kylieeddy
 - Layer'd: the value of lean fashion
 - [Hazel Dooney](http://www.hazeldooney.com) the value of artist as art
 - ANDS: the Value of Research Data 
