@@ -1,7 +1,7 @@
 Welcome to the V2: The Value of Value wiki!
 
-This work is based on Ferrers(2013) PhD: 
-Title: [A consumer value theory of innovation](http://dx.doi.org/10.6084/m9.figshare.680002)
+This work is based on Ferrers(2013) PhD: <br>
+Title: [A consumer value theory of innovation](http://dx.doi.org/10.6084/m9.figshare.680002)<br>
 Who: areff2000 is Richard Ferrers, who blogs about value at [Value Management: Innovation 2.0](http://www.valman.blogspot.com).
 
 Chapters
