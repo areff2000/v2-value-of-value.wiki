@@ -17,6 +17,7 @@ Who: areff2000 is Richard Ferrers, who blogs about value at [Value Management: I
 
 ### What is value? Why is value important?<br>
 - an audience. Tabitha, the management consultant who wants to know about value.
+- compare value to profit, GDP, productivity, cost/benefit, risk/return.
 
 ### The History of Value
 - Aristotle, Adam Smith, Ricardo, Marx, Schumpeter, Porter, Kim and Mauborgne, Vargo and Lusch (co-creation)
@@ -27,12 +28,14 @@ The impact of value: Value Management<br>
 The impact of value: Value Leadership<br>
 
 ### Hard Cases<br>
+This is where you can put examples of things which don't fit (easily) with value.
+For instance, 
 
 ### Value in Practice<br>
 - Lean filmmaking: the value of agile filmmaking [@kylieeddy](http://www.twitter.com/kylieeddy)
-- Layer'd: the value of lean fashion
-- Happy Wife: Happy Life. The value of a partner.
-- NBN: the value of national infrastructure.
+- Layer'd: the value of lean fashion. 
+- Happy Wife: Happy Life. The value of a partner. With Edwina Exton.
+- NBN: the value of national infrastructure. FTTP vs FTTN.
 - ATO Innovation analysis; the value of seeing the future in the past.
 - Trump vs Obama; the first State of the Union speeches. What do they value?
 - [Hazel Dooney](http://www.hazeldooney.com) the value of artist as art
