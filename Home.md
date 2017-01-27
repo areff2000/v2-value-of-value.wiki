@@ -29,7 +29,7 @@ The impact of value: Value Leadership<br>
 
 ### Hard Cases<br>
 This is where you can put examples of things which don't fit (easily) with value.
-For instance, 
+For instance, notes from iphone. 
 
 ### Value in Practice<br>
 - Lean filmmaking: the value of agile filmmaking [@kylieeddy](http://www.twitter.com/kylieeddy)
