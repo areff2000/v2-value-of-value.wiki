@@ -1,7 +1,7 @@
 # Welcome to the V2: The Value of Value wiki!
 
 This work is based on Ferrers(2013) PhD: <br>
-Title: [A consumer value theory of innovation](http://dx.doi.org/10.6084/m9.figshare.680002)<br>
+**Title**: [A consumer value theory of innovation](http://dx.doi.org/10.6084/m9.figshare.680002)<br>
 Who: areff2000 is Richard Ferrers, who blogs about value at [Value Management: Innovation 2.0](http://www.valman.blogspot.com).<br>
 ## Action: 
 1. Define audience value/need/demand<br>
@@ -9,21 +9,25 @@ Who: areff2000 is Richard Ferrers, who blogs about value at [Value Management: I
 3. Present to publisher - Timetable<br>
 
 ## Format
-1. 1. The plan text. 75 pages. The Little Book of Value. First Draft eBook in 2017. For sale $10 on Amazon.
-1. 2. The iBook. Pictures. Videos. Exercises. Price: $20.
-1. 3. The CC-By community version on figshare/github. Share what you value.
+1. The plan text. 75 pages. The Little Book of Value. First Draft eBook in 2017. For sale $10 on Amazon.
+1. The iBook. Pictures. Videos. Exercises. Price: $20.
+1. The CC-By community version on figshare/github. Share what you value.
 
 ## Chapters
 
 ### What is value? Why is value important?<br>
 - an audience. Tabitha, the management consultant who wants to know about value.
-### The History of Value<br>
+
+### The History of Value
 - Aristotle, Adam Smith, Ricardo, Marx, Schumpeter, Porter, Kim and Mauborgne, Vargo and Lusch (co-creation)
 - Value vs disruptive innovation, vs agile innovation, vs diffusion of innovation, vs open innovation, vs design, vs lean innovation
+
 ### The Value of Value<br>
 The impact of value: Value Management<br>
 The impact of value: Value Leadership<br>
+
 ### Hard Cases<br>
+
 ### Value in Practice<br>
 - Lean filmmaking: the value of agile filmmaking [@kylieeddy](http://www.twitter.com/kylieeddy)
 - Layer'd: the value of lean fashion
