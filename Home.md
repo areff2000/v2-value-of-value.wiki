@@ -18,6 +18,10 @@ Who: areff2000 is Richard Ferrers, who blogs about value at [Value Management: I
 ### What is value? Why is value important?<br>
 - an audience. Tabitha, the management consultant who wants to know about value.
 - compare value to profit, GDP, productivity, cost/benefit, risk/return.
+- #tweet What is #value? 2006 Value explains consumers' decision to adopt new technology. A successful tech adds value. #LBOV http://web.archive.org/web/20070830094840/http:/www.thejoie.com.au/phd/
+- #tweet What is #value? 2006 A failed new technology/product/policy fails to add #value. Little Book of Value - #LBOV
+- #tweet 
+Why is #Value important? #value is personal, social, emotional, complex (many dimensions), dynamic (sensitive to new information) >> $$,#gdp
 
 ### The History of Value
 - Aristotle, Adam Smith, Ricardo, Marx, Schumpeter, Porter, Kim and Mauborgne, Vargo and Lusch (co-creation)
