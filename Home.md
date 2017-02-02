@@ -1,8 +1,20 @@
 # Welcome to the V2: The Value of Value wiki!
+[This is a 75pp eBook to publish by end 2017.](http://valman.blogspot.com.au/2017/01/the-little-book-of-value.html) 
+- Community Version $free (when you contribute your Value story).  
+- How to contribute? Post a reply on the blog. Mail me at: areff2000 [at] yahoo.com. Tweet me at @valuemgmt.
 
-This work is based on Ferrers(2013) PhD: <br>
-**Title**: [A consumer value theory of innovation](http://dx.doi.org/10.6084/m9.figshare.680002)<br>
-Who: areff2000 is Richard Ferrers, who blogs about value at [Value Management: Innovation 2.0](http://www.valman.blogspot.com).<br>
+## Background
+This work is based on Ferrers (2013) PhD: <br>
+**Title**: [A consumer value theory of innovation](http://dx.doi.org/10.6084/m9.figshare.680002), which is free to read/download at Figshare. 200pp, 20pp Refs, 65pp Appendices, plus 100 Value posts on his blog.
+
+This book is a condensed practitioners view of the PhD and blog. It aims to be simple, practical and easy to follow.
+
+For Tabitha, the market researcher who moved in next door.
+
+###Who: 
+areff2000 is Richard Ferrers, who blogs about value at [Value Management: Innovation 2.0](http://www.valman.blogspot.com).
+- CV at LinkedIn | Data at Figshare | Publications at Orcid | Preprints at SSRN
+
 ## Action: 
 1. Define audience value/need/demand<br>
 2. Write Harvard Business School - why buy the book doc<br>
@@ -16,8 +28,13 @@ Who: areff2000 is Richard Ferrers, who blogs about value at [Value Management: I
 ## Chapters
 
 ### Glossary
-Insert from PhD
-For more on topic, see (then add link to Glossary/Index?). 
+- Insert from PhD, p. xvi - xvii.
+- For more on topic, see (then add link to Glossary/Index?). 
+- Includes: 
+ -vds
+ - ves
+ - attitude
+ - v target 
 
 ### What is value? Why is value important?<br>
 - an audience. Tabitha, the management consultant who wants to know about value.
@@ -29,8 +46,8 @@ Why is #Value important? #value is personal, social, emotional, complex (many di
 - #tweet V is a grounded theory to explain why consumers adopt new technology, such as smartphones.
 
 Value Propositions: 
-- 2006 
-- thesis
+- 2006 (Link - [phd Home, Tentative Thesis](http://web.archive.org/web/20070830094840/http:/www.thejoie.com.au/phd/))
+- thesis at [Figshare](https://doi.org/10.6084/m9.figshare.680002.v8)
 - later data: Spin Out, Where are the jobs?, lessons from smartphones, NBN
 
 Value paradoxes:
