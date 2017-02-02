@@ -15,6 +15,10 @@ Who: areff2000 is Richard Ferrers, who blogs about value at [Value Management: I
 
 ## Chapters
 
+### Glossary
+Insert from PhD
+For more on topic, see (then add link to Glossary/Index?). 
+
 ### What is value? Why is value important?<br>
 - an audience. Tabitha, the management consultant who wants to know about value.
 - compare value to profit, GDP, productivity, cost/benefit, risk/return.
@@ -22,6 +26,27 @@ Who: areff2000 is Richard Ferrers, who blogs about value at [Value Management: I
 - #tweet What is #value? 2006 A failed new technology/product/policy fails to add #value. Little Book of Value - #LBOV
 - #tweet 
 Why is #Value important? #value is personal, social, emotional, complex (many dimensions), dynamic (sensitive to new information) >> $$,#gdp
+- #tweet V is a grounded theory to explain why consumers adopt new technology, such as smartphones.
+
+Value Propositions: 
+- 2006 
+- thesis
+- later data: Spin Out, Where are the jobs?, lessons from smartphones, NBN
+
+Value paradoxes:
+- Value is complex/simple
+- Value is slow/fast
+
+Value language:
+- Subject, Object, Verb -> Value/r, Value Object, Attitude
+- examples; this book, that bird, my wife, Spin Out; a movie, Trump
+
+Value Questions:
+- how was your day? e.g. first day of school, after work.
+- what did you think of X? e.g. La La Land, a movie.
+- what does X mean to you?
+- compare: what's important to you? or Describe X.
+- compare: thesis question - how did you come to have your X (smartphone)? i.e. tell me a story
 
 ### The History of Value
 - Aristotle, Adam Smith, Ricardo, Marx, Schumpeter, Porter, Kim and Mauborgne, Vargo and Lusch (co-creation)
