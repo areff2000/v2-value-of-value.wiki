@@ -1,5 +1,5 @@
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">I just posted my <a href="https://twitter.com/hashtag/ValueModel?src=hash">#ValueModel</a> - a process of <a href="https://twitter.com/hashtag/value?src=hash">#value</a> on <a href="https://twitter.com/hashtag/flickr?src=hash">#flickr</a> <a href="https://t.co/PLncVIA6Mi">https://t.co/PLncVIA6Mi</a><br>It is part of <a href="https://twitter.com/hashtag/LBOV?src=hash">#LBOV</a> - Little Book of Value. CC-BY.</p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/827303916819714050">February 2, 2017</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
-This model is the visual representation of the grounded theory of Value. Ferrers (2013) PhD, p.A26 in Appendix 14. This is last page of the thesis. This image is CC_BY-SA.
+This model is the visual representation of the grounded theory of Value. Ferrers (2013) PhD, p.A26 in Appendix 14. This is last page of the thesis. This image is CC_BY-SA. Image available at: [https://doi.org/10.6084/m9.figshare.680002.v9](https://doi.org/10.6084/m9.figshare.680002.v9).
 
 ![Value Model](https://c1.staticflickr.com/1/446/32551961081_d9c914ede8_b.jpg)
