@@ -1,8 +1,14 @@
-For those visually minded... 
+For those visually minded... All CC-BY.
+
+![Towards a Value Theory of Innovation (2008)](https://c2.staticflickr.com/4/3105/2553343906_f7f37c8a1d_b.jpg) 
+Thesis Poster for DRUID Innovation Conference; Copenhagen 2008. Paper [here](http://www2.druid.dk/conferences/viewabstract.php?id=3396&cf=29).
+15M pixel version available at [Flickr](https://www.flickr.com/photos/26706621@N03/2553343906/sizes/l/).
 
 ![A simple Value Model (2008)](http://4.bp.blogspot.com/_KLUESWkNCe4/R5_EXG4CB2I/AAAAAAAAAAU/_PrxPJJgMa0/s400/valueOverview.jpg) [Post](http://valman.blogspot.com.au/2008/01/draft-results-release-nov-07-another.html)
+<caption>Figure 1 - Value in action - the simplest view: Value as a black box.</caption>
 
 ![Open the Black Box of Value (2008)](http://4.bp.blogspot.com/_KLUESWkNCe4/R5_EnG4CB3I/AAAAAAAAAAc/MfWgP3lb57c/s320/valueOverview2.jpg)
+<caption>Figure 2 - Opening the black box of value. Value comprises several interacting concepts.</caption>
 
 ![Value Meanings - Smartphones (2011)](http://4.bp.blogspot.com/-Oq_xu37M8PY/Tc-ahYCq0XI/AAAAAAAAANs/IeJicd_wdak/s1600/rose-window-002VDs.jpg) [Post](http://valman.blogspot.com.au/2014/03/the-abcdef-of-value-meanings-12-value.html)
 
