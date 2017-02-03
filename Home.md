@@ -26,11 +26,6 @@ For Tabitha, the market researcher who moved in next door.
 2. Write Harvard Business School - why buy the book doc<br>
 3. Present to publisher - Timetable<br>
 
-## Format
-1. The plain text. 75 pages. The Little Book of Value. First Draft eBook in 2017. For sale $10 on Amazon.
-1. The iBook. Pictures. Videos. Exercises. Price: $20. Allow one month to convert plain text to multimedia. Use CC-By images. Inspired by ANDS Data Impact, image heavy ebook (link to add).
-1. The CC-By community version on figshare/github. Share what you value.
-
 ## Chapters
 
 ### [Glossary](https://github.com/areff2000/v2-value-of-value/wiki/Glossary)  
