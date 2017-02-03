@@ -17,7 +17,7 @@ Thesis Poster for DRUID Innovation Conference; Copenhagen 2008. Paper [here](htt
 <caption>Builder Logo</caption>
 
 ![A 3D model of Value Concepts (2009) - Smartphone Interview Data](http://4.bp.blogspot.com/_KLUESWkNCe4/Sr2Bu4c1nKI/AAAAAAAAAEM/-Df23qZdAKg/s320/3DcubePlay13.jpg) [Post](http://valman.blogspot.com.au/2009/09/value-model-2d-or-3d.html)
-<caption>Figure 4 - A 3D model of Value concepts emerging from Smartphone data</caption>
+<caption>Figure 4 - A 3D model of Value concepts emerging from Smartphone data, showing frequency of concepts in the data</caption>
 
 ![A Simple Model of Value (PhD 2011)](http://3.bp.blogspot.com/-hXaJ0VHyDR8/TnaBHigkEnI/AAAAAAAAAPE/B6RyXKqvcYw/s400/figure8c.jpg) [Post](http://valman.blogspot.com.au/2011/09/complex-value-model.html)
 <caption>Figure 5 - A simplified model of Value concepts emerging from Smartphone data</caption>
