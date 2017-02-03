@@ -27,14 +27,9 @@ areff2000 is Richard Ferrers, who blogs about value at [Value Management: Innova
 
 ## Chapters
 
-### Glossary
-- Insert from PhD, p. xvi - xvii.
-- For more on topic, see (then add link to Glossary/Index?). 
-- Includes: 
- -vds
- - ves
- - attitude
- - v target 
+### [Glossary (2pp)](https://github.com/areff2000/v2-value-of-value/wiki/Glossary)  
+
+- [Link](https://github.com/areff2000/v2-value-of-value/wiki/Glossary)  
 
 ### What is value? Why is value important?<br>
 - an audience. Tabitha, the management consultant who wants to know about value.
