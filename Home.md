@@ -9,15 +9,11 @@ In my research, I seek to learn how to measure & manage #value/value creation to
 My PhD Ferrers (2013) is: 
 **Title**: [A consumer value theory of innovation](http://dx.doi.org/10.6084/m9.figshare.680002), (free CC_BY to read/download at Figshare). 200pp, 20pp Refs, 65pp Appendices, plus 100 Value posts on his blog, and 3,000 tweets at @ValueMgmt.
 
-[A short timeline](https://github.com/areff2000/v2-value-of-value/wiki/About-the-author)
+About the Author and [a short timeline](https://github.com/areff2000/v2-value-of-value/wiki/About-the-author)
 
 This book is a condensed practitioners view of the PhD, blog and tweet examples. It aims to be simple, practical and easy to follow.
 
 For Tabitha, the market researcher who moved in next door.
-
-###Who: 
-areff2000 (Richard Ferrers) writes about value at [Value Management: Innovation 2.0](http://www.valman.blogspot.com).
-- CV at LinkedIn | Data at Figshare | Publications at Orcid | Preprints at SSRN
 
 ## Action: 
 1. Define audience value/need/demand<br>
