@@ -13,8 +13,6 @@ Thesis Poster for DRUID Innovation Conference; Copenhagen 2008. Paper [here](htt
 ![Value Meanings - Smartphones (2011)](http://4.bp.blogspot.com/-Oq_xu37M8PY/Tc-ahYCq0XI/AAAAAAAAANs/IeJicd_wdak/s1600/rose-window-002VDs.jpg) [Post](http://valman.blogspot.com.au/2014/03/the-abcdef-of-value-meanings-12-value.html)
 <caption> Figure 3 - Value Dimensions found in Smartphone interviews</caption>
 
-![Value Example - Builder logo](http://4.bp.blogspot.com/_KLUESWkNCe4/SjhixVusouI/AAAAAAAAADE/hOOoefjsdNc/s320/buildingValue.jpg)
-<caption>Builder Logo</caption>
 
 ![A 3D model of Value Concepts (2009) - Smartphone Interview Data](http://4.bp.blogspot.com/_KLUESWkNCe4/Sr2Bu4c1nKI/AAAAAAAAAEM/-Df23qZdAKg/s320/3DcubePlay13.jpg) [Post](http://valman.blogspot.com.au/2009/09/value-model-2d-or-3d.html)
 <caption>Figure 4 - A 3D model of Value concepts emerging from Smartphone data, showing frequency of concepts in the data</caption>
