@@ -1,0 +1,23 @@
+For those visually minded... 
+
+![A simple Value Model (2008)](http://4.bp.blogspot.com/_KLUESWkNCe4/R5_EXG4CB2I/AAAAAAAAAAU/_PrxPJJgMa0/s400/valueOverview.jpg) [Post](http://valman.blogspot.com.au/2008/01/draft-results-release-nov-07-another.html)
+
+![Open the Black Box of Value (2008)](http://4.bp.blogspot.com/_KLUESWkNCe4/R5_EnG4CB3I/AAAAAAAAAAc/MfWgP3lb57c/s320/valueOverview2.jpg)
+
+![Value Meanings - Smartphones (2011)](http://4.bp.blogspot.com/-Oq_xu37M8PY/Tc-ahYCq0XI/AAAAAAAAANs/IeJicd_wdak/s1600/rose-window-002VDs.jpg) [Post](http://valman.blogspot.com.au/2014/03/the-abcdef-of-value-meanings-12-value.html)
+
+![Value Example - Builder logo](http://4.bp.blogspot.com/_KLUESWkNCe4/SjhixVusouI/AAAAAAAAADE/hOOoefjsdNc/s320/buildingValue.jpg)
+
+![A 3D model of Value Concepts (2009) - Smartphone Interview Data](http://4.bp.blogspot.com/_KLUESWkNCe4/Sr2Bu4c1nKI/AAAAAAAAAEM/-Df23qZdAKg/s320/3DcubePlay13.jpg) [Post](http://valman.blogspot.com.au/2009/09/value-model-2d-or-3d.html)
+
+![A Simple Model of Value (PhD 2011)](http://3.bp.blogspot.com/-hXaJ0VHyDR8/TnaBHigkEnI/AAAAAAAAAPE/B6RyXKqvcYw/s400/figure8c.jpg) [Post](http://valman.blogspot.com.au/2011/09/complex-value-model.html)
+
+![A complex model of Value (PhD 2011)](http://1.bp.blogspot.com/-0Cqow6URI14/TnaAHuNWH8I/AAAAAAAAAO8/w5vnp9PE9ws/s400/complexValueModelFerrers2011.JPG)
+
+![Value as a resolution of forces I (2011)](http://2.bp.blogspot.com/-hbCdkWV0p5Y/Tc-UcGYos-I/AAAAAAAAANM/GbB4BrBD8T0/s320/rose-window-003Annot.jpg) [Post](http://valman.blogspot.com.au/2011/05/value-as-resolution-of-forces.html) [Post](http://valman.blogspot.com.au/2011/05/value-as-resolution-of-forces.html)
+
+![Value as a resolution of forces II (2011)](http://1.bp.blogspot.com/-u_1lV3a0yD4/Tc-X8-p4pLI/AAAAAAAAANc/c6iKATgxcNQ/s400/roseEightPetalColAnnot3.jpg) 
+Another ten images also found in this post, not included here.
+
+![Developing a complex model of Value as three layers (2010)](http://3.bp.blogspot.com/_KLUESWkNCe4/TKVDlBxfJRI/AAAAAAAAAIM/R5vGoxsTCKA/s400/journeyLayersLvStructures717273.jpg) [Post](http://valman.blogspot.com.au/2010/09/overview-model-towards-consumer-value.html)
+Three other more detailed sketches found at the post.
