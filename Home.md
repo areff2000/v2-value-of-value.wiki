@@ -70,7 +70,7 @@ Value Propositions:
  * P7: Value is path dependent
  * P8: Value may involve input from others
  * P9: Value causes purchasing
-- 2013 thesis at [Figshare](https://doi.org/10.6084/m9.figshare.680002.v8)
+- 2013 thesis at [Figshare](https://doi.org/10.6084/m9.figshare.680002.v8), p.122-144.
  * Hyp 1.Value is closely linked to consumer actions with new technology.
  * Hyp 1a.Losing value is more closely linked to action than gaining value.
  * Hyp 2.Value has multiple and conflicting meanings.
@@ -99,9 +99,24 @@ Value Questions:
 - Aristotle, Adam Smith, Ricardo, Marx, Schumpeter, Porter, Kim and Mauborgne, Vargo and Lusch (co-creation)
 - Value vs disruptive innovation, vs agile innovation, vs diffusion of innovation, vs open innovation, vs design, vs lean innovation
 
+- Aristotle 400BCE: how does the shoemaker and the builder negotiate to trade services? How do they determine fair value? (cf Hayek, the invisible hand of the market sets fair value)
+ - exchange value vs use value
+ - value of public/conspicuous consumption (cf Veblen)
+- Adam Smith 1776; 
+ - use value vs scarcity; water vs diamonds - water useful but not scarce, diamonds not so useful but scarce; cf hardest stone, value of beauty, to a thirsty man water is more valuable
+- Marx 1870; labour theory of value - something's value depends on the amount of labour contained in its production; value as an objective fact
+- W 1825; value is what someone is prepared to pay for something; value as subjective e.g. art, beauty
+- Kim and Mauborgne 2005; value innovation; for an innovation to be successful it must add value for the consumer, while removing unwanted costs to create a profit for the supplier e.g. Cirque Du Soleil (more than a circus, theatre and acrobatics, which removing costs of animals)
+- Schumpeter (1908, 1944); creative destruction, entrepreneurship
+- Porter (2012); shared value economy
+- Vargo and Lusch (2004); everything is a service, including products. It is the end user benefit that is paramount. Co-creation of value. If everything is a service, you need to know what a customer wants to service that need. Beyond products where they are all the same, and independent of the customer's needs.
+- Christensen (2003); jobs to be done theory. A person buys a hole (service or outcome; job to be done) not a drill (product).
+
 ### The Value of Value<br>
-The impact of value: Value Management<br>
-The impact of value: Value Leadership<br>
+- The impact of value: Value Management 
+ - listening to customers and understanding what they value, then delivering that to them
+- The impact of value: Value Leadership 
+ - understanding customers and delivering what you know but they don't know they value e.g. Apple; "we don't ask customers what they want. We can't show them an iPad and expect a sensible opinion when they have no context for assessing what it is, and if it is any good for them". (paraphrasing)
 
 ### Hard Cases<br>
 This is where you can put examples of things which don't fit (easily) with value.
