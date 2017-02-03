@@ -28,7 +28,7 @@ areff2000 (Richard Ferrers) writes about value at [Value Management: Innovation 
 ## Chapters
 
 ### [Glossary (2pp)](https://github.com/areff2000/v2-value-of-value/wiki/Glossary)  
-- Including Value Dimensions, Elements, Management, Target, Momentum, Phases, Shift; Attitude, Context, Innovator Strategy.
+- Including Value Dimensions, V.Elements, V.Management, V.Target, V.Momentum, V.Phases, V.Shift; Attitude, Context, Innovator Strategy.
 
 ### What is value? Why is value important?<br>
 - an audience. Tabitha, the management consultant who wants to know about value, and apply it in her Market Research work.
