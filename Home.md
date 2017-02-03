@@ -43,6 +43,10 @@ Why is #Value important? #value is personal, social, emotional, complex (many di
 - #tweet What is #value? A grounded theory which explains why consumers adopt new technology, like smartphones. 
 - Design Behar (2017) vs Design Rams (1970s) - Is my design good design? Behar. 30.1.17 Fast Co Design.
 
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr"><a href="https://twitter.com/hashtag/Rams?src=hash">#Rams</a> good <a href="https://twitter.com/hashtag/design?src=hash">#design</a> is.... <a href="https://twitter.com/hashtag/value?src=hash">#value</a> <a href="https://t.co/SyZgitmmbJ">pic.twitter.com/SyZgitmmbJ</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/748064218973249536">June 29, 2016</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Read Sept 2016 <a href="https://twitter.com/hashtag/harvardbusiness?src=hash">#harvardbusiness</a> <a href="https://twitter.com/hashtag/hbr?src=hash">#hbr</a> on <a href="https://twitter.com/hashtag/value?src=hash">#value</a> - what customers <a href="https://twitter.com/hashtag/want?src=hash">#want</a> <a href="https://t.co/HHMEu2krR9">pic.twitter.com/HHMEu2krR9</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/777702657360220160">September 19, 2016</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">What is <a href="https://twitter.com/hashtag/value?src=hash">#value</a>? Includes tangibles and <a href="https://twitter.com/hashtag/intangible?src=hash">#intangible</a> benefits and costs...</p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/826184905960808448">January 30, 2017</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 Value Propositions: 
