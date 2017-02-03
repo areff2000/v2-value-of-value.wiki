@@ -81,6 +81,8 @@ Value language:
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Examples of <a href="https://twitter.com/hashtag/value?src=hash">#value</a> -&gt; Bobby Kennedy speech on failings of <a href="https://twitter.com/hashtag/gdp?src=hash">#gdp</a> &quot;measures everything except that which is worthwhile&quot; <a href="https://t.co/MvwlKb4JGg">https://t.co/MvwlKb4JGg</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/825896955020611584">January 30, 2017</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr"><a href="https://twitter.com/hashtag/value?src=hash">#value</a> is &quot;everything worthwhile&quot;... vs <a href="https://twitter.com/hashtag/kennedy?src=hash">#kennedy</a> <a href="https://twitter.com/hashtag/gdp?src=hash">#gdp</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/825897259111849985">January 30, 2017</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+
 Value Questions:
 - how was your day? e.g. first day of school, after work.
 - what did you think of X? e.g. La La Land, a movie.
