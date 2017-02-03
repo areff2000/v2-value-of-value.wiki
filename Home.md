@@ -37,6 +37,7 @@ For Tabitha, the market researcher who moved in next door.
 - Including Value Dimensions, V.Elements, V.Management, V.Target, V.Momentum, V.Phases, V.Shift (where V. means Value); Attitude, Context, Innovator Strategy.
 
 ### What is value? Why is value important?<br>
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">What is <a href="https://twitter.com/hashtag/value?src=hash">#value</a>? A grounded theory which explains why consumers adopt new technology, like smartphones. <a href="https://twitter.com/hashtag/phd?src=hash">#phd</a> <a href="https://twitter.com/uqbs">@uqbs</a> <a href="https://t.co/HeOE8neH0Y">https://t.co/HeOE8neH0Y</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/826398017729093632">January 31, 2017</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 - an audience. Tabitha, the management consultant who wants to know about value, and apply it in her Market Research work.
 - compare value to profit, GDP, productivity, cost/benefit, risk/return.
 - #tweet What is #value? 2006 Value explains consumers' decision to adopt new technology. A successful tech adds value. #LBOV http://web.archive.org/web/20070830094840/http:/www.thejoie.com.au/phd/
