@@ -4,6 +4,9 @@
 - Community Version $free (when you contribute your Value story).  
 - How to contribute? Post a reply on the [blog](http://valman.blogspot.com.au/2017/01/the-little-book-of-value.html). Mail me at: areff2000 [at] yahoo.com. Tweet me at [@valuemgmt](http://twitter.com/valuemgmt).
 
+History 
+- 3.2.17 8pp.
+
 ## Background
 In my research, I seek to learn how to measure & manage #value/value creation to better understand innovation as a complex, dynamic system (@valuemgmt). In my PhD I asked the question: how do consumers understand the value in a 3G mobile phone? In my blog, Value Management: Innovation 2.0, I explore what is [Value Management](https://github.com/areff2000/v2-value-of-value/wiki/Glossary) in a conversation with readers, in a process I describe as Innovation for the 21st Century - interactive, online, but data deluge.
 My PhD Ferrers (2013) is: 
@@ -21,7 +24,7 @@ For Tabitha, the market researcher who moved in next door.
 3. Present to publisher - Timetable<br>
 
 ## Format
-1. The plan text. 75 pages. The Little Book of Value. First Draft eBook in 2017. For sale $10 on Amazon.
+1. The plain text. 75 pages. The Little Book of Value. First Draft eBook in 2017. For sale $10 on Amazon.
 1. The iBook. Pictures. Videos. Exercises. Price: $20. Allow one month to convert plain text to multimedia. Use CC-By images. Inspired by ANDS Data Impact, image heavy ebook (link to add).
 1. The CC-By community version on figshare/github. Share what you value.
 
