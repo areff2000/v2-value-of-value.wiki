@@ -5,7 +5,7 @@
 - How to contribute? Post a reply on the [blog](http://valman.blogspot.com.au/2017/01/the-little-book-of-value.html). Mail me at: areff2000 [at] yahoo.com. Tweet me at [@valuemgmt](http://twitter.com/valuemgmt).
 
 History 
-- 3.2.17 8pp.
+- 3.2.17 8pp. text plus 5pp. pics.
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">I am writing a <a href="https://twitter.com/hashtag/lbov?src=hash">#lbov</a> a Little Book of Value (75pp) for understanding how to create <a href="https://twitter.com/hashtag/value?src=hash">#value</a> - what <a href="https://twitter.com/hashtag/value?src=hash">#value</a> is? <a href="https://t.co/WcsfbQFfT4">https://t.co/WcsfbQFfT4</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/827311539010965504">February 3, 2017</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
