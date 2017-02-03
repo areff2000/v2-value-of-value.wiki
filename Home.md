@@ -31,7 +31,7 @@ areff2000 is Richard Ferrers, who blogs about value at [Value Management: Innova
 - Including Value Dimensions, Elements, Management, Target, Momentum, Phases, Shift; Attitude, Context, Innovator Strategy.
 
 ### What is value? Why is value important?<br>
-- an audience. Tabitha, the management consultant who wants to know about value.
+- an audience. Tabitha, the management consultant who wants to know about value, and apply it in her Market Research work.
 - compare value to profit, GDP, productivity, cost/benefit, risk/return.
 - #tweet What is #value? 2006 Value explains consumers' decision to adopt new technology. A successful tech adds value. #LBOV http://web.archive.org/web/20070830094840/http:/www.thejoie.com.au/phd/
 - #tweet What is #value? 2006 A failed new technology/product/policy fails to add #value. Little Book of Value - #LBOV
