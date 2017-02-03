@@ -108,6 +108,9 @@ For instance, "I didn't think it was a good idea, but I bought it anyway".
 - Layer'd: the value of lean fashion. 
 - Happy Wife: Happy Life. The value of partnership. With Edwina Exton.
 - NBN: the value of national infrastructure. FTTP vs FTTN.
+
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Untangling <a href="https://twitter.com/hashtag/value?src=hash">#value</a> of <a href="https://twitter.com/hashtag/nbn?src=hash">#nbn</a> <a href="https://twitter.com/hashtag/fttp?src=hash">#fttp</a> <a href="https://twitter.com/hashtag/fttn?src=hash">#fttn</a>... <a href="https://twitter.com/hashtag/value?src=hash">#value</a> is subjective and emotional; comments: <a href="https://t.co/rLS1OGJqCZ">https://t.co/rLS1OGJqCZ</a> <a href="https://t.co/3nZHttWbzr">pic.twitter.com/3nZHttWbzr</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/735992427794726917">May 27, 2016</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+
 - ATO Innovation analysis; the value of seeing the future in the past.
 - Trump vs Obama; the first State of the Union speeches. What do they value?
 - [Hazel Dooney](http://www.hazeldooney.com) the value of artist as art
