@@ -1,6 +1,6 @@
-# Welcome to the V2: The Value of Value wiki!
-'#LBOV #LBOvalue' The Little Book of Value - 
-[This is a 75pp eBook to publish by end 2017.](http://valman.blogspot.com.au/2017/01/the-little-book-of-value.html) 
+# Welcome to the The Little Book of Value wiki!
+\#LBOV \#LBOvalue The Little Book of Value 
+[is a 75pp eBook to publish by end 2017.](http://valman.blogspot.com.au/2017/01/the-little-book-of-value.html) 
 - Community Version $free (when you contribute your Value story).  
 - How to contribute? Post a reply on the [blog](http://valman.blogspot.com.au/2017/01/the-little-book-of-value.html). Mail me at: areff2000 [at] yahoo.com. Tweet me at [@valuemgmt](http://twitter.com/valuemgmt).
 
@@ -17,11 +17,12 @@ A short timeline
 - 2004 start PhD on new technology adoption, UQ Business School
 - 2005 Ethics sign off and Data Collection; Sydney, Brisbane, Melbourne
 - 2005 Move to Melbourne, before married 30.06.06
-- 2011 start work at ANDS; Australian National Data Service
+- 2011 start work at ANDS; Australian National Data Service; submit PhD
+- 2012 new career as [parent](https://doi.org/10.6084/m9.figshare.991275.v3)
 - 2013 graduate PhD
 - 2014 Publish on SSRN; Lessons from ten years of Smartphones
 - 2016 Publish about Value of NBN; National Broadband Network
-- 2016 Analysing ATO jobs data
+- 2016 Analysing [ATO jobs data](https://doi.org/10.6084/m9.figshare.4056282.v5)
 - 2017 Writing #LBOV
 
 This book is a condensed practitioners view of the PhD, blog and tweet examples. It aims to be simple, practical and easy to follow.
@@ -55,20 +56,28 @@ areff2000 (Richard Ferrers) writes about value at [Value Management: Innovation 
 - #tweet 
 Why is #Value important? #value is personal, social, emotional, complex (many dimensions), dynamic (sensitive to new information) >> $$,#gdp, behavioural economics (irrationality), design, customer satisfaction
 - #tweet V is a grounded theory to explain why consumers adopt new technology, such as smartphones.
+- #tweet What is #value? A grounded theory which explains why consumers adopt new technology, like smartphones. 
 - Design Behar (2017) vs Design Rams (1970s) - Is my design good design? Behar. 30.1.17 Fast Co Design.
 
 Value Propositions: 
 - 2006 (Link - [phd Home, Tentative Thesis](http://web.archive.org/web/20070830094840/http:/www.thejoie.com.au/phd/))
-P1: Value is dynamic
-P2: Value changes on the assessment of new information
-P3: Value is different for different people
-P4: The time to make an assessment affects value
-P5: Value degrades over time
-P6: Value is not measured in dollars; includes time, effort, hassle and pleasure and is measured in attitude, and purchase decisions
-P7: Value is path dependent
-P8: Value may involve input from others
-P9: Value causes purchasing
-- thesis at [Figshare](https://doi.org/10.6084/m9.figshare.680002.v8)
+ * P1: Value is dynamic
+ * P2: Value changes on the assessment of new information
+ * P3: Value is different for different people
+ * P4: The time to make an assessment affects value
+ * P5: Value degrades over time
+ * P6: Value is not measured in dollars; includes time, effort, hassle and pleasure and is measured in attitude, and purchase decisions
+ * P7: Value is path dependent
+ * P8: Value may involve input from others
+ * P9: Value causes purchasing
+- 2013 thesis at [Figshare](https://doi.org/10.6084/m9.figshare.680002.v8)
+ * Hyp 1.Value is closely linked to consumer actions with new technology.
+ * Hyp 1a.Losing value is more closely linked to action than gaining value.
+ * Hyp 2.Value has multiple and conflicting meanings.
+ * Hyp 3.Consumers express value experiences as attitude.
+ * Hyp 3a.Consumers express attitude at two value levels; as relating to multiple specific value meanings and as a single overall attitude summarising value generally.
+ * Hyp 4.[Closing](https://github.com/areff2000/v2-value-of-value/wiki/Glossary) is an important value practice and simplicity is an important value meaning.
+ * Hyp 5.Value is more closely linked to emotion than goals.
 - later data: Spin Out, Where are the jobs?, lessons from smartphones, NBN
 
 Value paradoxes:
