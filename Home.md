@@ -1,13 +1,15 @@
 # Welcome to the V2: The Value of Value wiki!
+'#LBOV #LBOvalue' The Little Book of Value - 
 [This is a 75pp eBook to publish by end 2017.](http://valman.blogspot.com.au/2017/01/the-little-book-of-value.html) 
 - Community Version $free (when you contribute your Value story).  
 - How to contribute? Post a reply on the [blog](http://valman.blogspot.com.au/2017/01/the-little-book-of-value.html). Mail me at: areff2000 [at] yahoo.com. Tweet me at [@valuemgmt](http://twitter.com/valuemgmt).
 
 ## Background
-This work is based on Ferrers (2013) PhD: <br>
-**Title**: [A consumer value theory of innovation](http://dx.doi.org/10.6084/m9.figshare.680002), which is free to read/download at Figshare. 200pp, 20pp Refs, 65pp Appendices, plus 100 Value posts on his blog.
+In my research, I seek to learn how to measure & manage #value/value creation to better understand innovation as a complex, dynamic system (@valuemgmt). In my PhD I asked the question: how do consumers understand the value in a 3G mobile phone? In my blog, Value Management: Innovation 2.0, I explore what is Value Management in a conversation with readers, in a process I describe as Innovation for the 21st Century - interactive, online, but data deluge.
+My PhD Ferrers (2013) is: 
+**Title**: [A consumer value theory of innovation](http://dx.doi.org/10.6084/m9.figshare.680002), (free CC_BY to read/download at Figshare). 200pp, 20pp Refs, 65pp Appendices, plus 100 Value posts on his blog, and 3,000 tweets at @ValueMgmt.
 
-This book is a condensed practitioners view of the PhD and blog. It aims to be simple, practical and easy to follow.
+This book is a condensed practitioners view of the PhD, blog and tweet examples. It aims to be simple, practical and easy to follow.
 
 For Tabitha, the market researcher who moved in next door.
 
@@ -36,8 +38,9 @@ areff2000 (Richard Ferrers) writes about value at [Value Management: Innovation 
 - #tweet What is #value? 2006 Value explains consumers' decision to adopt new technology. A successful tech adds value. #LBOV http://web.archive.org/web/20070830094840/http:/www.thejoie.com.au/phd/
 - #tweet What is #value? 2006 A failed new technology/product/policy fails to add #value. Little Book of Value - #LBOV
 - #tweet 
-Why is #Value important? #value is personal, social, emotional, complex (many dimensions), dynamic (sensitive to new information) >> $$,#gdp
+Why is #Value important? #value is personal, social, emotional, complex (many dimensions), dynamic (sensitive to new information) >> $$,#gdp, behavioural economics (irrationality), design, customer satisfaction
 - #tweet V is a grounded theory to explain why consumers adopt new technology, such as smartphones.
+- Design Behar (2017) vs Design Rams (1970s) - Is my design good design? Behar. 30.1.17 Fast Co Design.
 
 Value Propositions: 
 - 2006 (Link - [phd Home, Tentative Thesis](http://web.archive.org/web/20070830094840/http:/www.thejoie.com.au/phd/))
