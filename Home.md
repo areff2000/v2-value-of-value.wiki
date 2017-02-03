@@ -7,6 +7,8 @@
 History 
 - 3.2.17 8pp.
 
+`<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">I am writing a <a href="https://twitter.com/hashtag/lbov?src=hash">#lbov</a> a Little Book of Value (75pp) for understanding how to create <a href="https://twitter.com/hashtag/value?src=hash">#value</a> - what <a href="https://twitter.com/hashtag/value?src=hash">#value</a> is? <a href="https://t.co/WcsfbQFfT4">https://t.co/WcsfbQFfT4</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/827311539010965504">February 3, 2017</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>`
+
 ## Background
 In my research, I seek to learn how to measure & manage #value/value creation to better understand innovation as a complex, dynamic system (@valuemgmt). In my PhD I asked the question: how do consumers understand the value in a 3G mobile phone? In my blog, Value Management: Innovation 2.0, I explore what is [Value Management](https://github.com/areff2000/v2-value-of-value/wiki/Glossary) in a conversation with readers, in a process I describe as Innovation for the 21st Century - interactive, online, but data deluge.
 My PhD Ferrers (2013) is: 
