@@ -48,6 +48,8 @@ Why is #Value important? #value is personal, social, emotional, complex (many di
 - #tweet What is #value? A grounded theory which explains why consumers adopt new technology, like smartphones. 
 - Design Behar (2017) vs Design Rams (1970s) - Is my design good design? Behar. 30.1.17 Fast Co Design.
 
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">What is <a href="https://twitter.com/hashtag/value?src=hash">#value</a>? Includes tangibles and <a href="https://twitter.com/hashtag/intangible?src=hash">#intangible</a> benefits and costs...</p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/826184905960808448">January 30, 2017</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+
 Value Propositions: 
 - 2006 (Link - [phd Home, Tentative Thesis](http://web.archive.org/web/20070830094840/http:/www.thejoie.com.au/phd/))
  * P1: Value is dynamic
