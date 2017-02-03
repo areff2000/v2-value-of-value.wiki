@@ -1,0 +1,1 @@
+![#LBOV Cover](https://github.com/areff2000/v2-value-of-value/blob/master/cover.jpg)
