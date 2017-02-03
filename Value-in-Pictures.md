@@ -11,19 +11,29 @@ Thesis Poster for DRUID Innovation Conference; Copenhagen 2008. Paper [here](htt
 <caption>Figure 2 - Opening the black box of value. Value comprises several interacting concepts.</caption>
 
 ![Value Meanings - Smartphones (2011)](http://4.bp.blogspot.com/-Oq_xu37M8PY/Tc-ahYCq0XI/AAAAAAAAANs/IeJicd_wdak/s1600/rose-window-002VDs.jpg) [Post](http://valman.blogspot.com.au/2014/03/the-abcdef-of-value-meanings-12-value.html)
+<caption> Figure 3 - Value Dimensions found in Smartphone interviews</caption>
 
 ![Value Example - Builder logo](http://4.bp.blogspot.com/_KLUESWkNCe4/SjhixVusouI/AAAAAAAAADE/hOOoefjsdNc/s320/buildingValue.jpg)
+<caption>Builder Logo</caption>
 
 ![A 3D model of Value Concepts (2009) - Smartphone Interview Data](http://4.bp.blogspot.com/_KLUESWkNCe4/Sr2Bu4c1nKI/AAAAAAAAAEM/-Df23qZdAKg/s320/3DcubePlay13.jpg) [Post](http://valman.blogspot.com.au/2009/09/value-model-2d-or-3d.html)
+<caption>Figure 4 - A 3D model of Value concepts emerging from Smartphone data</caption>
 
 ![A Simple Model of Value (PhD 2011)](http://3.bp.blogspot.com/-hXaJ0VHyDR8/TnaBHigkEnI/AAAAAAAAAPE/B6RyXKqvcYw/s400/figure8c.jpg) [Post](http://valman.blogspot.com.au/2011/09/complex-value-model.html)
+<caption>Figure 5 - A simplified model of Value concepts emerging from Smartphone data</caption>
+
 
 ![A complex model of Value (PhD 2011)](http://1.bp.blogspot.com/-0Cqow6URI14/TnaAHuNWH8I/AAAAAAAAAO8/w5vnp9PE9ws/s400/complexValueModelFerrers2011.JPG)
+<caption>Figure 6 - A comprehensive model of Value concepts emerging from Smartphone data</caption>
+
 
 ![Value as a resolution of forces I (2011)](http://2.bp.blogspot.com/-hbCdkWV0p5Y/Tc-UcGYos-I/AAAAAAAAANM/GbB4BrBD8T0/s320/rose-window-003Annot.jpg) [Post](http://valman.blogspot.com.au/2011/05/value-as-resolution-of-forces.html) [Post](http://valman.blogspot.com.au/2011/05/value-as-resolution-of-forces.html)
+<caption>Figure 7 - Value concepts as a resolution of forces I</caption>
 
 ![Value as a resolution of forces II (2011)](http://1.bp.blogspot.com/-u_1lV3a0yD4/Tc-X8-p4pLI/AAAAAAAAANc/c6iKATgxcNQ/s400/roseEightPetalColAnnot3.jpg) 
 Another ten images also found in this post, not included here.
+<caption>Figure 8 - Value concepts as a resolution of forces II</caption>
 
 ![Developing a complex model of Value as three layers (2010)](http://3.bp.blogspot.com/_KLUESWkNCe4/TKVDlBxfJRI/AAAAAAAAAIM/R5vGoxsTCKA/s400/journeyLayersLvStructures717273.jpg) [Post](http://valman.blogspot.com.au/2010/09/overview-model-towards-consumer-value.html)
+<caption>Figure 9 - Layers of Comprehensive Value Model</caption>
 Three other more detailed sketches found at the post.
