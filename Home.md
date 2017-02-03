@@ -9,21 +9,7 @@ In my research, I seek to learn how to measure & manage #value/value creation to
 My PhD Ferrers (2013) is: 
 **Title**: [A consumer value theory of innovation](http://dx.doi.org/10.6084/m9.figshare.680002), (free CC_BY to read/download at Figshare). 200pp, 20pp Refs, 65pp Appendices, plus 100 Value posts on his blog, and 3,000 tweets at @ValueMgmt.
 
-A short timeline
-- 1995 Commence Masters in Technology Management, UQ Dept of Engineering
-- 1998 Editor, The Journal of the Information Economy
-- 1999 Write thesis on Barriers to innovation; Telemedicine - UQ Dept of Psychiatry
-- 2003 3G launches in Australia
-- 2004 start PhD on new technology adoption, UQ Business School
-- 2005 Ethics sign off and Data Collection; Sydney, Brisbane, Melbourne
-- 2005 Move to Melbourne, before married 30.06.06
-- 2011 start work at ANDS; Australian National Data Service; submit PhD
-- 2012 new career as [parent](https://doi.org/10.6084/m9.figshare.991275.v3)
-- 2013 graduate PhD
-- 2014 Publish on SSRN; Lessons from ten years of Smartphones
-- 2016 Publish about Value of NBN; National Broadband Network
-- 2016 Analysing [ATO jobs data](https://doi.org/10.6084/m9.figshare.4056282.v5)
-- 2017 Writing #LBOV
+[A short timeline](https://github.com/areff2000/v2-value-of-value/wiki/About-the-author)
 
 This book is a condensed practitioners view of the PhD, blog and tweet examples. It aims to be simple, practical and easy to follow.
 
