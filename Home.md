@@ -5,9 +5,24 @@
 - How to contribute? Post a reply on the [blog](http://valman.blogspot.com.au/2017/01/the-little-book-of-value.html). Mail me at: areff2000 [at] yahoo.com. Tweet me at [@valuemgmt](http://twitter.com/valuemgmt).
 
 ## Background
-In my research, I seek to learn how to measure & manage #value/value creation to better understand innovation as a complex, dynamic system (@valuemgmt). In my PhD I asked the question: how do consumers understand the value in a 3G mobile phone? In my blog, Value Management: Innovation 2.0, I explore what is Value Management in a conversation with readers, in a process I describe as Innovation for the 21st Century - interactive, online, but data deluge.
+In my research, I seek to learn how to measure & manage #value/value creation to better understand innovation as a complex, dynamic system (@valuemgmt). In my PhD I asked the question: how do consumers understand the value in a 3G mobile phone? In my blog, Value Management: Innovation 2.0, I explore what is [Value Management](https://github.com/areff2000/v2-value-of-value/wiki/Glossary) in a conversation with readers, in a process I describe as Innovation for the 21st Century - interactive, online, but data deluge.
 My PhD Ferrers (2013) is: 
 **Title**: [A consumer value theory of innovation](http://dx.doi.org/10.6084/m9.figshare.680002), (free CC_BY to read/download at Figshare). 200pp, 20pp Refs, 65pp Appendices, plus 100 Value posts on his blog, and 3,000 tweets at @ValueMgmt.
+
+A short timeline
+- 1995 Commence Masters in Technology Management, UQ Dept of Engineering
+- 1998 Editor, The Journal of the Information Economy
+- 1999 Write thesis on Barriers to innovation; Telemedicine - UQ Dept of Psychiatry
+- 2003 3G launches in Australia
+- 2004 start PhD on new technology adoption, UQ Business School
+- 2005 Ethics sign off and Data Collection; Sydney, Brisbane, Melbourne
+- 2005 Move to Melbourne, before married 30.06.06
+- 2011 start work at ANDS; Australian National Data Service
+- 2013 graduate PhD
+- 2014 Publish on SSRN; Lessons from ten years of Smartphones
+- 2016 Publish about Value of NBN; National Broadband Network
+- 2016 Analysing ATO jobs data
+- 2017 Writing #LBOV
 
 This book is a condensed practitioners view of the PhD, blog and tweet examples. It aims to be simple, practical and easy to follow.
 
@@ -44,6 +59,15 @@ Why is #Value important? #value is personal, social, emotional, complex (many di
 
 Value Propositions: 
 - 2006 (Link - [phd Home, Tentative Thesis](http://web.archive.org/web/20070830094840/http:/www.thejoie.com.au/phd/))
+P1: Value is dynamic
+P2: Value changes on the assessment of new information
+P3: Value is different for different people
+P4: The time to make an assessment affects value
+P5: Value degrades over time
+P6: Value is not measured in dollars; includes time, effort, hassle and pleasure and is measured in attitude, and purchase decisions
+P7: Value is path dependent
+P8: Value may involve input from others
+P9: Value causes purchasing
 - thesis at [Figshare](https://doi.org/10.6084/m9.figshare.680002.v8)
 - later data: Spin Out, Where are the jobs?, lessons from smartphones, NBN
 
