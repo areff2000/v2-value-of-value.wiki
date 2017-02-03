@@ -1,7 +1,7 @@
 # Welcome to the V2: The Value of Value wiki!
 [This is a 75pp eBook to publish by end 2017.](http://valman.blogspot.com.au/2017/01/the-little-book-of-value.html) 
 - Community Version $free (when you contribute your Value story).  
-- How to contribute? Post a reply on the blog. Mail me at: areff2000 [at] yahoo.com. Tweet me at @valuemgmt.
+- How to contribute? Post a reply on the [blog](http://valman.blogspot.com.au/2017/01/the-little-book-of-value.html). Mail me at: areff2000 [at] yahoo.com. Tweet me at [@valuemgmt](http://twitter.com/valuemgmt).
 
 ## Background
 This work is based on Ferrers (2013) PhD: <br>
@@ -12,7 +12,7 @@ This book is a condensed practitioners view of the PhD and blog. It aims to be s
 For Tabitha, the market researcher who moved in next door.
 
 ###Who: 
-areff2000 is Richard Ferrers, who blogs about value at [Value Management: Innovation 2.0](http://www.valman.blogspot.com).
+areff2000 (Richard Ferrers) writes about value at [Value Management: Innovation 2.0](http://www.valman.blogspot.com).
 - CV at LinkedIn | Data at Figshare | Publications at Orcid | Preprints at SSRN
 
 ## Action: 
@@ -69,12 +69,12 @@ The impact of value: Value Leadership<br>
 
 ### Hard Cases<br>
 This is where you can put examples of things which don't fit (easily) with value.
-For instance, notes from iphone. 
+For instance, "I didn't think it was a good idea, but I bought it anyway".
 
 ### Value in Practice<br>
 - Lean filmmaking: the value of agile filmmaking [@kylieeddy](http://www.twitter.com/kylieeddy)
 - Layer'd: the value of lean fashion. 
-- Happy Wife: Happy Life. The value of a partner. With Edwina Exton.
+- Happy Wife: Happy Life. The value of partnership. With Edwina Exton.
 - NBN: the value of national infrastructure. FTTP vs FTTN.
 - ATO Innovation analysis; the value of seeing the future in the past.
 - Trump vs Obama; the first State of the Union speeches. What do they value?
