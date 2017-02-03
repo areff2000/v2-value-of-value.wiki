@@ -104,6 +104,9 @@ This is where you can put examples of things which don't fit (easily) with value
 For instance, "I didn't think it was a good idea, but I bought it anyway".
 
 ### Value in Practice<br>
+![Value Example - Builder logo](http://4.bp.blogspot.com/_KLUESWkNCe4/SjhixVusouI/AAAAAAAAADE/hOOoefjsdNc/s320/buildingValue.jpg)
+<caption>Builder Logo</caption>
+
 - Lean filmmaking: the value of agile filmmaking [@kylieeddy](http://www.twitter.com/kylieeddy)
 - Layer'd: the value of lean fashion. 
 - Happy Wife: Happy Life. The value of partnership. With Edwina Exton.
