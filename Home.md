@@ -52,7 +52,7 @@ Why is #Value important? #value is personal, social, emotional, complex (many di
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">What is <a href="https://twitter.com/hashtag/value?src=hash">#value</a>? Includes tangibles and <a href="https://twitter.com/hashtag/intangible?src=hash">#intangible</a> benefits and costs...</p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/826184905960808448">January 30, 2017</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
-Value Propositions: 
+### Value Propositions: 
 - 2006 (Link - [phd Home, Tentative Thesis](http://web.archive.org/web/20070830094840/http:/www.thejoie.com.au/phd/))
  * P1: Value is dynamic
  * P2: Value changes on the assessment of new information
@@ -73,13 +73,15 @@ Value Propositions:
  * Hyp 5.Value is more closely linked to emotion than goals.
 - later data: Spin Out, Where are the jobs?, lessons from smartphones, NBN
 
-Value paradoxes:
-- Value is complex/simple
+### Value paradoxes:
+- Value is complex/simple.
+
 In the smartphone investigation, consumers described many types of value in their phone. More than 80 types were identified which I condensed to 12 value dimensions. These value dimensions are evidence of **value as complex**. However, consumers also exhibited an overall attitude, an overall value, as a simple emotional vector; positive or negative, strong or weak. They were happy, very happy, unhappy, very unhappy. I could trace these attitudes against multiple value dimensions and overall. The overall attitude demonstrates **value is simple**. A consumer remembers this attitude and can express a simple opinion about a value target, an object of value. But they may have multiple attitudes relating to aspects of their smartphone - for examples, its size, its price, how it makes them feel, its usefulness and so on.
 
 An advanced examination, still incomplete is about holding multiple incompatible attitudes. Consumers could hold positive and negative attitudes simultaneously - "I love my phone, but the price is bad". (add quote). But it seemed problematic if the attitudes were both strong and opposite. I postulated that this could create tension which needs to be defused or could lead to some problem later. A similar example might relate to a cheating partner. While still loved, the pain of being cheated on makes for incompatible and unstable emotions. While a person can live with some faults in a partner, strong negative attitudes make for too much tension. More investigation is needed in this area.
 
-- Value is slow/fast
+- Value is slow/fast.
+
 Value is a process and an outcome. The process for smartphones is modelled (see picture) here. The model suggests new information shifts value, rather than consumers actively deciding. Information causes a flick, or shift in attitude, almost instantaneously, like a discharge of current as potential builds up across an electrical gap. And maybe brain chemistry is something like this. Thus **value is fast** as this spark leaps the gap and a consumer's attitude shifts; "yes I will buy it" where previously they didn't know, or were undecided. A similar realisation might come when voting in an election. Faced with lots of information, staring at the ballot paper, a voter compresses all that complex information into a single attitude, yes or no, and votes. Another similar realisation might be when a person realises they love someone. Click. Ping. After several or many interactions, of greater or lesser intensity, a person takes a leap. A light goes on and they are not quite ever the same again. 
 
 In marketing textbooks (add cite) a decision is shown as a box, as an activity. This research (Ferrers 2013) suggests the shift in value is an instantaneous leap from one state to another. From a don't know to a do know. For undecided to committed. In this sense value is fast. 
