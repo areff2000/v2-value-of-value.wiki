@@ -106,23 +106,5 @@ Value Questions:
 This is where you can put examples of things which don't fit (easily) with value.
 For instance, "I didn't think it was a good idea, but I bought it anyway".
 
-### Value in Practice<br>
-![Value Example - Builder logo](http://4.bp.blogspot.com/_KLUESWkNCe4/SjhixVusouI/AAAAAAAAADE/hOOoefjsdNc/s320/buildingValue.jpg)
-<caption>Builder Logo</caption>
-
-- Lean filmmaking: the value of agile filmmaking [@kylieeddy](http://www.twitter.com/kylieeddy)
-- Layer'd: the value of lean fashion. 
-- Happy Wife: Happy Life. The value of partnership. With Edwina Exton.
-- NBN: the value of national infrastructure. FTTP vs FTTN.
-
-<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Untangling <a href="https://twitter.com/hashtag/value?src=hash">#value</a> of <a href="https://twitter.com/hashtag/nbn?src=hash">#nbn</a> <a href="https://twitter.com/hashtag/fttp?src=hash">#fttp</a> <a href="https://twitter.com/hashtag/fttn?src=hash">#fttn</a>... <a href="https://twitter.com/hashtag/value?src=hash">#value</a> is subjective and emotional; comments: <a href="https://t.co/rLS1OGJqCZ">https://t.co/rLS1OGJqCZ</a> <a href="https://t.co/3nZHttWbzr">pic.twitter.com/3nZHttWbzr</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/735992427794726917">May 27, 2016</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
-
-- ATO Innovation analysis; the value of seeing the future in the past.
-- Trump vs Obama; the first State of the Union speeches. What do they value?
-- [Hazel Dooney](http://www.hazeldooney.com) the value of artist as art
-- ANDS: the Value of Research Data 
--- Ross Interview; ANDS website says you "add value to research data". What does value mean to you? (3 min video)
-- Apple: the value of denting the universe
-- Nemo: the value of street art
-- The Conversation: Academic rigour, journalistic flair; 2.5M readers per month, Uni funded online newspaper (Apr '15)
-- Digital Science; figshare, altmetric, Symplectic Elements; especially connections between projects and global vision; The Future of Digital Research: Innovations in Research Management (Apr '15)
+### Part 2: Cases - Value in Practice<br>
+<a href="https://github.com/areff2000/v2-value-of-value/wiki/Value-in-Practice">Link</a>
