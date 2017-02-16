@@ -112,7 +112,7 @@ Value Questions:
  - listening to customers and understanding what they value, then delivering that to them. This dialogue, I call the 'Value Conversation'**. It is about what is important to the customer, what are their priorities, what are their needs, how you can help, what is changing, how are they feeling, and influences, both positive and negative.
 - The impact of value: Value Leadership** 
  - understanding customers and delivering what you know but they don't know they value e.g. Apple; "we don't ask customers what they want. We can't show them an iPad and expect a sensible opinion when they have no context for assessing what it is, and if it is any good for them". (paraphrasing)(add quote)
-NB: ** - see <a href="https://github.com/areff2000/v2-value-of-value/wiki/Glossary">Glossary</a>
+NB: ** - see <a href="https://github.com/areff2000/v2-value-of-value/wiki/Value-Glossary">Glossary</a>
 
 ### Hard Cases<br>
 This is where you can put examples of things which don't fit (easily) with value.
