@@ -1,0 +1,24 @@
+IN this section, examples / cases of value are explored/investigated.
+
+1. Value of smartphones to consumers; value dimensions, variation by consumer
+2. Value of national broadband - NBN; FTTP vs FTTN; current value vs future value; gigabit speeds
+3. Value of new products (denting the universe) - Apple; value management, value leadership.
+
+![Value Example - Builder logo](http://4.bp.blogspot.com/_KLUESWkNCe4/SjhixVusouI/AAAAAAAAADE/hOOoefjsdNc/s320/buildingValue.jpg)
+<caption>Builder Logo</caption>
+
+Other examples/cases to explore:
+- Lean filmmaking: the value of agile filmmaking [@kylieeddy](http://www.twitter.com/kylieeddy)
+- Layer'd: the value of lean fashion. 
+- Happy Wife: Happy Life. The value of partnership. With Edwina Exton.
+
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Untangling <a href="https://twitter.com/hashtag/value?src=hash">#value</a> of <a href="https://twitter.com/hashtag/nbn?src=hash">#nbn</a> <a href="https://twitter.com/hashtag/fttp?src=hash">#fttp</a> <a href="https://twitter.com/hashtag/fttn?src=hash">#fttn</a>... <a href="https://twitter.com/hashtag/value?src=hash">#value</a> is subjective and emotional; comments: <a href="https://t.co/rLS1OGJqCZ">https://t.co/rLS1OGJqCZ</a> <a href="https://t.co/3nZHttWbzr">pic.twitter.com/3nZHttWbzr</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/735992427794726917">May 27, 2016</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+
+- ATO Innovation analysis; the value of seeing the future in the past.
+- Trump vs Obama; the first State of the Union speeches. What do they value?
+- [Hazel Dooney](http://www.hazeldooney.com) the value of artist as art
+- ANDS: the Value of Research Data 
+-- Ross Interview; ANDS website says you "add value to research data". What does value mean to you? (3 min video)
+- Nemo: the value of street art
+- The Conversation: Academic rigour, journalistic flair; 2.5M readers per month, Uni funded online newspaper (Apr '15)
+- Digital Science; figshare, altmetric, Symplectic Elements; especially connections between projects and global vision; The Future of Digital Research: Innovations in Research Management (Apr '15)
