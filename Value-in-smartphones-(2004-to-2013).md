@@ -45,5 +45,14 @@ In seven triangulating datasets, the universal dimensions did not always appear.
 Function and time appeared in all triangulating data. Price appeared in all but two triangulating datasets (not mentioned by telco analysts or in relation to a free news service). Service/reliability was missing in two datasets (a future technology and a free news service, and low in two others (3G advertising brochures and an ebook reader) in comparison to its high frequency mention by consumers.
 
 ## Other Value Dimensions
-There were eight other dimensions noted in the smartphone interview data:
-- 
+There were eight other dimensions noted in the smartphone interview data (from most to least common):
+- new (70%)
+- emotion (70%)
+- simple (60%)
+- need (60%)
+- duty (60%)
+- power (40%)
+- connection / community (40%)
+- beauty (30%).
+
+Several other value elements were clustered within value dimensions.
