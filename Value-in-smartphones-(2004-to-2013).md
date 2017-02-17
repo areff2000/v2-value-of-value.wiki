@@ -107,3 +107,5 @@ The social activities include:
 Other relevant information comes from, in the case of smartphones, the vendors or salespeople, including:
 - inducements, such as special offers, discounts
 - lock-in, through contracts.
+
+You can see a comprehensive model of the Value Process, including value dimensions (or value meanings) and value practices [here](https://github.com/areff2000/v2-value-of-value/wiki/Figure-1.-The-Value-Process). This diagram is Figure 4, p.127 in Ferrers (2013). Simple diagrams of the process - refer [Value in pictures](https://github.com/areff2000/v2-value-of-value/wiki/Value-in-Pictures).
