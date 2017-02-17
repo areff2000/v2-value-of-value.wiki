@@ -48,5 +48,5 @@ Figure 11 - Count of Value Elements by Consumer - the PhD sample
 Figure 12 - Comparing Value Dimensions across consumers - the PhD sample
 
 ![Theoretical Saturation of Value concepts by consumer](https://1.bp.blogspot.com/-I1trJZDxRss/WKZH1_iDQ5I/AAAAAAAAA_E/q5bRzuQLobsZv_L6VEsh9tikNU9DdxOlgCLcB/s1600/theoSatnValue.jpg)
-Figure 13 - Theoretical saturation - Value Concepts - the PhD sample
+Figure 13 - Theoretical saturation - Value Concepts - the PhD sample. Appendix 5 (Ferrers 2013).
 
