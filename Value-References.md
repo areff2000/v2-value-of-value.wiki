@@ -1,5 +1,7 @@
 More at Ferrers (2013) [http://dx.doi.org/10.6084/m9.figshare.680002](Ferrers (2013)), pp.200 - 219.
 
+American Marketing Association [AMA] (2012). AMA. Definition of Marketing. Viewed online 04.10.12 at: http://www.marketingpower.com/Community/ARC/Pages/Additional/Definition/default. aspx
+
 [Bailey, S.](http://books.google.com/books?id=onJnPnLxPcMC&printsec=frontcover&dq=bailey+1825+value &source=gbs_book_other_versions_r&cad=8#v=onepage&q=&f=false) (1825). A Critical Dissertation on the Nature, Measures and Causes of Value. London School of Economics (1931), viewed 30.06.2009 at http://books.google.com/books?id=onJnPnLxPcMC&printsec=frontcover&dq=bailey+1825+value&source=gbs_book_other_versions_r&cad=8#v=onepage&q=&f=false)
 
 Demegan et al (2012). Source Marketing Theory 
