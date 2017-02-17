@@ -21,3 +21,4 @@ I interviewed a number of consumers (N=23) and telco analysts (N=10) about why a
 I use elements more like the Periodic Table rather than components, though in my data consumers mentioned many value elements. Each element is different. On reflection, I postulated that there may be limitless elements, since they were a benefit that a consumer links the product with their context. I will provide some examples. But a limitless list is not really helpful for anyone, so I condensed (clustered) the value elements - see value dimensions.
 
 Here are some examples from the PhD Data.
+
