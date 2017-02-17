@@ -36,3 +36,11 @@ Another ten images also found in this post, not included here.
 ![Developing a complex model of Value as three layers (2010)](http://3.bp.blogspot.com/_KLUESWkNCe4/TKVDlBxfJRI/AAAAAAAAAIM/R5vGoxsTCKA/s400/journeyLayersLvStructures717273.jpg) [Post](http://valman.blogspot.com.au/2010/09/overview-model-towards-consumer-value.html)
 <caption>Figure 9 - Layers of Comprehensive Value Model</caption>
 Three other more detailed sketches found at the post.
+
+What do consumers value in smartphones?
+Figure 10  - Value Elements by Consumer - a small sample
+
+Figure 11 - Count of Value Elements by Consumer - the PhD sample
+
+Figure 12 - Comparing Value Dimensions across consumers - the PhD sample
+
