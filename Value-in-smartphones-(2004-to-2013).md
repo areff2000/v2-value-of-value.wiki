@@ -24,3 +24,26 @@ Here are some examples from the PhD Data.
 
 ![Value elements by consumer](https://3.bp.blogspot.com/-yWWhcBIzt-A/WKZEc-4BrJI/AAAAAAAAA-w/rQHgdMXUToErUcQT4rfQes2Wk6SNNnoKwCLcB/s1600/VElistbyConsumer.jpg)
 Fig S1: What do consumers value in smartphones?
+
+Here is the count of Value elements by interviewee.
+<insert fig>
+
+Here is the matrix showing which consumer identified which Value dimension. 
+<insert fig>
+
+## Universal Value Dimensions
+Four types of value appeared for each consumer (see items shaded in Fig S1 above).
+These value dimensions were:
+- price; what does it cost
+- function; what does it do
+- time; when can I have it
+- service / reliability; does it do what I want it to do, or can I get help when I need it.
+
+It is uncertain for other technologies or objects, whether these dimensions will always be found.
+In seven triangulating datasets, the universal dimensions did not always appear. For instance when a service was free, price did not appear. Where a future technology was discussed, mention of its reliability did not appear. In advertising material, service/reliability did not appear. See Table 6, p.104 in [Ferrers](https://github.com/areff2000/v2-value-of-value/wiki/Value-References) (2013).
+
+Function and time appeared in all triangulating data. Price appeared in all but two triangulating datasets (not mentioned by telco analysts or in relation to a free news service). Service/reliability was missing in two datasets (a future technology and a free news service, and low in two others (3G advertising brochures and an ebook reader) in comparison to its high frequency mention by consumers.
+
+## Other Value Dimensions
+There were eight other dimensions noted in the smartphone interview data:
+- 
