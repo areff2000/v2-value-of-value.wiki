@@ -57,3 +57,8 @@ There were eight other dimensions noted in the smartphone interview data (from m
 - beauty (30%).
 
 Several other value elements were clustered within value dimensions.
+
+<table>
+<th>Value Dimension</th><th>Value Elements</th>
+<tr><td>djaskfjba</td><td>alsnfgalkn</td></tr>
+</table
