@@ -14,7 +14,7 @@ Gordon, B. (1964). Aristotle and the Development of Value Theory. The Quarterly 
 
 Grönroos , C. (2011A). Value Co-creation in Service Logic: A Critical Analysis. Marketing Theory, 11, 2, 279-301.
 
-Gummerus (2013) Source Marketing Theory
+Gummerus, J. (2013) Value creation processes and value outcomes in marketing theory. Strangers or siblings? Marketing Theory, 13, 1, 19-46. Viewed online 17.2.17 at: https://doi.org/10.1177/1470593112467267.
 
 Kim, W. & Mauborgne, R. (2005). Blue Ocean Strategy: How to Create Uncontested Market Space and Make the Competition Irrelevant. Boston, MA: Harvard Business School Press.
 
