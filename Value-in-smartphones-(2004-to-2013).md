@@ -57,14 +57,14 @@ There were eight other dimensions noted in the smartphone interview data (from m
 - beauty (30%).
 
 The value dimensions can be conveniently displayed on a circle (relative frequency cited by consumers not shown).
-![Value Meanings - Smartphones (2011)](http://4.bp.blogspot.com/-Oq_xu37M8PY/Tc-ahYCq0XI/AAAAAAAAANs/IeJicd_wdak/s1600/rose-window-002VDs.jpg) [Post](http://valman.blogspot.com.au/2014/03/the-abcdef-of-value-meanings-12-value.html)
+![Value Meanings - Smartphones (2011)](http://4.bp.blogspot.com/-Oq_xu37M8PY/Tc-ahYCq0XI/AAAAAAAAANs/IeJicd_wdak/s1600/rose-window-002VDs.jpg) [Source](http://valman.blogspot.com.au/2014/03/the-abcdef-of-value-meanings-12-value.html)
 <caption> Figure S2 - Value Dimensions found in Smartphone interviews</caption>
 
 
 A graphical version showing which consumers identified with which value dimensions is shown in Figure S3.
 
-![Value Dimensions by Consumer](https://1.bp.blogspot.com/-I1trJZDxRss/WKZH1_iDQ5I/AAAAAAAAA_E/q5bRzuQLobsZv_L6VEsh9tikNU9DdxOlgCLcB/s1600/theoSatnValue.jpg)
-<caption>Figure S3 - Value Dimensions found in Smartphone interviews. Appendix 5 in Ferrers(2013). [Enlarge](https://1.bp.blogspot.com/-I1trJZDxRss/WKZH1_iDQ5I/AAAAAAAAA_E/q5bRzuQLobsZv_L6VEsh9tikNU9DdxOlgCLcB/s1600/theoSatnValue.jpg)</caption>
+![Value Dimensions by Consumer](https://1.bp.blogspot.com/-I1trJZDxRss/WKZH1_iDQ5I/AAAAAAAAA_E/q5bRzuQLobsZv_L6VEsh9tikNU9DdxOlgCLcB/s1600/theoSatnValue.jpg)[Enlarge](https://1.bp.blogspot.com/-I1trJZDxRss/WKZH1_iDQ5I/AAAAAAAAA_E/q5bRzuQLobsZv_L6VEsh9tikNU9DdxOlgCLcB/s1600/theoSatnValue.jpg)
+<caption>Figure S3 - Value Dimensions found in Smartphone interviews. Appendix 5 in Ferrers(2013).</caption>
 
 Several other value elements were clustered within value dimensions.
 See Appendix 2, p. A7 in Ferrers (2013).
