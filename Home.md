@@ -18,7 +18,7 @@ For Tabitha, the market researcher who moved in next door.
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">In my research, I seek to learn how to measure &amp; manage <a href="https://twitter.com/hashtag/value?src=hash">#value</a>/value creation to better understand innovation as a complex, dynamic system.</p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/672626782328098816">December 4, 2015</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
-In my PhD I asked the question: how do consumers understand the value in a 3G mobile phone? In my blog, [Value Management](http://www.valman.blogspot.com), I explore what is [Value Management](https://github.com/areff2000/v2-value-of-value/wiki/Glossary) in a conversation with readers, in a process I describe as Innovation for the 21st Century - interactive, online, but hindered by a data deluge.
+In my PhD I asked the question: how do consumers understand the value in a 3G mobile phone? In my blog, [Value Management](http://www.valman.blogspot.com), I explore what is [Value Management: Innovation 2.0](https://github.com/areff2000/v2-value-of-value/wiki/Glossary) in a conversation with readers, in a process I describe as Innovation for the 21st Century - interactive, online, but hindered by a data deluge.
 My PhD Ferrers (2013) is: 
 **Title**: [A consumer value theory of innovation](http://dx.doi.org/10.6084/m9.figshare.680002), (free CC_BY to read/download at Figshare). 200pp, 20pp Refs, 65pp Appendices, plus 100 Value posts on the blog, and 3,000 tweets at @ValueMgmt.
 
