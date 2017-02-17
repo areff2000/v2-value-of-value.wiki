@@ -64,7 +64,7 @@ The value dimensions can be conveniently displayed on a circle (relative frequen
 A graphical version showing which consumers identified with which value dimensions is shown in Figure S3.
 
 ![Value Dimensions by Consumer](https://1.bp.blogspot.com/-I1trJZDxRss/WKZH1_iDQ5I/AAAAAAAAA_E/q5bRzuQLobsZv_L6VEsh9tikNU9DdxOlgCLcB/s1600/theoSatnValue.jpg)
-<caption>Figure S3 - [Value Dimensions](https://1.bp.blogspot.com/-I1trJZDxRss/WKZH1_iDQ5I/AAAAAAAAA_E/q5bRzuQLobsZv_L6VEsh9tikNU9DdxOlgCLcB/s1600/theoSatnValue.jpg) found in Smartphone interviews. Appendix 5 in Ferrers(2013).</caption>
+<caption>Figure S3 - Value Dimensions found in Smartphone interviews. Appendix 5 in Ferrers(2013). [Enlarge](https://1.bp.blogspot.com/-I1trJZDxRss/WKZH1_iDQ5I/AAAAAAAAA_E/q5bRzuQLobsZv_L6VEsh9tikNU9DdxOlgCLcB/s1600/theoSatnValue.jpg)</caption>
 
 Several other value elements were clustered within value dimensions.
 See Appendix 2, p. A7 in Ferrers (2013).
