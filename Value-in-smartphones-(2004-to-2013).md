@@ -57,8 +57,25 @@ There were eight other dimensions noted in the smartphone interview data (from m
 - beauty (30%).
 
 Several other value elements were clustered within value dimensions.
-
+See Appendix 2, p. A7 in Ferrers (2013).
 <table>
 <th>Value Dimension</th><th>Value Elements</th>
-<tr><td>djaskfjba</td><td>alsnfgalkn</td></tr>
-</table
+<tr><td>Function</td><td>tool, use, fun*, play*, potential, accessories, archive</td></tr>
+<tr><td>Price</td><td>bonus, free, pay later, pay less, something for nothing, expensive*</td></tr>
+<tr><td>Time</td><td>convenience, quick, timely, delay*</td></tr>
+<tr><td>Service/Reliability</td><td>warranty, solution, standard, personalise, problem*, trouble*</td></tr>
+<tr><td>New</td><td>learning, different, interest, important, potential, relevant, known*, old*, past*</td></tr>
+<tr><td>Emotion</td><td>exciting, love, surprise, trust, less stress, reason*, logic*</td></tr>
+<tr><td>Need</td><td>necessity, necessary evil, don't need*, pleasure*</td></tr>
+<tr><td>Simple</td><td>complex, doubt, uncertainty, bundle, easy, clarity, complex*, doubt*, uncertainty*</td></tr>
+<tr><td>Duty</td><td>commitment, parental, interest*, choice*</td></tr>
+<tr><td>Power</td><td>control, flexible, freedom, mystique, secure, unlimited, powerless*, limits*</td></tr>
+<tr><td>Community</td><td>brand, status symbol, disconnection*, privacy*</td></tr>
+<tr><td>Beauty</td><td>size, style, complete</td></tr>
+
+</table>
+NB: Negative items included within dimension are marked with *.
+Since negative items also appeared in discussion, each dimensions is though of as a continuum from good to bad. So price can be high or low, attractive or not attractive. A product can be simple (good) or complex (bad). This continuum of impact/attitude did not seem to distract from the unity of the value dimension. Some elements were linked to multiple dimensions, but usually they fitted well within one dimension. Two value elements proved difficult to allocate to a single value dimension were: sexy and cool.
+
+### Comparing Value dimensions with the value literature
+The value dimensions were found across the literature, particularly Richins (1994), Holbrook (1996), Zeithaml (1988), Flint, Woodruff and Gradual (2002). For detail linking of value dimensions with the value literature see Appendix 2, Part 2 Ferrers (2013). No dimensions were found which were unsupported in the literature. So the consumers in talking about smartphones seemed to produce a superset of dimensions found in the value literature.
