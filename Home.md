@@ -37,8 +37,9 @@ About the Author and [a short timeline](https://github.com/areff2000/v2-value-of
 ### What is the problem?
 Value is important, but there are contesting and incomplete definitions of value. Looking at the history of value gives a more complete understanding of value. Looking at data from consumers gives a more practical and thorough understanding of value. Value is studied through philosophy (<a href="https://en.wikipedia.org/wiki/Axiology">axiology</a>), data (grounded theory), and many different disciplines (theoretically), such as economics (creating value), marketing (capturing value), project management (delivering value; for instance <a href="https://en.wikipedia.org/wiki/Earned_value_management">earned value management</a>). It is the breadth and its ease of use that makes 'value' as a descriptor both useful and problematic. Consumers used the word value easily to mean something good or affected if events turned bad. Yet unpacking the many and varied meanings of the word are the purpose of this Little Book of Value.
 
-Value is also a process and an outcome.
-See the diagram of the process [here](https://github.com/areff2000/v2-value-of-value/wiki/Figure-1.-The-Value-Process), and see the outcome discussed below - see [value is simple](https://github.com/areff2000/v2-value-of-value/wiki#simple).
+Value is also a process and an outcome:
+- See the diagram of the process [here](https://github.com/areff2000/v2-value-of-value/wiki/Figure-1.-The-Value-Process)
+- See value as outcome discussed below - see [value is simple](https://github.com/areff2000/v2-value-of-value/wiki#simple).
 
 Value is incompletely understood:
 - Gronroos (2011): "it is not clear what is mean by value creation... value is an elusive concept" (p280 - 1, #2)
