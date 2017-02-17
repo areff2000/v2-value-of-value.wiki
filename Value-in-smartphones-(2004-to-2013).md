@@ -26,11 +26,11 @@ Here are some examples from the PhD Data.
 Fig S1: What do consumers value in smartphones?
 NB: The * items are value dimensions.
 
-Here is the count of Value elements by interviewee.
-<insert fig>
+You can see the count of Value elements by interviewee.
+[Figure 11](https://github.com/areff2000/v2-value-of-value/wiki/Value-in-Pictures#11) - Value in Pictures.
 
-Here is the matrix showing which consumer identified which Value dimension. 
-<insert fig>
+You can see the matrix showing which consumer identified which Value dimension. 
+See below - Figure S3.
 
 ## Universal Value Dimensions
 Four types of value appeared for each smartphone consumer (see items shaded in Fig S1 above).
@@ -89,3 +89,21 @@ Since negative items also appeared in discussion, each dimensions is though of a
 
 ### Comparing Value dimensions with the value literature
 The value dimensions were found across the literature, particularly Richins (1994), Holbrook (1996), Zeithaml (1988), Flint, Woodruff and Gradual (2002). For detail linking of value dimensions with the value literature see Appendix 2, Part 2 Ferrers (2013). No dimensions were found which were unsupported in the literature. So the consumers in talking about smartphones seemed to produce a superset of dimensions found in the value literature.
+
+## The Value Process
+Along side the Value Dimensions were activities I call Value Practices. Some of these are personal or individual and some are social.
+
+The personal ones include:
+- exploring, finding new information or experiences
+- comparing, making some sense of that new information by comparing to what already know or have seen
+- filtering, excluding some information as not relevant
+- closing, blocking some sources or types of information as not relevant
+
+The social activities include:
+- observing, seeing what social peers are doing
+- inquiring, asking for information from social peers
+- recommending, getting specific information from your social peers
+
+Other relevant information comes from, in the case of smartphones, the vendors or salespeople, including:
+- inducements, such as special offers, discounts
+- lock-in, through contracts.
