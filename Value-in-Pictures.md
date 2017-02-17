@@ -1,4 +1,4 @@
-For those visually minded... All CC-BY.
+For those visually minded... All CC-BY. Please find below 10 pictures and 4 tables.
 
 ### What is value?
 ![Towards a Value Theory of Innovation (2008)](https://c2.staticflickr.com/4/3105/2553343906_f7f37c8a1d_b.jpg) 
