@@ -38,9 +38,15 @@ Another ten images also found in this post, not included here.
 Three other more detailed sketches found at the post.
 
 What do consumers value in smartphones?
+![Value elements by consumer](https://3.bp.blogspot.com/-yWWhcBIzt-A/WKZEc-4BrJI/AAAAAAAAA-w/rQHgdMXUToErUcQT4rfQes2Wk6SNNnoKwCLcB/s1600/VElistbyConsumer.jpg)
 Figure 10  - Value Elements by Consumer - a small sample
 
+![Count of value elements by Consumer](https://4.bp.blogspot.com/-SBrnHk12erM/WKZE8wlIAiI/AAAAAAAAA-4/YVoy1Gw5UfYYU62_t6Gewn53DzhgM5wuQCLcB/s320/VEsbyConsumer.jpg)
 Figure 11 - Count of Value Elements by Consumer - the PhD sample
 
+![Comparing value dimensions across consumers](https://4.bp.blogspot.com/-dk1Sh5d7qSw/WKZFl8_A9xI/AAAAAAAAA-8/aVPQjYF1GPwiaF7NufNlk6WT-eEPkEVIQCLcB/s1600/VDsbyConsumer2.jpg)
 Figure 12 - Comparing Value Dimensions across consumers - the PhD sample
+
+![Theoretical Saturation of Value concepts by consumer](https://1.bp.blogspot.com/-I1trJZDxRss/WKZH1_iDQ5I/AAAAAAAAA_E/q5bRzuQLobsZv_L6VEsh9tikNU9DdxOlgCLcB/s1600/theoSatnValue.jpg)
+Figure 13 - Theoretical saturation - Value Concepts - the PhD sample
 
