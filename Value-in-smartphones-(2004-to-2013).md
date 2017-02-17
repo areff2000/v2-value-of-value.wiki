@@ -33,7 +33,7 @@ Here is the matrix showing which consumer identified which Value dimension.
 <insert fig>
 
 ## Universal Value Dimensions
-Four types of value appeared for each consumer (see items shaded in Fig S1 above).
+Four types of value appeared for each smartphone consumer (see items shaded in Fig S1 above).
 These value dimensions were:
 - price; what does it cost
 - function; what does it do
