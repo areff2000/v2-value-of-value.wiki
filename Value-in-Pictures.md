@@ -44,6 +44,7 @@ Three other more detailed sketches found at the post.
 Figure 10  - Value Elements by Consumer - a small sample
 
 ![Count of value elements by Consumer](https://4.bp.blogspot.com/-SBrnHk12erM/WKZE8wlIAiI/AAAAAAAAA-4/YVoy1Gw5UfYYU62_t6Gewn53DzhgM5wuQCLcB/s320/VEsbyConsumer.jpg)
+
 Figure 11 - Count of Value Elements by Consumer - the PhD sample
 
 ![Comparing value dimensions across consumers](https://4.bp.blogspot.com/-dk1Sh5d7qSw/WKZFl8_A9xI/AAAAAAAAA-8/aVPQjYF1GPwiaF7NufNlk6WT-eEPkEVIQCLcB/s1600/VDsbyConsumer2.jpg)
