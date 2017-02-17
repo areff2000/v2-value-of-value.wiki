@@ -125,7 +125,7 @@ Value Questions:
 ### [The History of Value](https://github.com/areff2000/v2-value-of-value/wiki/History-of-Value)
 - Aristotle (Gordon 1964), Adam Smith (1776), Ricardo, Marx, Bailey (1825), Baudrillard (1985)
 - Schumpeter, Porter and Kramer, Kim and Mauborgne (2005), Vargo and Lusch (2004; co-creation)
-- Mick and Fourier, Richins (1995), Zeithaml (1988), Flint (2004), AMA
+- Mick and Fourier, Richins (1995), Zeithaml (1988), Flint et al. (2002), AMA
 - Value vs disruptive innovation, vs agile innovation, vs diffusion of innovation, vs open innovation, vs design, vs lean innovation
 
 ### The Value of Value<br>
