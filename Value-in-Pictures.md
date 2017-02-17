@@ -37,7 +37,7 @@ Another ten images also found in this post, not included here.
 <caption>Figure 9 - Layers of Comprehensive Value Model</caption>
 Three other more detailed sketches found at the post.
 
-What do consumers value in smartphones?
+### What do consumers value in smartphones?
 ![Value elements by consumer](https://3.bp.blogspot.com/-yWWhcBIzt-A/WKZEc-4BrJI/AAAAAAAAA-w/rQHgdMXUToErUcQT4rfQes2Wk6SNNnoKwCLcB/s1600/VElistbyConsumer.jpg)
 Figure 10  - Value Elements by Consumer - a small sample
 
