@@ -42,7 +42,7 @@ Three other more detailed sketches found at the post.
 ### What do consumers value in smartphones?
 ![Value elements by consumer](https://3.bp.blogspot.com/-yWWhcBIzt-A/WKZEc-4BrJI/AAAAAAAAA-w/rQHgdMXUToErUcQT4rfQes2Wk6SNNnoKwCLcB/s1600/VElistbyConsumer.jpg)
 Figure 10  - Value Elements by Consumer - a small sample
-
+<a name="11">&nbsp;</a>
 ![Count of value elements by Consumer](https://4.bp.blogspot.com/-SBrnHk12erM/WKZE8wlIAiI/AAAAAAAAA-4/YVoy1Gw5UfYYU62_t6Gewn53DzhgM5wuQCLcB/s320/VEsbyConsumer.jpg)
 
 Figure 11 - Count of Value Elements by Consumer - the PhD sample
