@@ -34,7 +34,26 @@ About the Author and [a short timeline](https://github.com/areff2000/v2-value-of
 ### [Glossary](https://github.com/areff2000/v2-value-of-value/wiki/Glossary)  
 - Including Value Dimensions, V.Elements, V.Management, V.Target, V.Momentum, V.Phases, V.Shift (where V. means Value); Attitude, Context, Innovator Strategy.
 
-### What is value? Why is value important?<br>
+### What is the problem?
+Value is important, but there are contesting and incomplete definitions of value. Looking at the history of value gives a more complete understanding of value. Looking at data from consumers gives a more practical and thorough understanding of value. Value is studied through philosophy (<a href="https://en.wikipedia.org/wiki/Axiology">axiology</a>), data (grounded theory), and many different disciplines (theoretically), such as economics (creating value), marketing (capturing value), project management (delivering value; for instance <a href="https://en.wikipedia.org/wiki/Earned_value_management">earned value management</a>).
+
+Value is incompletely understood:
+- Gronroos (2011): "it is not clear what is mean by value creation... value is an elusive concept" (p280 - 1, #2)
+- Gummerus (2013, p.20): "competing conceptualisations of customer value but **no consensus exists**... value research remains 'an area of continuing ambiguity... with no clear theroretical anchor'... customer value as a concept lacks clarity"  
+- Domegan et al. (2012): "opportunity... by conceptualising more precisely the valuing activities of subjects, objects to be valued...and how impacted by various forms of value" p.208 
+- Vargo, Magion and Akaka (2008); "exploration of value co-creation raises... questions... what exactly are the processes involved in value creation" p.151 ( in #2)
+
+### Why is value important?
+
+Data:
+- Kim and Mauborgne (2005): successful innovation shows a "leap in value" p.12 for consumers.
+- Schumpeter (1934, p.12): sees innovation as "useful things... to satisfy [consumer] needs" i.e. value creating
+- Porter and Kramer (2011); argue for redefining corporate focus from 'just' profit to creating shared value
+- Drucker (1999): value is important to explain the action of firms: "The starting point [of management] has to be what consumers value" (p.85)
+- Vargo and Lusch (2004, 2008): FP10 "Value is always uniquely and phenomenologically determined by the beneficiary" i.e. the customer only determines value - value is subjective
+
+
+### What is value? <br>
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">What is <a href="https://twitter.com/hashtag/value?src=hash">#value</a>? A grounded theory which explains why consumers adopt new technology, like smartphones. <a href="https://twitter.com/hashtag/phd?src=hash">#phd</a> <a href="https://twitter.com/uqbs">@uqbs</a> <a href="https://t.co/HeOE8neH0Y">https://t.co/HeOE8neH0Y</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/826398017729093632">January 31, 2017</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 - an audience. Tabitha, the management consultant who wants to know about value, and apply it in her Market Research work.
 - compare value to profit, GDP, productivity, cost/benefit, risk/return.
@@ -104,7 +123,9 @@ Value Questions:
 - compare: thesis question - how did you come to have your X (smartphone)? i.e. tell me a story
 
 ### [The History of Value](https://github.com/areff2000/v2-value-of-value/wiki/History-of-Value)
-- Aristotle, Adam Smith, Ricardo, Marx, Schumpeter, Porter, Kim and Mauborgne, Vargo and Lusch (co-creation)
+- Aristotle (Gordon 1964), Adam Smith (1776), Ricardo, Marx, Bailey (1825), Baudrillard (1985)
+- Schumpeter, Porter and Kramer, Kim and Mauborgne (2005), Vargo and Lusch (2004; co-creation)
+- Mick and Fourier, Richins (1995), Zeithaml (1988), Flint (2004), AMA
 - Value vs disruptive innovation, vs agile innovation, vs diffusion of innovation, vs open innovation, vs design, vs lean innovation
 
 ### The Value of Value<br>
