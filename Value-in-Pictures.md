@@ -3,7 +3,7 @@ For those visually minded... All CC-BY.
 ### What is value?
 ![Towards a Value Theory of Innovation (2008)](https://c2.staticflickr.com/4/3105/2553343906_f7f37c8a1d_b.jpg) 
 Thesis Poster for DRUID Innovation Conference; Copenhagen 2008. Paper [here](http://www2.druid.dk/conferences/viewabstract.php?id=3396&cf=29).
-15M pixel version available at [Flickr](https://www.flickr.com/photos/26706621@N03/2553343906/sizes/l/).
+15M pixel version available at [Flickr](https://www.flickr.com/photos/26706621@N03/2553343906/sizes/l/). Cite: [Ferrers(2008)](https://doi.org/10.6084/m9.figshare.1399227.v1) Towards a Value Theory of Innovation. Poster. DRUID Innovation Conference, Copenhagen Business School. 
 
 ### What is the process of value?
 ![A simple Value Model (2008)](http://4.bp.blogspot.com/_KLUESWkNCe4/R5_EXG4CB2I/AAAAAAAAAAU/_PrxPJJgMa0/s400/valueOverview.jpg) [Post](http://valman.blogspot.com.au/2008/01/draft-results-release-nov-07-another.html)
@@ -52,4 +52,3 @@ Figure 12 - Comparing Value Dimensions across consumers - the PhD sample
 
 ![Theoretical Saturation of Value concepts by consumer](https://1.bp.blogspot.com/-I1trJZDxRss/WKZH1_iDQ5I/AAAAAAAAA_E/q5bRzuQLobsZv_L6VEsh9tikNU9DdxOlgCLcB/s1600/theoSatnValue.jpg)
 Figure 13 - Theoretical saturation - Value Concepts - the PhD sample. Appendix 5 (Ferrers 2013).
-
