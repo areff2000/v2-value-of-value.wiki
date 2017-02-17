@@ -24,6 +24,7 @@ Here are some examples from the PhD Data.
 
 ![Value elements by consumer](https://3.bp.blogspot.com/-yWWhcBIzt-A/WKZEc-4BrJI/AAAAAAAAA-w/rQHgdMXUToErUcQT4rfQes2Wk6SNNnoKwCLcB/s1600/VElistbyConsumer.jpg)
 Fig S1: What do consumers value in smartphones?
+NB: The * items are value dimensions.
 
 Here is the count of Value elements by interviewee.
 <insert fig>
