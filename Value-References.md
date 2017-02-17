@@ -4,7 +4,7 @@ American Marketing Association [AMA] (2012). AMA. Definition of Marketing. Viewe
 
 [Bailey, S.](http://books.google.com/books?id=onJnPnLxPcMC&printsec=frontcover&dq=bailey+1825+value &source=gbs_book_other_versions_r&cad=8#v=onepage&q=&f=false) (1825). A Critical Dissertation on the Nature, Measures and Causes of Value. London School of Economics (1931), viewed 30.06.2009 at http://books.google.com/books?id=onJnPnLxPcMC&printsec=frontcover&dq=bailey+1825+value&source=gbs_book_other_versions_r&cad=8#v=onepage&q=&f=false)
 
-Demegan et al (2012). Source Marketing Theory 
+Demegan et al. (2012). Value, values, symbols and outcomes. Marketing Theory, 12, 2, 207-11. Viewed online 17.2.17 at: https://doi.org/10.1177/1470593111429515.
 
 Drucker, P. (1999). Management Challenges for the 21st Century. New York, NY: Harper Business.
 
