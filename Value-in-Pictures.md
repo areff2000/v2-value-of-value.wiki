@@ -1,9 +1,11 @@
 For those visually minded... All CC-BY.
 
+### What is value?
 ![Towards a Value Theory of Innovation (2008)](https://c2.staticflickr.com/4/3105/2553343906_f7f37c8a1d_b.jpg) 
 Thesis Poster for DRUID Innovation Conference; Copenhagen 2008. Paper [here](http://www2.druid.dk/conferences/viewabstract.php?id=3396&cf=29).
 15M pixel version available at [Flickr](https://www.flickr.com/photos/26706621@N03/2553343906/sizes/l/).
 
+### What is the process of value?
 ![A simple Value Model (2008)](http://4.bp.blogspot.com/_KLUESWkNCe4/R5_EXG4CB2I/AAAAAAAAAAU/_PrxPJJgMa0/s400/valueOverview.jpg) [Post](http://valman.blogspot.com.au/2008/01/draft-results-release-nov-07-another.html)
 <caption>Figure 1 - Value in action - the simplest view: Value as a black box.</caption>
 
@@ -25,7 +27,7 @@ Thesis Poster for DRUID Innovation Conference; Copenhagen 2008. Paper [here](htt
 <caption>Figure 6 - A comprehensive model of Value concepts emerging from Smartphone data</caption>
 [Larger Version](https://github.com/areff2000/v2-value-of-value/wiki/Figure-1.-The-Value-Process)
 
-
+### The dynamics of value
 ![Value as a resolution of forces I (2011)](http://2.bp.blogspot.com/-hbCdkWV0p5Y/Tc-UcGYos-I/AAAAAAAAANM/GbB4BrBD8T0/s320/rose-window-003Annot.jpg) [Post](http://valman.blogspot.com.au/2011/05/value-as-resolution-of-forces.html) [Post](http://valman.blogspot.com.au/2011/05/value-as-resolution-of-forces.html)
 <caption>Figure 7 - Value concepts as a resolution of forces I</caption>
 
