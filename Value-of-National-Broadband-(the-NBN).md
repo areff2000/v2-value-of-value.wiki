@@ -4,7 +4,6 @@ In 2009, ALP leader Kevin Rudd took an NBN, the National Broadband Network, plan
 
 An extended discussion of the NBN and value is found at: [Ferrers](http://dx.doi.org/10.18080/ajtde.v4n2.55) (2016) in the Australian Journal of Telecommunications and the Digital Economy, June pre-election NBN Edition.
 
-## FTTP vs FTTN
 
 ## Labor FTTP vs Coalition FTTN (MTM)
 Summary of Value Dimensions found in Minister Speeches ([Fifield](http://www.mitchfifield.com/Media/Speeches/tabid/71/articleType/ArticleView/articleId/1136/SPEECH--CommsDay-Summit-2016.aspx
@@ -32,3 +31,14 @@ Summary of Value Dimensions found in Minister Speeches ([Fifield](http://www.mit
 
 
 </td></tr></table>
+
+## Tools to assess value
+In Ferrers (2016), I introduced two graphical tools to showcase how multi-dimensions could be used to compare complex offerings:
+- a [Radar plot](Content at: http://areff2000.github.io/d3-bubble-plot/radarPlot/), and
+- an [Aster plot](http://areff2000.github.io/2016/05/16/valuing-fttn-fttp-aster-plot-multidimensional-and-weighted.html).
+
+The radar plot compares two alternatives, in this case FTTP (shown in red) and FTTN (shown in yellow) on a number of dimensions. On some dimensions, one alternative is preferred, while on other dimensions the other alternative is preferred.
+
+<iframe width="800" height="800" frameborder="0" scrolling="no" src="http://areff2000.github.io/d3-bubble-plot/radarPlot/"></iframe>
+
+You can create your own radar chart by changing the values in the html source which is [here](http://areff2000.github.io/d3-bubble-plot/radarPlot/).
