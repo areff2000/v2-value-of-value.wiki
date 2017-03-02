@@ -9,9 +9,9 @@ An extended discussion of the NBN and value is found at: Ferrers (2016).
 ## Labor FTTP vs Coalition FTTN (MTM)
 Summary of Value Dimensions found in Minister Speeches and Expert Report
 
-<table><tr>
+<table>
 <th>FTTP</th><th>FTTN/MTM</th>
-<td>
+<tr><td>
 -Equity of access
 -Social/national benefits
 -High use of data
