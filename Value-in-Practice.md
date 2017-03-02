@@ -13,8 +13,8 @@ Text now available: [Trump](http://edition.cnn.com/2017/02/28/politics/donald-tr
 <hr width ="100">
 
 Other examples/cases to explore:
-- what makes a good visualisation? 
-[InformationIsBeautiful.net](http://infobeautiful4.s3.amazonaws.com/2015/05/2552_What-Makes-a-Good-Infoviz-frame02.png)[Link to post](http://www.informationisbeautiful.net/visualizations/what-makes-a-good-data-visualization/)
+- what makes a good visualisation? | 
+[InformationIsBeautiful.net](http://infobeautiful4.s3.amazonaws.com/2015/05/2552_What-Makes-a-Good-Infoviz-frame02.png) |[Link to post](http://www.informationisbeautiful.net/visualizations/what-makes-a-good-data-visualization/)
 - Lean filmmaking: the value of agile filmmaking [@kylieeddy](http://www.twitter.com/kylieeddy)
 - Layer'd: the value of lean fashion. 
 - Happy Wife: Happy Life. The value of partnership. With Edwina Exton.
