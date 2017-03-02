@@ -39,6 +39,8 @@ In Ferrers (2016), I introduced two graphical tools to showcase how multi-dimens
 
 The radar plot compares two alternatives, in this case FTTP (shown in red) and FTTN (shown in yellow) on a number of dimensions. On some dimensions, one alternative is preferred, while on other dimensions the other alternative is preferred.
 
-<iframe width="800" height="800" frameborder="0" scrolling="no" src="http://areff2000.github.io/d3-bubble-plot/radarPlot/"></iframe>
+![Figure 1: Radar Plot](http://telsoc.org/sites/default/files/styles/large/public/images/tja/55-511-1-sp.jpg?itok=VNYYDECF)
+To insert this image: 
+`<iframe width="800" height="800" frameborder="0" scrolling="no" src="http://areff2000.github.io/d3-bubble-plot/radarPlot/"></iframe>`
 
 You can create your own radar chart by changing the values in the html source which is [here](http://areff2000.github.io/d3-bubble-plot/radarPlot/).
