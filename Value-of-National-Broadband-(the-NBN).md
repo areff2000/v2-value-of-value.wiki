@@ -48,6 +48,7 @@ In Ferrers (2016), I introduced two graphical tools to showcase how multi-dimens
 - an [Aster plot](http://areff2000.github.io/2016/05/16/valuing-fttn-fttp-aster-plot-multidimensional-and-weighted.html), or the Value Flower.
 
 The radar plot compares two alternatives, in this case FTTP (shown in red) and FTTN (shown in yellow) on a number of dimensions. On some dimensions, one alternative is preferred, while on other dimensions the other alternative is preferred. The overall value is shown by the size of the radar shadow created by linking the scores on each dimension together. 
+<br>
 <br> **Strengths**: you see all the dimensions together and the size of the radar shadow gives an impression of overall value. The shape creates an assessment of strengths and weaknesses for an alternative analysed. A radar plot can have any number of dimensions, since the circle can be split up in any number of dimensions. Much above 12 and it is likely less and less useful.
 <br> **Weaknesses**: each dimension has the same weighting, so Minor and Major dimensions are treated equivalently. The Aster plot gets around this weakness.
 
