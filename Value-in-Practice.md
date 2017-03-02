@@ -1,4 +1,4 @@
-IN this section, examples / cases of value are explored/investigated.
+In this section, examples / cases of value are explored/investigated.
 
 1. Value of smartphones to consumers; value dimensions, variation by consumer
 2. Value of national broadband - NBN; FTTP vs FTTN; current value vs future value; gigabit speeds
