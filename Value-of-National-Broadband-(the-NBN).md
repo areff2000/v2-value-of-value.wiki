@@ -20,7 +20,7 @@ Summary of Value Dimensions found in Minister Speeches ([Fifield](http://www.mit
 <br>* More services competition
 
 </td><td>
-<br>* Flexible on which tech (MTM)
+* Flexible on which tech (MTM)
 <br>* Fast enough services to meet current needs, but congestion
 <br>* Fastest rollout to reach users quickly
 <br>* Lower cost rollout
