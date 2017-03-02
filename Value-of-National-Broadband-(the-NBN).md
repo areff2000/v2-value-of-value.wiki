@@ -32,6 +32,8 @@ Summary of Value Dimensions found in Minister Speeches ([Fifield](http://www.mit
 
 </td></tr></table>
 
+
+
 ## Tools to assess value
 In Ferrers (2016), I introduced two graphical tools to showcase how multi-dimensions could be used to compare complex offerings:
 - a [Radar plot](http://areff2000.github.io/d3-bubble-plot/radarPlot/), and
