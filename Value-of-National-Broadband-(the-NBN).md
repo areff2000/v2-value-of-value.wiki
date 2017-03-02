@@ -37,6 +37,11 @@ Summary of Value Dimensions found in Minister Speeches ([Fifield](http://www.mit
 <caption>Table 1: Minister(M) and Experts(X) value types</caption>
 
 
+=> assess : need to compare to smartphones to see if:
+- any new dimensions
+- are universal dimensions cited; price, function, time, service/reliability
+- any other issues to comment on...
+
 ## Tools to assess value
 In Ferrers (2016), I introduced two graphical tools to showcase how multi-dimensions could be used to compare complex offerings:
 - a [Radar plot](http://areff2000.github.io/d3-bubble-plot/radarPlot/), and
