@@ -37,7 +37,9 @@ In Ferrers (2016), I introduced two graphical tools to showcase how multi-dimens
 - a [Radar plot](http://areff2000.github.io/d3-bubble-plot/radarPlot/), and
 - an [Aster plot](http://areff2000.github.io/2016/05/16/valuing-fttn-fttp-aster-plot-multidimensional-and-weighted.html), or the Value Flower.
 
-The radar plot compares two alternatives, in this case FTTP (shown in red) and FTTN (shown in yellow) on a number of dimensions. On some dimensions, one alternative is preferred, while on other dimensions the other alternative is preferred.
+The radar plot compares two alternatives, in this case FTTP (shown in red) and FTTN (shown in yellow) on a number of dimensions. On some dimensions, one alternative is preferred, while on other dimensions the other alternative is preferred. The overall value is shown by the size of the radar shadow created by linking the scores on each dimension together. 
+<br> **Strengths**: you see all the dimensions together and the size of the radar shadow gives an impression of overall value. The shape creates an assessment of strengths and weaknesses for an alternative analysed. A radar plot can have any number of dimensions, since the circle can be split up in any number of dimensions. Much above 12 and it is likely less and less useful.
+<br> **Weaknesses**: each dimension has the same weighting, so Minor and Major dimensions are treated equivalently. The Aster plot gets around this weakness.
 
 ![Figure 1: Radar Plot](http://telsoc.org/sites/default/files/styles/large/public/images/tja/55-511-1-sp.jpg?itok=VNYYDECF)
 <caption>Figure 1: Radar Plot of FTTP vs FTTN - comparing outcomes on multiple value dimensions</caption><br>
@@ -67,11 +69,12 @@ To insert this image:<br>
 `</tr>`
 `<tr><td></table>`
 
-Creating a visualisation of FTTN vs FTTP, using an Aster Plot.
-<br>**Strengths**: An Aster plot is multi-dimensional like a radar plot, but can assign a weighting to dimensions. You can see the weightings in the Key to Figure 2.
+### Assessing the value of an Aster plot / Value Flower
+<br>**Strengths**: An Aster plot is multi-dimensional like a radar plot, but can assign a weighting to dimensions. You can see the weightings in the Key to Figure 2. This gives power and flexibility.
 <br>**Weakness**: An Aster plot can only show one Value target at a time. This problem was solved by using a table to bring two images together. Each image was loaded from a different page. See Code above.
 
-To amend the data, and play with the Aster Chart, you need the following files:
+### Creating a visualisation of FTTN vs FTTP, using an Aster Plot.
+(Perhaps in a box:) To amend the data, and play with the Aster Chart, you need the following files:
 Download the files at: [https://github.com/areff2000/d3-bubble-plot/tree/gh-pages/valueFlower](https://github.com/areff2000/d3-bubble-plot/tree/gh-pages/valueFlower)
 - **Stylesheet**: style.css | 
 - **Data**: aster_dataFTTN.csv | aster_dataFTTP.csv
