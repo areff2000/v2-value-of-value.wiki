@@ -1,13 +1,13 @@
 ## Background
 
-In 2009, ALP leader Kevin Rudd took an NBN, the National Broadband Network, plan to a Federal Election. Costing $43B, the plan was to rollout fibre to 93% of Australian homes (FTTP), with the remainder covered by wireless and satellite services. Upon winning the 2009 election, NBN Co was formed and the plan commenced. By 2013, a new Coalition government was in place who modified the original plan, on advice from Vertigan (2013) to implement an MTM, multi-technology mix. This MTM would use existing HFC (pay-TV cable) where possible (2.3M house), copper for some 4M homes (FTTN), fibre in new estates (0.5M homes), and some 1.5M homes with FTTP. Wireless and Satellite services were the same as for the Rudd plan. This new plan was expected to rollout some six to eight years sooner than FTTP and be $30B cheaper (NBN 2016, Ferrers 2016, Table 4) than the original Rudd plan.
+In 2009, ALP leader Kevin Rudd took an NBN, the National Broadband Network, plan to a Federal Election. Costing $43B, the plan was to rollout fibre to 93% of Australian homes (FTTP), with the remainder covered by wireless and satellite services. Upon winning the 2009 election, NBN Co was formed and the plan commenced. By 2013, a new Coalition government was in place who modified the original plan, on advice from [Vertigan](https://www.communications.gov.au/departmental-news/independent-cost-benefit-analysis-nbn) (2014) to implement an MTM, multi-technology mix. This MTM would use existing HFC (pay-TV cable) where possible (2.3M house), copper for some 4M homes (FTTN), fibre in new estates (0.5M homes), and some 1.5M homes with FTTP. Wireless and Satellite services were the same as for the Rudd plan. This new plan was expected to rollout some six to eight years sooner than FTTP and be $30B cheaper (NBN 2016, Ferrers 2016, Table 4) than the original Rudd plan.
 
 An extended discussion of the NBN and value is found at: Ferrers (2016).
 
 ## FTTP vs FTTN
 
 ## Labor FTTP vs Coalition FTTN (MTM)
-Summary of Value Dimensions found in Minister Speeches and Expert Report
+Summary of Value Dimensions found in Minister Speeches and Expert Reports ([McKinsey (2010)](https://web.archive.org/web/20100511033523/http://www.dbcde.gov.au/broadband/national_broadband_network/national_broadband_network_implementation_study) and [Vertigan](https://www.communications.gov.au/departmental-news/independent-cost-benefit-analysis-nbn) (2014).
 
 <table>
 <th>FTTP</th><th>FTTN/MTM</th>
@@ -31,4 +31,3 @@ Summary of Value Dimensions found in Minister Speeches and Expert Report
 
 
 </td></tr></table>
-
