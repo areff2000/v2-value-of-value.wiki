@@ -1,5 +1,5 @@
 References:
- - Trump, D. (2017) PRESIDENT DONALD J. TRUMP'S ADDRESS TO A JOINT SESSION OF CONGRESS - February 28th 2017.
+- Trump, D. (2017) PRESIDENT DONALD J. TRUMP'S ADDRESS TO A JOINT SESSION OF CONGRESS - February 28th 2017.
  [Viewed Online](http://edition.cnn.com/2017/02/28/politics/donald-trump-speech-transcript-full-text/)
 - Obama, B. (2009). Remarks of President Barack Obama – As Prepared for Delivery
 Address to Joint Session of Congress - 
@@ -10,7 +10,7 @@ Tuesday, February 24th, 2009. [Viewed Online](https://obamawhitehouse.archives.g
 <th>Trump</th><th>Obama</th>
 <tr><td>
 
-Mr. Speaker, Mr. Vice President, Members of Congress, the First Lady of the United States, and Citizens of America:
+Mr. Speaker, Mr. Vice President, Members of Congress, the First Lady of the United States, and Citizens of America:<br><br>
 
 Tonight, as we mark the conclusion of our celebration of Black History Month, we are reminded of our Nation's path toward civil rights and the work that still remains. Recent threats targeting Jewish Community Centers and vandalism of Jewish cemeteries, as well as last week's shooting in Kansas City, remind us that while we may be a Nation divided on policies, we are a country that stands united in condemning hate and evil in all its forms.
 
@@ -370,7 +370,7 @@ Thank you, God bless you, and God Bless these United States.
 
 </td><td>
 
-Madame Speaker, Mr. Vice President, Members of Congress, and the First Lady of the United States:
+Madame Speaker, Mr. Vice President, Members of Congress, and the First Lady of the United States:<br><br>
 
 I’ve come here tonight not only to address the distinguished men and women in this great chamber, but to speak frankly and directly to the men and women who sent us here. 
 
