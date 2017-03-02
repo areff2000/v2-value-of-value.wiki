@@ -15,7 +15,7 @@ Other examples/cases to explore:
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Untangling <a href="https://twitter.com/hashtag/value?src=hash">#value</a> of <a href="https://twitter.com/hashtag/nbn?src=hash">#nbn</a> <a href="https://twitter.com/hashtag/fttp?src=hash">#fttp</a> <a href="https://twitter.com/hashtag/fttn?src=hash">#fttn</a>... <a href="https://twitter.com/hashtag/value?src=hash">#value</a> is subjective and emotional; comments: <a href="https://t.co/rLS1OGJqCZ">https://t.co/rLS1OGJqCZ</a> <a href="https://t.co/3nZHttWbzr">pic.twitter.com/3nZHttWbzr</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/735992427794726917">May 27, 2016</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 - ATO Innovation analysis; the value of seeing the future in the past.
-- Trump vs Obama; the first address to Joint Session of Congress (later ones are State of the Union speeches). What do they value?
+- Trump vs Obama; the first address to Joint Session of Congress (later ones are State of the Union speeches). [What do they value?](https://github.com/areff2000/v2-value-of-value/wiki/Value-in-speeches)
 Text now available: [Trump](http://edition.cnn.com/2017/02/28/politics/donald-trump-speech-transcript-full-text/) (2017) | [Obama](https://obamawhitehouse.archives.gov/the-press-office/remarks-president-barack-obama-address-joint-session-congress) (2009)
 - [Hazel Dooney](http://www.hazeldooney.com) the value of artist as art
 - ANDS: the Value of Research Data 
