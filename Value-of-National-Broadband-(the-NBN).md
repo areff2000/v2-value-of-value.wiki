@@ -1,0 +1,34 @@
+## Background
+
+In 2009, ALP leader Kevin Rudd took an NBN, the National Broadband Network, plan to a Federal Election. Costing $43B, the plan was to rollout fibre to 93% of Australian homes (FTTP), with the remainder covered by wireless and satellite services. Upon winning the 2009 election, NBN Co was formed and the plan commenced. By 2013, a new Coalition government was in place who modified the original plan, on advice from Vertigan (2013) to implement an MTM, multi-technology mix. This MTM would use existing HFC (pay-TV cable) where possible (2.3M house), copper for some 4M homes (FTTN), fibre in new estates (0.5M homes), and some 1.5M homes with FTTP. Wireless and Satellite services were the same as for the Rudd plan. This new plan was expected to rollout some six to eight years sooner than FTTP and be $30B cheaper (NBN 2016, Ferrers 2016, Table 4) than the original Rudd plan.
+
+An extended discussion of the NBN and value is found at: Ferrers (2016).
+
+## FTTP vs FTTN
+
+## Labor FTTP vs Coalition FTTN (MTM)
+Summary of Value Dimensions found in Minister Speeches and Expert Report
+
+<table><tr>
+<th>FTTP</th><th>FTTN/MTM</th>
+<td>
+Equity of access
+Social/national benefits
+High use of data
+Fastest services / use
+Reliability of FTTP to deliver advertised speeds
+More services competition
+
+</td><td>
+Flexible on which tech (MTM)
+Fast enough services to meet current needs, but congestion
+Fastest rollout to reach users quickly
+Lower cost rollout
+No new (future) needs/apps
+No WTP for highest speeds
+Rising costs, delay FTTN
+New tech increasing speed for users (FTTC)
+
+
+</td></tr></table
+
