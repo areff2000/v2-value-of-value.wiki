@@ -1,7 +1,7 @@
 In this section, examples / cases of value are explored/investigated.
 
 1. [Value of smartphones to consumers](https://github.com/areff2000/v2-value-of-value/wiki/Value-in-smartphones-(2004-to-2013)); value dimensions, variation by consumer
-2. Value of national broadband - NBN; FTTP vs FTTN; current value vs future value; gigabit speeds
+2. [Value of national broadband - NBN](https://github.com/areff2000/v2-value-of-value/wiki/Value-of-National-Broadband-(the-Australian-NBN)); FTTP vs FTTN; current value vs future value; gigabit speeds
 3. Value of new products (denting the universe) - Apple; value management, value leadership.
 4. Level Crossing Project; value of local train infrastructure.
 
