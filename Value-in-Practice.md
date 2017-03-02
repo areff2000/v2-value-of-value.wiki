@@ -7,6 +7,8 @@ In this section, examples / cases of value are explored/investigated.
 ![Value Example - Builder logo](http://4.bp.blogspot.com/_KLUESWkNCe4/SjhixVusouI/AAAAAAAAADE/hOOoefjsdNc/s320/buildingValue.jpg)
 <caption>Builder Logo</caption>
 
+<hr width ="100">
+
 Other examples/cases to explore:
 - Lean filmmaking: the value of agile filmmaking [@kylieeddy](http://www.twitter.com/kylieeddy)
 - Layer'd: the value of lean fashion. 
