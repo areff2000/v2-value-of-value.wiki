@@ -6,7 +6,7 @@ Address to Joint Session of Congress -
 Tuesday, February 24th, 2009. [Viewed Online](https://obamawhitehouse.archives.gov/the-press-office/remarks-president-barack-obama-address-joint-session-congress).
 
 
-<table>
+<table valign="Top">
 <th>Trump</th><th>Obama</th>
 <tr><td>
 
