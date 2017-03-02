@@ -6,7 +6,7 @@
 
 History 
 - 3.3.17 17pp text Case 2: Value of NBN 3pp plus data Obama/Trump (13pp). Pickup - ??? more NBN assessment.
-- 17.2.17 14pp. text plus 6pp. pics plus Refs. Case 1 draft in progress.
+- 17.2.17 14pp. text plus 6pp. pics plus Refs. Case 1 (Value in smartphones) draft in progress.
 - 3.2.17 8pp. text plus 5pp. pics.
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">I am writing a <a href="https://twitter.com/hashtag/lbov?src=hash">#lbov</a> a Little Book of Value (75pp) for understanding how to create <a href="https://twitter.com/hashtag/value?src=hash">#value</a> - what <a href="https://twitter.com/hashtag/value?src=hash">#value</a> is? <a href="https://t.co/WcsfbQFfT4">https://t.co/WcsfbQFfT4</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/827311539010965504">February 3, 2017</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
