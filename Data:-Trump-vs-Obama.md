@@ -7,7 +7,7 @@ Tuesday, February 24th, 2009. [Online at](https://obamawhitehouse.archives.gov/t
 
 
 <table>
-<th>Trump</th></th>Obama</th>
+<th>Trump</th><th>Obama</th>
 <tr><td>
 
 asjgnfan
