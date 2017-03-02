@@ -34,7 +34,7 @@ Summary of Value Dimensions found in Minister Speeches ([Fifield](http://www.mit
 
 ## Tools to assess value
 In Ferrers (2016), I introduced two graphical tools to showcase how multi-dimensions could be used to compare complex offerings:
-- a [Radar plot](Content at: http://areff2000.github.io/d3-bubble-plot/radarPlot/), and
+- a [Radar plot](http://areff2000.github.io/d3-bubble-plot/radarPlot/), and
 - an [Aster plot](http://areff2000.github.io/2016/05/16/valuing-fttn-fttp-aster-plot-multidimensional-and-weighted.html).
 
 The radar plot compares two alternatives, in this case FTTP (shown in red) and FTTN (shown in yellow) on a number of dimensions. On some dimensions, one alternative is preferred, while on other dimensions the other alternative is preferred.
