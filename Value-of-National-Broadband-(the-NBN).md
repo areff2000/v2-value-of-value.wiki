@@ -12,26 +12,29 @@ Summary of Value Dimensions found in Minister Speeches ([Fifield](http://www.mit
 <table>
 <th>FTTP</th><th>FTTN/MTM</th>
 <tr><td>
-<br>* Equity of access
-<br>* Social/national benefits
-<br>* High use of data
-<br>* Fastest services / use
-<br>* Reliability of FTTP to deliver advertised speeds
-<br>* More services competition
+<br>* Equity of access (M)
+<br>* Social/national benefits (X)
+<br>* High use of data (X)
+<br>* Fastest services / use (X)
+<br>* Reliability of FTTP to deliver advertised speeds (M)
+<br>* More services competition (X)
+<br>* Internacional comparisons prefer FTTP (M)
 
 </td><td>
-* Flexible on which tech (MTM)
-<br>* Fast enough services to meet current needs, but congestion
-<br>* Fastest rollout to reach users quickly
-<br>* Lower cost rollout
-<br>* No new (future) needs/apps
-<br>* No WTP (willingness to pay) for highest speeds
-<br>* Rising costs, delay FTTN
-<br>* New tech increasing speed for users (FTTC)
+* Flexible on which tech (MTM) (M)
+<br>* Low business and public benefits (X)
+<br>* Fast enough services to meet current needs, but congestion (M)
+<br>* Fastest rollout to reach users quickly (M) / use years sooner (X)
+<br>* Lower cost rollout (M)
+<br>* Improve international rankings (M)
+<br>* No new (future) needs/apps (X)
+<br>* No WTP (willingness to pay) for highest speeds (X)
+<br>* Rising costs, delay FTTN (M)
+<br>* New tech increasing speed for users (FTTC) (M)
 
 
 </td></tr></table>
-
+<caption>Table 1: Minister(M) and Experts(X) value types</caption>
 
 
 ## Tools to assess value
