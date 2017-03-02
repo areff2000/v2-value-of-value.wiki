@@ -1,9 +1,11 @@
 In this section, examples / cases of value are explored/investigated.
 
 1. [Value of smartphones to consumers](https://github.com/areff2000/v2-value-of-value/wiki/Value-in-smartphones-(2004-to-2013)); value dimensions, variation by consumer
-2. [Value of national broadband - NBN](https://github.com/areff2000/v2-value-of-value/wiki/Value-of-National-Broadband-(the-Australian-NBN)); FTTP vs FTTN; current value vs future value; gigabit speeds
+2. [Value of national broadband - NBN](https://github.com/areff2000/v2-value-of-value/wiki/Value-of-National-Broadband-(the-Australian-NBN)); FTTP vs FTTN; current value vs future value; gigabit speeds. Comparing expert and political party opinions and approaches - what value types do they emphasise.
 3. Value of new products (denting the universe) - Apple; value management, value leadership.
 4. Level Crossing Project; value of local train infrastructure.
+5. Obama vs Trump; State of the Union - [What do they value?](https://github.com/areff2000/v2-value-of-value/wiki/Value-in-speeches)
+Text now available: [Trump](http://edition.cnn.com/2017/02/28/politics/donald-trump-speech-transcript-full-text/) (2017) | [Obama](https://obamawhitehouse.archives.gov/the-press-office/remarks-president-barack-obama-address-joint-session-congress) (2009)
 
 ![Value Example - Builder logo](http://4.bp.blogspot.com/_KLUESWkNCe4/SjhixVusouI/AAAAAAAAADE/hOOoefjsdNc/s320/buildingValue.jpg)
 <caption>Builder Logo</caption>
