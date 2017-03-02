@@ -20,14 +20,14 @@ Summary of Value Dimensions found in Minister Speeches ([Fifield](http://www.mit
 <br>* More services competition
 
 </td><td>
-<br>-Flexible on which tech (MTM)
-<br>-Fast enough services to meet current needs, but congestion
-<br>-Fastest rollout to reach users quickly
-<br>-Lower cost rollout
-<br>-No new (future) needs/apps
-<br>-No WTP for highest speeds
-<br>-Rising costs, delay FTTN
-<br>-New tech increasing speed for users (FTTC)
+<br>* Flexible on which tech (MTM)
+<br>* Fast enough services to meet current needs, but congestion
+<br>* Fastest rollout to reach users quickly
+<br>* Lower cost rollout
+<br>* No new (future) needs/apps
+<br>* No WTP for highest speeds
+<br>* Rising costs, delay FTTN
+<br>* New tech increasing speed for users (FTTC)
 
 
 </td></tr></table>
