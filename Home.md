@@ -5,7 +5,7 @@
 - How to contribute? Post a reply on the [blog](http://valman.blogspot.com.au/2017/01/the-little-book-of-value.html). Mail me at: areff2000 [at] yahoo.com. Tweet me at [@valuemgmt](http://twitter.com/valuemgmt).
 
 History 
-- 3.3.17 pickup; Value of NBN
+- 3.3.17 17pp text Value of NBN 3pp plus data Obama/Trump (13pp). Pickup - ??? more NBN assessment.
 - 17.2.17 14pp. text plus 6pp. pics plus Refs. Case 1 draft in progress.
 - 3.2.17 8pp. text plus 5pp. pics.
 
