@@ -36,7 +36,6 @@ Summary of Value Dimensions found in Minister Speeches ([Fifield](http://www.mit
 </td></tr></table>
 <caption>Table 1: Minister(M) and Experts(X) value types</caption>
 
-
 => assess : need to compare to smartphones to see if:
 - any new dimensions
 - are universal dimensions cited; price, function, time, service/reliability
@@ -46,6 +45,10 @@ Summary of Value Dimensions found in Minister Speeches ([Fifield](http://www.mit
 In Ferrers (2016), I introduced two graphical tools to showcase how multi-dimensions could be used to compare complex offerings:
 - a [Radar plot](http://areff2000.github.io/d3-bubble-plot/radarPlot/), and
 - an [Aster plot](http://areff2000.github.io/2016/05/16/valuing-fttn-fttp-aster-plot-multidimensional-and-weighted.html), or the Value Flower.
+
+Need to explain the scales. Which is better - larger or smaller? Larger indicates more value. Where small, this means less value on that dimension. So (give examples)... in the radar chart... in the aster plot ...
+
+What the radar plot shows is... what the aster plot shows is...
 
 The radar plot compares two alternatives, in this case FTTP (shown in red) and FTTN (shown in yellow) on a number of dimensions. On some dimensions, one alternative is preferred, while on other dimensions the other alternative is preferred. The overall value is shown by the size of the radar shadow created by linking the scores on each dimension together. 
 <br>
@@ -64,8 +67,11 @@ You can create your own radar chart by changing the values in the html source wh
 <caption>Figure 2: Aster Plot (Value Flower) of FTTP vs FTTN - comparing outcomes on multiple value dimensions</caption><br>
 
 ## Value Flower
+The many petals of the aster plot seemed to me like petals on a flower. So I called the aster plot a 'Value Flower'.
 The Value Flower is a multi-dimensional, dynamic value analysis tool. It uses two Aster charts to compare the value of two complex multi-dimensional value targets, in this case FTTN and FTTP broadband systems. The code and explanation for the Value Flower has a long term home at [figshare](https://doi.org/10.6084/m9.figshare.3425663.v1) and can be referenced as: Ferrers, R; Best, B; Abercrombie, P; Regetz, J (2016): Value Flower; a multi-dimensional dynamic value analysis tool. figshare.
 [https://doi.org/10.6084/m9.figshare.3425663.v1](https://doi.org/10.6084/m9.figshare.3425663.v1)
+
+Explain why dynamic...
 
 ### Use the Value Flower
 To insert this image:<br> 
