@@ -2,13 +2,13 @@
 
 In 2009, ALP leader Kevin Rudd took an NBN, the National Broadband Network, plan to a Federal Election. Costing $43B, the plan was to rollout fibre to 93% of Australian homes (FTTP), with the remainder covered by wireless and satellite services. Upon winning the 2009 election, NBN Co was formed and the plan commenced. By 2013, a new Coalition government was in place who modified the original plan, on advice from [Vertigan](https://www.communications.gov.au/departmental-news/independent-cost-benefit-analysis-nbn) (2014) to implement an MTM, multi-technology mix. This MTM would use existing HFC (pay-TV cable) where possible (2.3M house), copper for some 4M homes (FTTN), fibre in new estates (0.5M homes), and some 1.5M homes with FTTP. Wireless and Satellite services were the same as for the Rudd plan. This new plan was expected to rollout some six to eight years sooner than FTTP and be $30B cheaper (NBN 2016, Ferrers 2016, Table 4) than the original Rudd plan.
 
-An extended discussion of the NBN and value is found at: Ferrers (2016).
+An extended discussion of the NBN and value is found at: [Ferrers](http://dx.doi.org/10.18080/ajtde.v4n2.55) (2016) in the Australian Journal of Telecommunications and the Digital Economy, June pre-election NBN Edition.
 
 ## FTTP vs FTTN
 
 ## Labor FTTP vs Coalition FTTN (MTM)
 Summary of Value Dimensions found in Minister Speeches ([Fifield](http://www.mitchfifield.com/Media/Speeches/tabid/71/articleType/ArticleView/articleId/1136/SPEECH--CommsDay-Summit-2016.aspx
-) (2016) and [Clare](http://www.jasonclare.com.au/media/speeches/2958-speech-from-sonny-bill-williams-to-the-fonz-how-malcolm-turnbull-made-a-mess-of-the-nbn-commsday-summit-sydney-)(2016)) and Expert Reports ([McKinsey](https://web.archive.org/web/20100511033523/http://www.dbcde.gov.au/broadband/national_broadband_network/national_broadband_network_implementation_study) (2010) and [Vertigan](https://www.communications.gov.au/departmental-news/independent-cost-benefit-analysis-nbn) (2014). Source: Ferrers (2016) Table 5.
+) (2016) and [Clare](http://www.jasonclare.com.au/media/speeches/2958-speech-from-sonny-bill-williams-to-the-fonz-how-malcolm-turnbull-made-a-mess-of-the-nbn-commsday-summit-sydney-)(2016)) and Expert Reports ([McKinsey](https://web.archive.org/web/20100511033523/http://www.dbcde.gov.au/broadband/national_broadband_network/national_broadband_network_implementation_study) (2010) and [Vertigan](https://www.communications.gov.au/departmental-news/independent-cost-benefit-analysis-nbn) (2014). Source: Ferrers (2016) Table 5, Appendix 9.
 
 <table>
 <th>FTTP</th><th>FTTN/MTM</th>
