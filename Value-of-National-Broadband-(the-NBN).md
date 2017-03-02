@@ -35,7 +35,7 @@ Summary of Value Dimensions found in Minister Speeches ([Fifield](http://www.mit
 ## Tools to assess value
 In Ferrers (2016), I introduced two graphical tools to showcase how multi-dimensions could be used to compare complex offerings:
 - a [Radar plot](http://areff2000.github.io/d3-bubble-plot/radarPlot/), and
-- an [Aster plot](http://areff2000.github.io/2016/05/16/valuing-fttn-fttp-aster-plot-multidimensional-and-weighted.html).
+- an [Aster plot](http://areff2000.github.io/2016/05/16/valuing-fttn-fttp-aster-plot-multidimensional-and-weighted.html), or the Value Flower.
 
 The radar plot compares two alternatives, in this case FTTP (shown in red) and FTTN (shown in yellow) on a number of dimensions. On some dimensions, one alternative is preferred, while on other dimensions the other alternative is preferred.
 
@@ -51,7 +51,7 @@ You can create your own radar chart by changing the values in the html source wh
 <caption>Figure 2: Aster Plot of FTTP vs FTTN - comparing outcomes on multiple value dimensions</caption><br>
 
 ## Value Flower
-I call this double Aster chart, comparing two value targets a Value Flower. The Value Flower is a multi-dimensional, dynamic value analysis tool. It uses two Aster charts to compare the value of two complex multi-dimensional value targets, in this case FTTN and FTTP broadband systems. The code and explanation for the Value Flower has a long term home at [figshare](https://doi.org/10.6084/m9.figshare.3425663.v1) and can be referenced as: Ferrers, R; Best, B; Abercrombie, P; Regetz, J (2016): Value Flower; a multi-dimensional dynamic value analysis tool. figshare.
+The Value Flower is a multi-dimensional, dynamic value analysis tool. It uses two Aster charts to compare the value of two complex multi-dimensional value targets, in this case FTTN and FTTP broadband systems. The code and explanation for the Value Flower has a long term home at [figshare](https://doi.org/10.6084/m9.figshare.3425663.v1) and can be referenced as: Ferrers, R; Best, B; Abercrombie, P; Regetz, J (2016): Value Flower; a multi-dimensional dynamic value analysis tool. figshare.
 [https://doi.org/10.6084/m9.figshare.3425663.v1](https://doi.org/10.6084/m9.figshare.3425663.v1)
 
 ### Use the Value Flower
@@ -68,8 +68,8 @@ To insert this image:<br>
 `<tr><td></table>`
 
 Creating a visualisation of FTTN vs FTTP, using an Aster Plot.
--**Strengths**: An Aster plot is multi-dimensional like a radar plot, but can assign a weighting to dimensions. You can see the weightings in the Key to Figure 2.
--**Weakness**: An Aster plot can only show one Value target at a time. This problem was solved by using a table to bring two images together. Each image was loaded from a different page. See Code above.
+<br>**Strengths**: An Aster plot is multi-dimensional like a radar plot, but can assign a weighting to dimensions. You can see the weightings in the Key to Figure 2.
+<br>**Weakness**: An Aster plot can only show one Value target at a time. This problem was solved by using a table to bring two images together. Each image was loaded from a different page. See Code above.
 
 To amend the data, and play with the Aster Chart, you need the following files:
 Download the files at: [https://github.com/areff2000/d3-bubble-plot/tree/gh-pages/valueFlower](https://github.com/areff2000/d3-bubble-plot/tree/gh-pages/valueFlower)
