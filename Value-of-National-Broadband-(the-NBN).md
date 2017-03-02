@@ -45,3 +45,18 @@ To insert this image:<br>
 `<iframe width="800" height="800" frameborder="0" scrolling="no" src="http://areff2000.github.io/d3-bubble-plot/radarPlot/"></iframe>`
 
 You can create your own radar chart by changing the values in the html source which is [here](http://areff2000.github.io/d3-bubble-plot/radarPlot/).
+
+![Figure 2: Aster Plot ](http://telsoc.org/sites/default/files/styles/large/public/images/tja/55-513-1-sp.jpg?itok=alVop8O3)
+![](http://telsoc.org/sites/default/files/styles/large/public/images/tja/55-512-1-sp.jpg?itok=SaRciO1l)
+<caption>Figure 2: Aster Plot of FTTP vs FTTN - comparing outcomes on multiple value dimensions</caption><br>
+To insert this image:<br> 
+`<table>`
+`<th>FTTP</th><th>FTTN</th>`
+`<tr><td>`
+`<iframe width="600" height="600" frameborder="0" scrolling="no" src="http://areff2000.github.io/d3-bubble-plot/valueFlower/indexFTTP.html"></iframe>`
+`</td>`
+`<td>`
+`<iframe width="600" height="600" frameborder="0" scrolling="no" src="http://areff2000.github.io/d3-bubble-plot/valueFlower/indexFTTN.html"></iframe>`
+`</td>`
+`</tr>`
+`<tr><td></table>`
