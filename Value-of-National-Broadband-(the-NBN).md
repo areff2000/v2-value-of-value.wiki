@@ -64,12 +64,12 @@ To insert this image:<br>
 You can create your own radar chart by changing the values in the html source which is [here](http://areff2000.github.io/d3-bubble-plot/valueFlower/indexFTTP.html).
 
 Creating a visualisation of FTTN vs FTTP, using an Aster Plot.
-Strengths: An Aster plot is multi-dimensional like a radar plot, but can assign a weighting to dimensions.
-Weakness: An Aster plot can only show one Value target at a time. This problem was solved by using a table to bring two images together. Each image was loaded from a different page. See Code above.
+**Strengths**: An Aster plot is multi-dimensional like a radar plot, but can assign a weighting to dimensions. You can see the weightings in the Key to Figure 2.
+**Weakness**: An Aster plot can only show one Value target at a time. This problem was solved by using a table to bring two images together. Each image was loaded from a different page. See Code above.
 
 To amend the data, and play with the Aster Chart, you need the following files:
 Download the files at: [https://github.com/areff2000/d3-bubble-plot/tree/gh-pages/valueFlower](https://github.com/areff2000/d3-bubble-plot/tree/gh-pages/valueFlower)
-style.css | 
-**Data**: aster_dataFTTN.csv | aster_dataFTTP.csv
-**Javascript**: drawFTTN.js | drawFTTP.js
-**Html**: indexFTTN.html | indexFTTP.html
+- **Stylesheet**: style.css | 
+- **Data**: aster_dataFTTN.csv | aster_dataFTTP.csv
+- **Javascript**: drawFTTN.js | drawFTTP.js
+- **Html**: indexFTTN.html | indexFTTP.html
