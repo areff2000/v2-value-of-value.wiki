@@ -59,9 +59,9 @@ To insert this image:<br>
 
 You can create your own radar chart by changing the values in the html source which is [here](http://areff2000.github.io/d3-bubble-plot/radarPlot/).
 
-![Figure 2: Aster Plot ](http://telsoc.org/sites/default/files/styles/large/public/images/tja/55-513-1-sp.jpg?itok=alVop8O3)
+![Figure 2: Aster Plot (Value Flower) ](http://telsoc.org/sites/default/files/styles/large/public/images/tja/55-513-1-sp.jpg?itok=alVop8O3)
 ![](http://telsoc.org/sites/default/files/styles/large/public/images/tja/55-512-1-sp.jpg?itok=SaRciO1l)
-<caption>Figure 2: Aster Plot of FTTP vs FTTN - comparing outcomes on multiple value dimensions</caption><br>
+<caption>Figure 2: Aster Plot (Value Flower) of FTTP vs FTTN - comparing outcomes on multiple value dimensions</caption><br>
 
 ## Value Flower
 The Value Flower is a multi-dimensional, dynamic value analysis tool. It uses two Aster charts to compare the value of two complex multi-dimensional value targets, in this case FTTN and FTTP broadband systems. The code and explanation for the Value Flower has a long term home at [figshare](https://doi.org/10.6084/m9.figshare.3425663.v1) and can be referenced as: Ferrers, R; Best, B; Abercrombie, P; Regetz, J (2016): Value Flower; a multi-dimensional dynamic value analysis tool. figshare.
