@@ -12,12 +12,12 @@ Summary of Value Dimensions found in Minister Speeches ([Fifield](http://www.mit
 <table>
 <th>FTTP</th><th>FTTN/MTM</th>
 <tr><td>
-- Equity of access
-- Social/national benefits
-- High use of data
--Fastest services / use
--Reliability of FTTP to deliver advertised speeds
--More services competition
+* Equity of access
+* Social/national benefits
+* High use of data
+* Fastest services / use
+* Reliability of FTTP to deliver advertised speeds
+* More services competition
 
 </td><td>
 -Flexible on which tech (MTM)
