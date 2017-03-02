@@ -12,9 +12,9 @@ Summary of Value Dimensions found in Minister Speeches and Expert Reports ([McKi
 <table>
 <th>FTTP</th><th>FTTN/MTM</th>
 <tr><td>
--Equity of access
--Social/national benefits
--High use of data
+- Equity of access
+- Social/national benefits
+- High use of data
 -Fastest services / use
 -Reliability of FTTP to deliver advertised speeds
 -More services competition
