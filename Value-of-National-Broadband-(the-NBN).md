@@ -25,7 +25,7 @@ Summary of Value Dimensions found in Minister Speeches ([Fifield](http://www.mit
 <br>* Fastest rollout to reach users quickly
 <br>* Lower cost rollout
 <br>* No new (future) needs/apps
-<br>* No WTP for highest speeds
+<br>* No WTP (willingness to pay) for highest speeds
 <br>* Rising costs, delay FTTN
 <br>* New tech increasing speed for users (FTTC)
 
