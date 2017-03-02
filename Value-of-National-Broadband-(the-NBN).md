@@ -7,7 +7,8 @@ An extended discussion of the NBN and value is found at: Ferrers (2016).
 ## FTTP vs FTTN
 
 ## Labor FTTP vs Coalition FTTN (MTM)
-Summary of Value Dimensions found in Minister Speeches and Expert Reports ([McKinsey (2010)](https://web.archive.org/web/20100511033523/http://www.dbcde.gov.au/broadband/national_broadband_network/national_broadband_network_implementation_study) and [Vertigan](https://www.communications.gov.au/departmental-news/independent-cost-benefit-analysis-nbn) (2014).
+Summary of Value Dimensions found in Minister Speeches ([Fifield](http://www.mitchfifield.com/Media/Speeches/tabid/71/articleType/ArticleView/articleId/1136/SPEECH--CommsDay-Summit-2016.aspx
+) (2016) and [Clare](http://www.jasonclare.com.au/media/speeches/2958-speech-from-sonny-bill-williams-to-the-fonz-how-malcolm-turnbull-made-a-mess-of-the-nbn-commsday-summit-sydney-)(2016)) and Expert Reports ([McKinsey](https://web.archive.org/web/20100511033523/http://www.dbcde.gov.au/broadband/national_broadband_network/national_broadband_network_implementation_study) (2010) and [Vertigan](https://www.communications.gov.au/departmental-news/independent-cost-benefit-analysis-nbn) (2014). Source: Ferrers (2016) Table 5.
 
 <table>
 <th>FTTP</th><th>FTTN/MTM</th>
