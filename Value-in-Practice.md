@@ -14,7 +14,7 @@ Text now available: [Trump](http://edition.cnn.com/2017/02/28/politics/donald-tr
 <th>Case</th><th>Case Type</th><th>Lesson learned</th>
 <tr><td>
 Smartphones
-<br>NBN
+NBN
 <br>Trump vs Obama
 
 </td><td>
@@ -26,6 +26,7 @@ New Technology ($500 - $1000)
 
 Value varies by person (is subjective)
 <br>Value is multi-dimensional (is complex; 12 dimensions)
+<br>Value applies to the big and the small
 <br>Value shifts over time
  
 
@@ -35,7 +36,7 @@ Value varies by person (is subjective)
 ![Value Example - Builder logo](http://4.bp.blogspot.com/_KLUESWkNCe4/SjhixVusouI/AAAAAAAAADE/hOOoefjsdNc/s320/buildingValue.jpg)
 <caption>Builder Logo</caption>
 
-![Value Example - datives guidelines](http://infobeautiful4.s3.amazonaws.com/2015/05/2552_What-Makes-a-Good-Infoviz-frame02.png)
+![Value Example - datavis guidelines](http://infobeautiful4.s3.amazonaws.com/2015/05/2552_What-Makes-a-Good-Infoviz-frame02.png)
 <caption>Datavis Guidelines - what makes datavis good (i.e. value)?</caption>
 
 <hr width ="100">
