@@ -13,14 +13,14 @@ Apple use value language in the way they talk:
 - which ones do the emphasise? beauty, simplicity, novelty, better/significant (overall value)
 (could do a count here to compare times mentioned)
 
-<table><th>Smartphones Value</th><th>Apple Value</th>
-<tr><td>Overall value</td><td>better, the best, great products</td></tr>
+<table><th>Smartphones Value - Consumer language</th><th>Apple Value - Great products</th>
+<tr><td>Overall value</td><td>better, the best, great products; emphasis</td></tr>
 <tr><td>price</td><td>less expensive - iPad Mini - Cook vs Jobs differentiator</td></tr>
 <tr><td>function</td><td>?? - useful</td></tr>
 <tr><td>time/convenience</td><td>?? - fast</td></tr>
 <tr><td>service/reliability</td><td>??</td></tr>
 <tr><td>beauty</td><td>yes</td></tr>
-<tr><td>power</td><td>yes - powerful</td></tr>
+<tr><td>power</td><td>yes - powerful, easy to use</td></tr>
 <tr><td>community</td><td>??</td></tr>
 <tr><td>simplicity</td><td>yes - "very very simple focus"</td></tr>
 <tr><td>novelty</td><td>"Doing something that’s different is actually relatively easy": necessary to have novelty but not sufficient for Apple's achieving better or great products </td></tr>
