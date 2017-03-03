@@ -31,8 +31,8 @@ New Technology ($500 - $1000)
 Value varies by person (is subjective)
 <br>Value is multi-dimensional (is complex; 12 dimensions)
 <br>Value applies to the big and the small
-<br>Value shifts over time
-<br>Value thinking as culture
+<br>Value shifts over time - the value conversation - value management
+<br>Value thinking as culture - value leadership
  
 
 </td></tr></table>
