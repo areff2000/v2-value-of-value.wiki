@@ -10,7 +10,7 @@ Text now available: [Trump](http://edition.cnn.com/2017/02/28/politics/donald-tr
 6. - 10. Yet to add.
 
 ###Suggest a Value Case
-If you have a case to add, email me at: richard.ferrers [at] monash.edu, tweet me at @valuemgmt, or comment at the Value Management blog.
+If you have a case to add, email me at: richard.ferrers [at] monash.edu, tweet me at @valuemgmt, or comment at the Value Management [blog](http://valman.blogspot.com.au/2017/01/the-little-book-of-value.html).
 
 ###Value Example 1
 ![Value Example - Builder logo](http://4.bp.blogspot.com/_KLUESWkNCe4/SjhixVusouI/AAAAAAAAADE/hOOoefjsdNc/s320/buildingValue.jpg)
