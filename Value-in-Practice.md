@@ -16,18 +16,19 @@ Text now available: [Trump](http://edition.cnn.com/2017/02/28/politics/donald-tr
 Smartphones
 NBN
 <br>Trump vs Obama
-
+<br>Apple
 </td><td>
 New Technology ($500 - $1000)
 <br>Massive Infrastructure ($43B)
 <br>Personal/Political Opinion
-
+<br>Value in corporate culture
 </td><td>
 
 Value varies by person (is subjective)
 <br>Value is multi-dimensional (is complex; 12 dimensions)
 <br>Value applies to the big and the small
 <br>Value shifts over time
+<br>Value thinking as culture
  
 
 </td></tr></table>
