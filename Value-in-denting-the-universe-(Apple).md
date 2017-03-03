@@ -1,11 +1,45 @@
+###Value Language
 Apple use value language in the way they talk: 
+- better, the best, great products; "just want to build great products"
+- enrich
+- beautiful, easy to use, powerful
+- significant contribution, compelling??
+- "just how much we care" [Apple Video Macbook Pro]??
+- advancing humanity
 
+### Compare Apple Value language to smartphone Value Dimensions
+- any new ones?? great products -> seems like overall value (but excluding price).
+- any smartphone ones not covered?? price, service/reliability, community, duty, need
+- which ones do the emphasise? beauty, simplicity, novelty, better/significant (overall value)
+(could do a count here to compare times mentioned)
+
+<table><th>Smartphones Value</th><th>Apple Value</th>
+<tr><td>Overall value</td><td>better, the best, great products</td></tr>
+<tr><td>price</td><td>less expensive - iPad Mini - Cook vs Jobs differentiator</td></tr>
+<tr><td>function</td><td>?? - useful</td></tr>
+<tr><td>time/convenience</td><td>?? - fast</td></tr>
+<tr><td>service/reliability</td><td>??</td></tr>
+<tr><td>beauty</td><td>yes</td></tr>
+<tr><td>power</td><td>yes - powerful</td></tr>
+<tr><td>community</td><td>??</td></tr>
+<tr><td>simplicity</td><td>yes - "very very simple focus"</td></tr>
+<tr><td>novelty</td><td>"Doing something that’s different is actually relatively easy": necessary but not sufficient</td></tr>
+<tr><td>duty</td><td>??</td></tr>
+<tr><td>need</td><td>??</td></tr>
+<tr><td>emotion</td><td>yes - "just how much we care"</td></tr>
+</table>
+
+
+###Value Language
 -  "We strive to create products that are the best in every way. Products that are beautiful, easy to use and powerful. " [1]
 -  "We want to leave the world better than we found it. " [2]
 -  "I think when we build something we love and that others love then we have done our job. For us it matters that people use our products. We really want to enrich people’s lives." [3]
 - Cook: CEO Tim Cook: Q1/15 Earnings Call. Seeking Alpha (2015) Apple's "mission is to make the greatest products on earth & enrich the lives of others”
 - Apple's Cook on Value:"base principle: we will only do a few things...where we can make a significant contribution.. to society at large...[Apple's] DNA: is a maniacal focus on making the best products..enriching people’s lives..."  (Tyrangiel 2012)
 - Cook: “I just want to build great products,” Cook says. “I think if we do that, then the other... revenue, profit or stock price... lead to those" (20 May 2012)
+- Tim Cook CEO, his company, Apple, is one that believed deeply in “advancing humanity.” Richtel and Chen (2014)
+- Mr. Cook “thought the world would love a smaller and less expensive tablet,” Richtel and Chen (2014)
+- [shareholder asked if] "Apple should avoid embracing environmental causes that lacked a clear profit motive"; Cook replied - “We do things because they’re just and right...If you want me to make decisions that have a clear R.O.I., then you should get out of the stock, just to be plain and simple.” Richtel and Chen (2014). Also accessibility cited as similar case.
 - "Doing something that’s different is actually relatively easy and relatively fast, and that’s tempting...There’s a number of designs that we explored that conceptually make sense. But then when we lived on them for a while, sort of pragmatically and day to day, [they] are sometimes less compelling. This is something [we] lived on for quite a while before we did any of the prototypes. You really notice or become aware [of] something’s value when you switch back to a more traditional keyboard.... _What we won’t do is just do something different that’s no better_.
 I’ve talked about this before, and Apple has talked about this before: Doing something that’s different is actually relatively easy and relatively fast, and that’s tempting." Guglielmo (2016)
 - Jony Ive -> Steve Jobs: Attributes of Jobs that were 'essentially him': “It was his very, very simple focus on trying to make something beautiful & great” Bergen(2015).
@@ -22,5 +56,6 @@ Discussed in Ferrers (2014) and Ferrers (2015).
 - 6 Grobart, S. (2013) Apple's Jony Ive and Craig Federighi: the complete interview. Bloomberg Businessweek. Online at: https://www.bloomberg.com/news/articles/2013-09-25/apples-jonathan-ive-and-craig-federighi-the-complete-interview
 - 7 Seeking Alpha (2015). Earnings Call transcript. Online at: http://www.nasdaq.com/aspx/call-transcript.aspx?StoryId=2856006&Title=apple-s-aapl-ceo-tim-cook-on-q1-2015-results-earnings-call-transcript
 - 8 Tyrangiel, J. (2012). Tim Cook's Freshman Year: The Apple CEO Speaks. Online at: https://www.bloomberg.com/news/articles/2012-12-06/tim-cooks-freshman-year-the-apple-ceo-speaks
+- Richtel, M. & Chen, B. (2014). Tim Cook, Making Apple his own. New York Times. Online at: https://www.nytimes.com/2014/06/15/technology/tim-cook-making-apple-his-own.html?_r=1
 - Ferrers, R. (2014). What Consumers Value: Learning from Ten Years of Smartphones (April 23, 2014). Available at SSRN: https://ssrn.com/abstract=2512068 or http://dx.doi.org/10.2139/ssrn.2512068
 - Ferrers, R. (2015). Managing 21st Century Innovation: Lessons from Ten Years of Smartphones (April 16, 2015). Available at SSRN: https://ssrn.com/abstract=2595440 or http://dx.doi.org/10.2139/ssrn.2595440
