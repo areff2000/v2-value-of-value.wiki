@@ -8,6 +8,10 @@ In this section, examples / cases of value are explored/investigated.
 5. Obama vs Trump; State of the Union (address to Joint Session of Congress) - [What do they value?](https://github.com/areff2000/v2-value-of-value/wiki/Value-in-speeches)
 Text now available: [Trump](http://edition.cnn.com/2017/02/28/politics/donald-trump-speech-transcript-full-text/) (2017) | [Obama](https://obamawhitehouse.archives.gov/the-press-office/remarks-president-barack-obama-address-joint-session-congress) (2009)
 
+###Value Example 1
+![Value Example - Builder logo](http://4.bp.blogspot.com/_KLUESWkNCe4/SjhixVusouI/AAAAAAAAADE/hOOoefjsdNc/s320/buildingValue.jpg)
+<caption>Builder Logo</caption>
+
 ##Lessons from Value Cases
 
 <table>
@@ -33,9 +37,7 @@ Value varies by person (is subjective)
 
 </td></tr></table>
 
-###Value Examples
-![Value Example - Builder logo](http://4.bp.blogspot.com/_KLUESWkNCe4/SjhixVusouI/AAAAAAAAADE/hOOoefjsdNc/s320/buildingValue.jpg)
-<caption>Builder Logo</caption>
+###Value Example 2
 
 ![Value Example - datavis guidelines](http://infobeautiful4.s3.amazonaws.com/2015/05/2552_What-Makes-a-Good-Infoviz-frame02.png)
 <caption>Datavis Guidelines - what makes datavis good (i.e. value)?</caption>
