@@ -12,7 +12,7 @@ Text now available: [Trump](http://edition.cnn.com/2017/02/28/politics/donald-tr
 
 <table>
 <th>Case</th><th>Case Type</th><th>Lesson learned</th>
-<td>
+<tr><td>
 Smartphones
 <br>NBN
 <br>Trump vs Obama
