@@ -1,3 +1,4 @@
+##Value Cases explored
 In this section, examples / cases of value are explored/investigated.
 
 1. [Value of smartphones to consumers](https://github.com/areff2000/v2-value-of-value/wiki/Value-in-smartphones-(2004-to-2013)); value dimensions, variation by consumer
@@ -6,6 +7,29 @@ In this section, examples / cases of value are explored/investigated.
 4. Level Crossing Project; value of local train infrastructure.
 5. Obama vs Trump; State of the Union (address to Joint Session of Congress) - [What do they value?](https://github.com/areff2000/v2-value-of-value/wiki/Value-in-speeches)
 Text now available: [Trump](http://edition.cnn.com/2017/02/28/politics/donald-trump-speech-transcript-full-text/) (2017) | [Obama](https://obamawhitehouse.archives.gov/the-press-office/remarks-president-barack-obama-address-joint-session-congress) (2009)
+
+##Lessons from Value Cases
+
+<table>
+<th>Case</th><th>Case Type</th><th>Lesson learned</th>
+<td>
+Smartphones
+<br>NBN
+<br>Trump vs Obama
+
+</td><td>
+New Technology ($500 - $1000)
+<br>Massive Infrastructure ($43B)
+<br>Personal/Political Opinion
+
+</td><td>
+
+Value varies by person (is subjective)
+<br>Value is multi-dimensional (is complex; 12 dimensions)
+<br>Value shifts over time
+ 
+
+</td></tr></table>
 
 ###Value Examples
 ![Value Example - Builder logo](http://4.bp.blogspot.com/_KLUESWkNCe4/SjhixVusouI/AAAAAAAAADE/hOOoefjsdNc/s320/buildingValue.jpg)
