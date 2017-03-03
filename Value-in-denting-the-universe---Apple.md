@@ -3,6 +3,13 @@ Apple use value language in the way they talk:
 -  "We strive to create products that are the best in every way. Products that are beautiful, easy to use and powerful. " [1]
 -  "We want to leave the world better than we found it. " [2]
 -  "I think when we build something we love and that others love then we have done our job. For us it matters that people use our products. We really want to enrich people’s lives." [3]
+- Cook: CEO Tim Cook: Q1/15 Earnings Call. Seeking Alpha (2015) Apple's "mission is to make the greatest products on earth & enrich the lives of others”
+- Apple's Cook on Value:"base principle: we will only do a few things...where we can make a significant contribution.. to society at large...[Apple's] DNA: is a maniacal focus on making the best products..enriching people’s lives..."  (Tyrangiel 2012)
+- Cook: “I just want to build great products,” Cook says. “I think if we do that, then the other... revenue, profit or stock price... lead to those"
+- "Doing something that’s different is actually relatively easy and relatively fast, and that’s tempting...There’s a number of designs that we explored that conceptually make sense. But then when we lived on them for a while, sort of pragmatically and day to day, [they] are sometimes less compelling. This is something [we] lived on for quite a while before we did any of the prototypes. You really notice or become aware [of] something’s value when you switch back to a more traditional keyboard.... _What we won’t do is just do something different that’s no better_.
+I’ve talked about this before, and Apple has talked about this before: Doing something that’s different is actually relatively easy and relatively fast, and that’s tempting." Guglielmo (2016)
+- Jony Ive -> Steve Jobs: Attributes of Jobs that were 'essentially him': “It was his very, very simple focus on trying to make something beautiful & great” Bergen(2015).
+- Jony Ive: "..you can’t call out by attribute/name areas of value. But I do think..we sense when somebody has cared. And one thing that is incontrovertible is how much we’ve cared. But I think that when you use a product where there has been just tremendous care taken with its development and finally where it ends up, you may struggle to say, “Why might you like it?” But I do think that people know. They know about its biography at some level. They know what it took to get it there." Grobart (2013)
 
 Discussed in Ferrers (2014) and Ferrers (2015).
 
@@ -10,5 +17,10 @@ Discussed in Ferrers (2014) and Ferrers (2015).
 - 1 Viewed online at: apple.com/environment 23.04.2014.
 - 2 Viewed online at: apple.com [homepage message] 23.04.2014.
 - 3 Apple Chiefs Discuss Strategy, Market Share - and the New iPhones, BusinessWeek, Sept. 19, 2013. Online at: http://mobile.businessweek.com/articles/2013-09-19/cook-ive-and-federighi-on- the-new-iphone-and-apples-once-and-future-strategy
+- 4 Guglielmo, C. (2016). Jony Ive talks about putting the Apple 'touch' on Macbook Pro. CNET. Online at: https://www.cnet.com/special-reports/jony-ive-talks-about-putting-the-apple-touch-on-the-macbook-pro/
+- 5 Bergen, M. (2015). Apple's Jony Ive Remembering Steve Jobs: 'There wasn't this grand plan of winning'. Recode. Online at: http://www.recode.net/2015/10/7/11619348/apples-jony-ive-remembers-steve-jobs-there-wasnt-this-grand-plan-of
+- 6 Grobart, S. (2013) Apple's Jony Ive and Craig Federighi: the complete interview. Bloomberg Businessweek. Online at: https://www.bloomberg.com/news/articles/2013-09-25/apples-jonathan-ive-and-craig-federighi-the-complete-interview
+- 7 Seeking Alpha (2015). Earnings Call transcript. Online at: http://www.nasdaq.com/aspx/call-transcript.aspx?StoryId=2856006&Title=apple-s-aapl-ceo-tim-cook-on-q1-2015-results-earnings-call-transcript
+- 8 Tyrangiel, J. (2012). Tim Cook's Freshman Year: The Apple CEO Speaks. Online at: https://www.bloomberg.com/news/articles/2012-12-06/tim-cooks-freshman-year-the-apple-ceo-speaks
 - Ferrers, R. (2014). What Consumers Value: Learning from Ten Years of Smartphones (April 23, 2014). Available at SSRN: https://ssrn.com/abstract=2512068 or http://dx.doi.org/10.2139/ssrn.2512068
 - Ferrers, R. (2015). Managing 21st Century Innovation: Lessons from Ten Years of Smartphones (April 16, 2015). Available at SSRN: https://ssrn.com/abstract=2595440 or http://dx.doi.org/10.2139/ssrn.2595440
