@@ -10,7 +10,7 @@ Text now available: [Trump](http://edition.cnn.com/2017/02/28/politics/donald-tr
 
 ###Value Example 1
 ![Value Example - Builder logo](http://4.bp.blogspot.com/_KLUESWkNCe4/SjhixVusouI/AAAAAAAAADE/hOOoefjsdNc/s320/buildingValue.jpg)
-<caption>Figure 1: Builder Logo</caption>
+<caption>Figure 1: Builder Logo - evoking value</caption>
 
 ##Lessons from Value Cases
 
@@ -40,7 +40,7 @@ Value varies by person (is subjective)
 ###Value Example 2
 
 ![Value Example - datavis guidelines](http://infobeautiful4.s3.amazonaws.com/2015/05/2552_What-Makes-a-Good-Infoviz-frame02.png)
-<caption>Figure 2: Datavis Guidelines - what makes datavis good (i.e. value)? Source: [InformationIsBeautiful.net](http://www.informationisbeautiful.net/visualizations/what-makes-a-good-data-visualization/) [Licence](http://www.informationisbeautiful.net/licensing/)</caption>
+<caption>Figure 2: Datavis Guidelines - what makes datavis good (i.e. value)? Beautiful, Interesting, New, Simple, Honest. Source: [InformationIsBeautiful.net](http://www.informationisbeautiful.net/visualizations/what-makes-a-good-data-visualization/) [Licence](http://www.informationisbeautiful.net/licensing/)</caption>
 
 <hr width ="100">
 
