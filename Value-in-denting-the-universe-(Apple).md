@@ -23,7 +23,7 @@ Apple use value language in the way they talk:
 <tr><td>power</td><td>yes - powerful</td></tr>
 <tr><td>community</td><td>??</td></tr>
 <tr><td>simplicity</td><td>yes - "very very simple focus"</td></tr>
-<tr><td>novelty</td><td>"Doing something that’s different is actually relatively easy": necessary but not sufficient</td></tr>
+<tr><td>novelty</td><td>"Doing something that’s different is actually relatively easy": necessary to have novelty but not sufficient for Apple's achieving better or great products </td></tr>
 <tr><td>duty</td><td>??</td></tr>
 <tr><td>need</td><td>??</td></tr>
 <tr><td>emotion</td><td>yes - "just how much we care"</td></tr>
