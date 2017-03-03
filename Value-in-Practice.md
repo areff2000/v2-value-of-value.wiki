@@ -60,7 +60,7 @@ Value varies by person (is subjective)
 - ATO Innovation analysis; the value of seeing the future in the past.
 - [Hazel Dooney](http://www.hazeldooney.com) the value of artist as art
 - ANDS: the Value of Research Data 
--- Ross Interview; ANDS website says you "add value to research data". What does value mean to you? (3 min video)
+-- Ross Interview; ANDS website says you "add value to research data". What does value mean to you? (3 min video). Case: Opening up the VCA film repository.
 - Nemo: the value of street art
 - The Conversation: Academic rigour, journalistic flair; 2.5M readers per month, Uni funded online newspaper (Apr '15)
 - Digital Science; figshare, altmetric, Symplectic Elements; especially connections between projects and global vision; The Future of Digital Research: Innovations in Research Management (Apr '15)
