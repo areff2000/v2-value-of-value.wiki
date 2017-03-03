@@ -1,5 +1,5 @@
 ##Value Cases explored
-In this section, examples / cases of value are explored/investigated.
+In this section, ten examples / cases of value are explored/investigated.
 
 1. [Value of smartphones to consumers](https://github.com/areff2000/v2-value-of-value/wiki/Value-in-smartphones-(2004-to-2013)); value dimensions, variation by consumer
 2. [Value of national broadband - NBN](https://github.com/areff2000/v2-value-of-value/wiki/Value-of-National-Broadband-(the-Australian-NBN)); FTTP vs FTTN; current value vs future value; gigabit speeds. Comparing expert and political party opinions and approaches - what value types do they emphasise? Two multi-dimensional value analysis tools - radar/aster plot. The Value Flower tool.
@@ -7,6 +7,10 @@ In this section, examples / cases of value are explored/investigated.
 4. Level Crossing Project; value of local train infrastructure; talking value.
 5. Obama vs Trump; State of the Union (address to Joint Session of Congress) - [What do they value?](https://github.com/areff2000/v2-value-of-value/wiki/Value-in-Presidential-speeches)
 Text now available: [Trump](http://edition.cnn.com/2017/02/28/politics/donald-trump-speech-transcript-full-text/) (2017) | [Obama](https://obamawhitehouse.archives.gov/the-press-office/remarks-president-barack-obama-address-joint-session-congress) (2009)
+6. - 10. Yet to add.
+
+###Suggest a Value Case
+If you have a case to add, email me at: richard.ferrers [at] monash.edu, tweet me at @valuemgmt, or comment at the Value Management blog.
 
 ###Value Example 1
 ![Value Example - Builder logo](http://4.bp.blogspot.com/_KLUESWkNCe4/SjhixVusouI/AAAAAAAAADE/hOOoefjsdNc/s320/buildingValue.jpg)
@@ -44,7 +48,7 @@ Value varies by person (is subjective)
 
 <hr width ="100">
 
-###Other examples/cases
+###Other potential Value examples/cases
 - what makes a good visualisation? | 
 [InformationIsBeautiful.net](http://infobeautiful4.s3.amazonaws.com/2015/05/2552_What-Makes-a-Good-Infoviz-frame02.png) (pic) |[Link to post](http://www.informationisbeautiful.net/visualizations/what-makes-a-good-data-visualization/)
 - Lean filmmaking: the value of agile filmmaking [@kylieeddy](http://www.twitter.com/kylieeddy)
