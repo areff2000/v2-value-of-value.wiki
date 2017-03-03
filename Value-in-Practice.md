@@ -40,7 +40,7 @@ Value varies by person (is subjective)
 ###Value Example 2
 
 ![Value Example - datavis guidelines](http://infobeautiful4.s3.amazonaws.com/2015/05/2552_What-Makes-a-Good-Infoviz-frame02.png)
-<caption>Figure 2: Datavis Guidelines - what makes datavis good (i.e. value)? Source: [InformationIsBeautiful.net](http://www.informationisbeautiful.net/visualizations/what-makes-a-good-data-visualization/)</caption>
+<caption>Figure 2: Datavis Guidelines - what makes datavis good (i.e. value)? Source: [InformationIsBeautiful.net](http://www.informationisbeautiful.net/visualizations/what-makes-a-good-data-visualization/) [Licence](http://www.informationisbeautiful.net/licensing/)</caption>
 
 <hr width ="100">
 
