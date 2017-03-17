@@ -1,12 +1,10 @@
 ## Background
 
-Near where I live in Melbourne, our local train line crosses many roads (level crossing) causing traffic delays, especially at peak-hour. A [major city project](http://levelcrossings.vic.gov.au/) ($2B) is replacing [nine level crossings](https://lxra.carto.com/viz/24045b72-663a-11e5-96bd-0ec80481e721/embed_map) with an elevated train line (SkyRail). This has caused some community concern, not only about construction disruption to shopping, but also long term loss of visual amenity, loss of significant old trees (see below) and impact on privacy of neighboring properties.
+Near where I live in Melbourne, our local train line crosses many roads (level crossing) causing traffic delays, especially at peak-hour. A [major city project](http://levelcrossings.vic.gov.au/) ($2B) is replacing [nine level crossings](https://lxra.carto.com/viz/24045b72-663a-11e5-96bd-0ec80481e721/embed_map) with an elevated train line (<a href=#pics>see pictures of SkyRail</a>). This has caused some community concern, not only about construction disruption to shopping, but also long term loss of visual amenity, loss of significant old trees (see below) and impact on privacy of neighboring properties.
 
 Value is a contested space. A promoter of a new service makes a case for improvement (benefits), while others resist and express negative sentiments, or personal costs they suffer. Value management means listening to negative comments, allowing a space for those comments while providing information, a place for those affected to contribute and even counselling for those negatively affected.
 
 Value is personal, so how an individual is affected depends on their personal circumstances. For instance a 250 year old tree is felled. For a nature lover who walks past the tree on their daily walk, the loss is far greater than someone who lives further away, does not walk past the tree, and lives opposite a nearby park unaffected by tree clearing.
-
-<br>Pictures below.
 
 ## Community Engagement
 In response to community concerns the Level Crossing Authority has:
@@ -86,7 +84,7 @@ The benefits of the project are described as:
 <img src="https://pbs.twimg.com/media/C6RJdo6U0AAeVDv.jpg" width=50% height=50%>
 <br><caption>Congestion Impacts of Level Crossings</caption>
 
-## Before and After pictures
+## <a name="pics">Before and After pictures</a>
 Before: Murrumbeena Level Crossing
 ![Murrumbeena Level Crossing - before](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Murrumbeena_level_crossing.jpg/1024px-Murrumbeena_level_crossing.jpg)
 
