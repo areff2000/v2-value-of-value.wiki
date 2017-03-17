@@ -32,7 +32,7 @@ The benefits of the project are described as:
 * "enable more trains to run more often and on time." [Source: Level Crossing Authority (2017).](http://levelcrossings.vic.gov.au/about)
 
 <table>
-<th>Positive</th><th>Negative</th>
+<th>Positive Value Language</th><th>Negative Value Language</th>
 <tr><td>
 - new
 <br>- open space, parkland
