@@ -64,8 +64,7 @@ The benefits of the project are described as:
 - 250 year old tree felled
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Level Crossing Removal Authority <a href="https://twitter.com/levelcrossings">@levelcrossings</a> lacks expertise and vision to accommodate a 250-year old gum tree in <a href="https://twitter.com/hashtag/Hughesdale?src=hash">#Hughesdale</a>. <a href="https://twitter.com/hashtag/skyrail?src=hash">#skyrail</a> <a href="https://t.co/Qbtm3l2KdK">pic.twitter.com/Qbtm3l2KdK</a></p>&mdash; Helen Doyle (@hwdoyle) <a href="https://twitter.com/hwdoyle/status/831352930003406848">February 14, 2017</a></blockquote>
  
-<img src="https://pbs.twimg.com/media/C4mM4WkUoAI1Kz2.jpg
-" width=50% height = 50%><br>
+<img src="https://pbs.twimg.com/media/C4mM4WkUoAI1Kz2.jpg" width=50% height = 50%><br>
 <caption>Gum tree falls victim to progress</caption>
 
 - no SkyRail; no-one asked us
