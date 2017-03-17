@@ -1,6 +1,20 @@
 Apple uses Value language to talk about their work, their products, their motivations in a way that other firms do not.
 While they don't try to make the most money or satisfy the most customers, they say their focus is narrower "to build great products". They also famously say that they don't use focus groups to learn what their customers want. It was on reflecting on this statement that gave rise to an alternative to Value Management - give customers what they want. Apple prefer to be Value Leaders - give customers what they don't even know they need. Below is a chronicle of Apple's evocative use of Value Language.
 
+Reflect on Lessons from Steve Jobs;
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Steve Jobs&#39;s Top 10 Rules For Success <a href="https://t.co/tWegaCDvMm">https://t.co/tWegaCDvMm</a></p>&mdash; Kjartan Alvestad (@KjartanAlvestad) <a href="https://twitter.com/KjartanAlvestad/status/841956731458596865">March 15, 2017</a></blockquote>
+
+- don't live a limited life - change the rules
+- have passion - overcome resistance with emotional pursuit of your best work
+- design for yourself - solve your own problems
+- don't sell crap - focus on the best things you do, and delete the rest
+- build a great team
+- don't do it for the money - $$ are not the best guide to the best outcome, rather let emotional satisfaction (ie value) guide your direction
+- be proud of your products - emotional rather than financial satisfaction as driver
+- build around customers - focus on customer needs rather than technology as driver of potential benefit
+- marketing is about values - sell an emotional connection to what is important to the producer rather than products, features, specs - the Here's to the crazy ones... who are the ones who end up changing the world. (similar to George Bernard Shaw's quote that all progress depends on the unreasonable man, who is unwilling to reasonably accept the status quo)
+- stay hungry, stay foolish - the opportunity for learning, for improving, for adding value never ends.
+
 ### Value Language examples
 Apple use value language in the way they talk (see sources below): 
 - better, the best, great products; "just want to build great products"
