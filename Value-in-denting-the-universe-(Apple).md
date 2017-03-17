@@ -16,7 +16,7 @@ While they don't try to make the most money or satisfy the most customers, they 
 <tr><td>marketing is about values </td><td>sell an emotional connection to what is important to the producer rather than products, features, specs**</td></tr>
 <tr><td>stay hungry, stay foolish </td><td>the opportunity for learning, for improving, for adding value never ends.</td></tr>
 </table>
-NB:**  - the "Here's to the [crazy ones (2 min video)](https://www.youtube.com/watch?v=-z4NS2zdrZc) ... who are the ones who end up changing the world" campaign. (similar to George Bernard Shaw's quote that all progress depends on the unreasonable man, who is unwilling to reasonably accept the status quo)
+NB:**  - the "Here's to the [crazy ones](https://www.youtube.com/watch?v=-z4NS2zdrZc) ... who are the ones who end up changing the world" campaign. (similar to George Bernard Shaw's quote that all progress depends on the unreasonable man, who is unwilling to reasonably accept the status quo)
 
 ### Value Language examples
 Apple use value language in the way they talk (see sources below): 
