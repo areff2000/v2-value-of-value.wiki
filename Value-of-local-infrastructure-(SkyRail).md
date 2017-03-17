@@ -54,7 +54,7 @@ The benefits of the project are described as:
 
 </td></tr></table>
 
-Negative Community Points:
+## Negative Community Points
 - visual amenity
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr"><a href="https://twitter.com/hashtag/skyrail?src=hash">#skyrail</a> stations will be blight on <a href="https://twitter.com/hashtag/Murrumbeena?src=hash">#Murrumbeena</a>, <a href="https://twitter.com/hashtag/Carnegie?src=hash">#Carnegie</a>, <a href="https://twitter.com/hashtag/Clayton?src=hash">#Clayton</a>, <a href="https://twitter.com/hashtag/NoblePark?src=hash">#NoblePark</a>. <a href="https://twitter.com/hashtag/springst?src=hash">#springst</a> <a href="https://t.co/lp7lPquvHH">pic.twitter.com/lp7lPquvHH</a></p>&mdash; Notsocosygum (@Notsocosygum1) <a href="https://twitter.com/Notsocosygum1/status/821046998740697089">January 16, 2017</a></blockquote>
 
@@ -67,10 +67,14 @@ Negative Community Points:
 -no SkyRail; no-one asked us
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr"><a href="https://twitter.com/hashtag/Murrumbeena?src=hash">#Murrumbeena</a> resident not happy about <a href="https://twitter.com/hashtag/SkyRail?src=hash">#SkyRail</a>!!<br><br>This is Victoria under <a href="https://twitter.com/DanielAndrewsMP">@DanielAndrewsMP</a>.<br>Grubby &amp; Dishonest.<a href="https://twitter.com/hashtag/springst?src=hash">#springst</a> <a href="https://twitter.com/hashtag/lies?src=hash">#lies</a> <a href="https://twitter.com/hashtag/LXRA?src=hash">#LXRA</a> <a href="https://t.co/y7n62BJJ0o">pic.twitter.com/y7n62BJJ0o</a></p>&mdash; Charles Newbury (@charles_newbury) <a href="https://twitter.com/charles_newbury/status/841903270817878017">March 15, 2017</a></blockquote>
 
+## Technical wonders
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">First cross beam placed this week as the gantry crane takes shape at <a href="https://twitter.com/hashtag/Murrumbeena?src=hash">#Murrumbeena</a> Station. More on gantry cranes: <a href="https://t.co/dPGqlr2SS2">https://t.co/dPGqlr2SS2</a> <a href="https://t.co/bcqAbmYQKk">pic.twitter.com/bcqAbmYQKk</a></p>&mdash; Level Crossings (@levelcrossings) <a href="https://twitter.com/levelcrossings/status/840055783819694082">March 10, 2017</a></blockquote>
 
+## Congetstion Impacts
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Boom gates down gridlock in <a href="https://twitter.com/hashtag/murrumbeena?src=hash">#murrumbeena</a> <a href="https://twitter.com/hashtag/hughesdale?src=hash">#hughesdale</a> <a href="https://twitter.com/hashtag/carnegie?src=hash">#carnegie</a>. V late for school! <a href="https://t.co/4NSDo6ptuv">pic.twitter.com/4NSDo6ptuv</a></p>&mdash; without our consent (@notoskyrail) <a href="https://twitter.com/notoskyrail/status/838876205810003969">March 6, 2017</a></blockquote>
 
 
+## Before and After pictures
 Before: Murrumbeena Level Crossing
 ![Murrumbeena Level Crossing - before](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Murrumbeena_level_crossing.jpg/1024px-Murrumbeena_level_crossing.jpg)
 
