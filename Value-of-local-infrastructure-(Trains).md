@@ -35,15 +35,13 @@ The benefits of the project are described as:
 <tr><td>
 - new
 <br>- open space, parkland
-<br>- shared
-<br>- tell us what you think
-<br>- your feedback
-<br>- safety improvements,safer
-<br>- improve travel
+<br>- tell us what you think, your feedback
+<br>- safety improvements, safer
+<br>- improve travel (overall value)
 <br>- faster, on time
 <br>- more reliable
 <br>- stimulate growth, jobs
-<br>- revitalise communities
+<br>- revitalise communities, shared
 <br>- more trains, more services
 
 </td><td>
