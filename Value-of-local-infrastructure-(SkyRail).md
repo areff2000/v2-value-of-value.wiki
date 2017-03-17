@@ -1,6 +1,6 @@
 ## Background
 
-Near where I live in Melbourne, our local train line crosses many roads (level crossing) causing traffic delays, especially at peak-hour. A major city project ($2B) is replacing [nine level crossings](https://lxra.carto.com/viz/24045b72-663a-11e5-96bd-0ec80481e721/embed_map) with an elevated train line (SkyRail). This has caused some community concern, not only about construction disruption to shopping, but also long term loss of visual amenity and impact on privacy of neighboring properties.
+Near where I live in Melbourne, our local train line crosses many roads (level crossing) causing traffic delays, especially at peak-hour. A major city project ($2B) is replacing [nine level crossings](https://lxra.carto.com/viz/24045b72-663a-11e5-96bd-0ec80481e721/embed_map) with an elevated train line (SkyRail). This has caused some community concern, not only about construction disruption to shopping, but also long term loss of visual amenity, loss of significant old trees (see below) and impact on privacy of neighboring properties.
 
 Add detail of what Value lesson here.
 <br>Pictures below.
@@ -52,6 +52,12 @@ The benefits of the project are described as:
 </td></tr></table>
 
 Negative Community Points:
+- visual amenity
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr"><a href="https://twitter.com/hashtag/skyrail?src=hash">#skyrail</a> stations will be blight on <a href="https://twitter.com/hashtag/Murrumbeena?src=hash">#Murrumbeena</a>, <a href="https://twitter.com/hashtag/Carnegie?src=hash">#Carnegie</a>, <a href="https://twitter.com/hashtag/Clayton?src=hash">#Clayton</a>, <a href="https://twitter.com/hashtag/NoblePark?src=hash">#NoblePark</a>. <a href="https://twitter.com/hashtag/springst?src=hash">#springst</a> <a href="https://t.co/lp7lPquvHH">pic.twitter.com/lp7lPquvHH</a></p>&mdash; Notsocosygum (@Notsocosygum1) <a href="https://twitter.com/Notsocosygum1/status/821046998740697089">January 16, 2017</a></blockquote>
+
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr"><a href="https://twitter.com/hashtag/skyrail?src=hash">#skyrail</a>: no business case, options analysis, EES, comprehensive noise study, No meaningful community consultation <a href="https://twitter.com/hashtag/springst?src=hash">#springst</a></p>&mdash; Notsocosygum (@Notsocosygum1) <a href="https://twitter.com/Notsocosygum1/status/842592159844904961">March 17, 2017</a></blockquote>
+
+
 - 250 year old tree felled
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Level Crossing Removal Authority <a href="https://twitter.com/levelcrossings">@levelcrossings</a> lacks expertise and vision to accommodate a 250-year old gum tree in <a href="https://twitter.com/hashtag/Hughesdale?src=hash">#Hughesdale</a>. <a href="https://twitter.com/hashtag/skyrail?src=hash">#skyrail</a> <a href="https://t.co/Qbtm3l2KdK">pic.twitter.com/Qbtm3l2KdK</a></p>&mdash; Helen Doyle (@hwdoyle) <a href="https://twitter.com/hwdoyle/status/831352930003406848">February 14, 2017</a></blockquote>
  
