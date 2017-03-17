@@ -1,4 +1,4 @@
-###Value Language
+### Value Language
 Apple use value language in the way they talk: 
 - better, the best, great products; "just want to build great products"
 - enrich
