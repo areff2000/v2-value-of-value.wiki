@@ -2,24 +2,10 @@
 
 Near where I live in Melbourne, our local train line crosses many roads (level crossing) causing traffic delays, especially at peak-hour. A major city project ($2B) is replacing [nine level crossings](https://lxra.carto.com/viz/24045b72-663a-11e5-96bd-0ec80481e721/embed_map) with an elevated train line (SkyRail). This has caused some community concern, not only about construction disruption to shopping, but also long term loss of visual amenity and impact on privacy of neighboring properties.
 
+Add detail of what Value lesson here.
+Pictures below.
 
 
-
-Before: Murrumbeena Level Crossing
-![Murrumbeena Level Crossing - before](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Murrumbeena_level_crossing.jpg/1024px-Murrumbeena_level_crossing.jpg)
-
-
-
-After: Murrumbeena SkyRail
-![Murrumbeena Level Crossing - after](http://levelcrossings.vic.gov.au/__data/assets/image/0005/78611/Murrumbeena-hero-img-2.jpg)
-
-After: Hughesdale SkyRail
-![Poath Road Level Cross - SkyRail](http://levelcrossings.vic.gov.au/__data/assets/image/0008/38987/04-Poath_LocationPhoto_UC_A3_design.jpg)
-
-</div>
-
-
-</div>
 
 ## Community Engagement
 In response to community concerns the Level Crossing Authority has:
@@ -69,3 +55,15 @@ The benefits of the project are described as:
 
 New Parkland
 ![New Parkland under SkyRail](https://s3-ap-southeast-2.amazonaws.com/ehq-production-australia/9b189c86fcd0d5f822821b6a825ef9d041e0d26d/projects/images/000/022/107/original/COSEP_project_image.jpg?1480640774)
+
+
+Before: Murrumbeena Level Crossing
+![Murrumbeena Level Crossing - before](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Murrumbeena_level_crossing.jpg/1024px-Murrumbeena_level_crossing.jpg)
+
+
+
+After: Murrumbeena SkyRail
+![Murrumbeena Level Crossing - after](http://levelcrossings.vic.gov.au/__data/assets/image/0005/78611/Murrumbeena-hero-img-2.jpg)
+
+After: Hughesdale SkyRail
+![Poath Road Level Cross - SkyRail](http://levelcrossings.vic.gov.au/__data/assets/image/0008/38987/04-Poath_LocationPhoto_UC_A3_design.jpg)
