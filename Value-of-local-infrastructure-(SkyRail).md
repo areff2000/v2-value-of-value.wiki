@@ -1,4 +1,4 @@
-## Background - SkyRail
+## Background
 
 Near where I live in Melbourne, our local train line crosses many roads (level crossing) causing traffic delays, especially at peak-hour. A major city project ($2B) is replacing [nine level crossings](https://lxra.carto.com/viz/24045b72-663a-11e5-96bd-0ec80481e721/embed_map) with an elevated train line (SkyRail). This has caused some community concern, not only about construction disruption to shopping, but also long term loss of visual amenity and impact on privacy of neighboring properties.
 
