@@ -8,7 +8,7 @@ Add detail of what Value lesson here.
 ## Community Engagement
 In response to community concerns the Level Crossing Authority has:
 - a [information website](http://levelcrossings.vic.gov.au/home), showing designs
-- a [youtube](https://www.youtube.com/channel/UCoeJ13Eg6UyVpW9xSD6yeAA)channel, especially showing innovative technique of building SkyRail while existing trains keep running (<a href="https://www.youtube.com/watch?v=lGtIIDAgwi4" target="_blank">2 mins video</a>) 
+- a [youtube](https://www.youtube.com/channel/UCoeJ13Eg6UyVpW9xSD6yeAA) channel, especially showing an innovative technique of building SkyRail while existing trains keep running (<a href="https://www.youtube.com/watch?v=lGtIIDAgwi4" target="_blank">2 mins video</a>) 
 - a community engagement programme, including notices mailed to local residents requesting input to design, community planning sessions, a local information hub (a shop with information)
 - an online community [portal](https://your.levelcrossings.vic.gov.au/) with surveys, ideas hub including idea suggestion and voting, threaded discussion
 
@@ -50,6 +50,10 @@ The benefits of the project are described as:
 <br>- congested
 
 </td></tr></table>
+
+Negative Community Points:
+
+
 
 Before: Murrumbeena Level Crossing
 ![Murrumbeena Level Crossing - before](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Murrumbeena_level_crossing.jpg/1024px-Murrumbeena_level_crossing.jpg)
