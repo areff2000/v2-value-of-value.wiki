@@ -5,6 +5,7 @@
 - How to contribute? Post a reply on the [blog](http://valman.blogspot.com.au/2017/01/the-little-book-of-value.html). Mail me at: areff2000 [at] yahoo.com. Tweet me at [@valuemgmt](http://twitter.com/valuemgmt).
 
 History
+- 17.3.17 21pp. text Case 4 (Value of SkyRail) in progress 2pp. Pickup - more examples of Value Language, opposition.
 - 4.3.17 19pp. text Case 3 (Value of Apple) in progress 2pp. Pickup - more Apple examples eg MacBook Pro video.
 - 3.3.17 17pp. text Case 2 (Value of NBN) in progress 3pp plus data Obama/Trump (13pp). Pickup - ??? more NBN assessment.
 - 17.2.17 14pp. text plus 6pp. pics plus Refs. Case 1 (Value in smartphones) draft in progress.
