@@ -1,5 +1,5 @@
 # Welcome to the The Little Book of Value wiki!
-\#LBOV \#LBOvalue The Little Book of Value 
+\#LBOV \#LBOvalue \#LittleBookofValue The Little Book of Value 
 [is a 75pp eBook to publish by end 2017.](http://valman.blogspot.com.au/2017/01/the-little-book-of-value.html) 
 - Community Version $free (when you contribute your Value story).  
 - How to contribute? Post a reply on the [blog](http://valman.blogspot.com.au/2017/01/the-little-book-of-value.html). Mail me at: areff2000 [at] yahoo.com. Tweet me at [@valuemgmt](http://twitter.com/valuemgmt).
