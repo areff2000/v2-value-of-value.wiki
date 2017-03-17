@@ -1,10 +1,9 @@
-## Background
+## Background - SkyRail
 
-Near where I live in Melbourne, our local train line crosses many roads (level crossing) causing traffic delays, especially at peak-hour. A major city project ($2B) is replacing nine level crossings with an elevated train line (SkyRail). This has caused some community concern, not only about construction disruption to shopping, but also long term loss of visual amenity and impact on privacy of neighboring properties.
+Near where I live in Melbourne, our local train line crosses many roads (level crossing) causing traffic delays, especially at peak-hour. A major city project ($2B) is replacing [nine level crossings](https://lxra.carto.com/viz/24045b72-663a-11e5-96bd-0ec80481e721/embed_map) with an elevated train line (SkyRail). This has caused some community concern, not only about construction disruption to shopping, but also long term loss of visual amenity and impact on privacy of neighboring properties.
 
-<iframe width='100%' height='520' frameborder='0' src='https://lxra.carto.com/viz/24045b72-663a-11e5-96bd-0ec80481e721/embed_map' allowfullscreen webkitallowfullscreen mozallowfullscreen oallowfullscreen msallowfullscreen></iframe>
 
-![SkyRail](https://s3-ap-southeast-2.amazonaws.com/ehq-production-australia/9b189c86fcd0d5f822821b6a825ef9d041e0d26d/projects/images/000/022/107/original/COSEP_project_image.jpg?1480640774)
+
 
 Before:
 ![Murrumbeena Level Crossing - before](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Murrumbeena_level_crossing.jpg/1024px-Murrumbeena_level_crossing.jpg)
