@@ -25,6 +25,8 @@ Smartphones
 NBN
 <br>Trump vs Obama
 <br>Apple
+<br>Train line upgrade
+<br>Movies with friends - App
 </td><td>
 New Technology ($500 - $1000)
 <br>Massive Infrastructure ($43B)
