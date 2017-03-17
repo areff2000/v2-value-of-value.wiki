@@ -4,18 +4,20 @@ While they don't try to make the most money or satisfy the most customers, they 
 Reflect on Lessons from Steve Jobs;
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Steve Jobs&#39;s Top 10 Rules For Success <a href="https://t.co/tWegaCDvMm">https://t.co/tWegaCDvMm</a></p>&mdash; Kjartan Alvestad (@KjartanAlvestad) <a href="https://twitter.com/KjartanAlvestad/status/841956731458596865">March 15, 2017</a></blockquote>
 
-<table>
-<tr><td>- don't live a limited life </td><td>- change the rules</td></tr>
-<tr><td>- have passion </td><td>- overcome resistance with emotional pursuit of your best work</td></tr>
-<tr><td>- design for yourself </td><td>- solve your own problems before you solve others</td></tr>
-<tr><td>- don't sell crap </td><td>- focus on the best things you do, and delete the rest</td></tr>
-<tr><td>- build a great team</td><td>&nbsp;</td></tr>
-<tr><td>- don't do it for the money </td><td>- $$ are not the best guide to the best outcome, rather let emotional satisfaction (ie value) guide your direction</td></tr>
-<tr><td>- be proud of your products </td><td>- emotional rather than financial satisfaction as driver</td></tr>
-<tr><td>- build around customers </td><td>- focus on customer needs rather than technology as driver of potential benefit</td></tr>
-<tr><td>- marketing is about values </td><td>- sell an emotional connection to what is important to the producer rather than products, features, specs - the Here's to the crazy ones... who are the ones who end up changing the world. (similar to George Bernard Shaw's quote that all progress depends on the unreasonable man, who is unwilling to reasonably accept the status quo)</td></tr>
-<tr><td>- stay hungry, stay foolish </td><td>- the opportunity for learning, for improving, for adding value never ends.</td></tr>
+<table><th>Steve Jobs</th><th>Value interpretation</th>
+<tr><td>don't live a limited life </td><td>change the rules, new rules, new value</td></tr>
+<tr><td>have passion </td><td>overcome resistance with emotional pursuit of your best work</td></tr>
+<tr><td>design for yourself </td><td>solve your own problems before you solve others</td></tr>
+<tr><td>don't sell crap </td><td>focus on the best things you do, and delete the rest</td></tr>
+<tr><td>build a great team</td><td>&nbsp;</td></tr>
+<tr><td>don't do it for the money </td><td>$$ are not the best guide to the best outcome, rather let emotional satisfaction (ie value) guide your direction</td></tr>
+<tr><td>be proud of your products </td><td>emotional rather than financial satisfaction as driver</td></tr>
+<tr><td>build around customers </td><td>focus on customer needs rather than technology as driver of potential benefit</td></tr>
+<tr><td>marketing is about values </td><td>- sell an emotional connection to what is important to the producer rather than products, features, specs**</td></tr>
+<tr><td>stay hungry, stay foolish </td><td>- the opportunity for learning, for improving, for adding value never ends.</td></tr>
 </table>
+NB:**  - the "Here's to the [crazy ones (2 min video)](https://www.youtube.com/watch?v=-z4NS2zdrZc)... who are the ones who end up changing the world" campaign. (similar to George Bernard Shaw's quote that all progress depends on the unreasonable man, who is unwilling to reasonably accept the status quo)
+
 ### Value Language examples
 Apple use value language in the way they talk (see sources below): 
 - better, the best, great products; "just want to build great products"
