@@ -19,16 +19,32 @@ Value language is significantly noted in engagement material, including:
 - "The Caulfield to Dandenong project will remove nine of the most dangerous and congested level crossings in Melbourne."
 - "The removals will create new community open space... including parklands and 17km of shared paths for cyclists and pedestrians".
 - "Tell us what you think. We want to hear what you think, join the conversation online eg [Ideas Hub](https://your.levelcrossings.vic.gov.au/public-open-space)."
-- "we launched a survvey to seek your feedback"
+- "we launched a survey to seek your feedback"
+
+The benefits of the project are described as:
+* "deliver significant safety improvements for drivers and pedestrians"
+* "improve travel around Melbourne – whether you're a train user, pedestrian, cyclist or driver"
+* "get people home safer and faster"
+* "make our roads more reliable, enabling people to better predict their travel times"
+* "stimulate economic growth by creating thousands of jobs during construction"
+* "revitalise local communities, with many areas benefiting from station rebuilds"
+* "enable more trains to run more often and on time." [Source: Level Crossing Authority (2017).](http://levelcrossings.vic.gov.au/about)
 
 <table>
 <th>Positive</th><th>Negative</th>
 <tr><td>
-<br>- new
+- new
 <br>- open space, parkland
 <br>- shared
 <br>- tell us what you think
 <br>- your feedback
+<br>- safety improvements,safer
+<br>- improve travel
+<br>- faster, on time
+<br>- more reliable
+<br>- stimulate growth, jobs
+<br>- revitalise communities
+<br>- more trains, more services
 
 </td><td>
 <br>- most dangerous
