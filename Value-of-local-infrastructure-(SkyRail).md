@@ -1,6 +1,6 @@
 ## Background
 
-Near where I live in Melbourne, our local train line crosses many roads (level crossing) causing traffic delays, especially at peak-hour. A major city project ($2B) is replacing [nine level crossings](https://lxra.carto.com/viz/24045b72-663a-11e5-96bd-0ec80481e721/embed_map) with an elevated train line (SkyRail). This has caused some community concern, not only about construction disruption to shopping, but also long term loss of visual amenity, loss of significant old trees (see below) and impact on privacy of neighboring properties.
+Near where I live in Melbourne, our local train line crosses many roads (level crossing) causing traffic delays, especially at peak-hour. A [http://levelcrossings.vic.gov.au/](major city project) ($2B) is replacing [nine level crossings](https://lxra.carto.com/viz/24045b72-663a-11e5-96bd-0ec80481e721/embed_map) with an elevated train line (SkyRail). This has caused some community concern, not only about construction disruption to shopping, but also long term loss of visual amenity, loss of significant old trees (see below) and impact on privacy of neighboring properties.
 
 Value is a contested space. A promoter of a new service makes a case for improvement (benefits), while others resist and express negative sentiments, or personal costs they suffer. Value management means listening to negative comments, allowing a space for those comments while providing information, a place for those affected to contribute and even counselling for those negatively affected.
 
