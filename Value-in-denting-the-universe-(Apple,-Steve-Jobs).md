@@ -1,4 +1,4 @@
-Apple uses Value language to talk about their work, their products, their motivations in a way that other firms do not.
+Apple and Steve Jobs use Value language to talk about their work, their products, their motivations in a way that other firms do not.
 While they don't try to make the most money or satisfy the most customers, they say their focus is narrower "to build great products". They also famously say that they don't use focus groups to learn what their customers want. It was on reflecting on this statement that gave rise to an alternative to Value Management - give customers what they want. Apple prefer to be Value Leaders - give customers what they don't even know they need. Below is a chronicle of Apple's evocative use of Value Language. But first a collection of evocative points, and their value interpretation from Steve Jobs, former CEO and founder of Apple Inc.
 
 ### Steve Jobs Value notes
