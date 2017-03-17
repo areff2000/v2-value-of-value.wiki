@@ -8,6 +8,10 @@ Demegan et al. (2012). Value, values, symbols and outcomes. Marketing Theory, 12
 
 Drucker, P. (1999). Management Challenges for the 21st Century. New York, NY: Harper Business.
 
+Ferrers, R. (2014). What Consumers Value: Learning from Ten Years of Smartphones. Viewed online at: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2512068.
+
+Ferrers, R. (2015). Managing 21st Century Innovation: Lessons from Ten Years of Smartphones. Viewed online at: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2595440.
+
 Flint, D., Woodruff, R., & Gardial, S. (2002). Exploring the Phenomenon of Customers' Desired Value Changes in a Business to Business Context. Journal of Marketing, 66, October, 102-117.
 
 Gordon, B. (1964). Aristotle and the Development of Value Theory. The Quarterly Journal of Economics, 78, 1, 115-128.
