@@ -64,3 +64,6 @@ The benefits of the project are described as:
 <br>- congested
 
 </td></tr></table>
+
+New Parkland
+![New Parkland under SkyRail](https://s3-ap-southeast-2.amazonaws.com/ehq-production-australia/9b189c86fcd0d5f822821b6a825ef9d041e0d26d/projects/images/000/022/107/original/COSEP_project_image.jpg?1480640774)
