@@ -1,7 +1,7 @@
 Apple uses Value language to talk about their work, their products, their motivations in a way that other firms do not.
 While they don't try to make the most money or satisfy the most customers, they say their focus is narrower "to build great products". They also famously say that they don't use focus groups to learn what their customers want. It was on reflecting on this statement that gave rise to an alternative to Value Management - give customers what they want. Apple prefer to be Value Leaders - give customers what they don't even know they need. Below is a chronicle of Apple's evocative use of Value Language. But first a collection of evocative points, and their value interpretation from Steve Jobs, former CEO and founder of Apple Inc.
 
-### Lessons from Steve Jobs;
+### Steve Jobs Value notes
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Steve Jobs&#39;s Top 10 Rules For Success <a href="https://t.co/tWegaCDvMm">https://t.co/tWegaCDvMm</a></p>&mdash; Kjartan Alvestad (@KjartanAlvestad) <a href="https://twitter.com/KjartanAlvestad/status/841956731458596865">March 15, 2017</a></blockquote>
 
 <table><th>Steve Jobs</th><th>Value interpretation</th>
@@ -18,13 +18,13 @@ While they don't try to make the most money or satisfy the most customers, they 
 </table>
 NB:**  - the "Here's to the <a href="https://www.youtube.com/watch?v=-z4NS2zdrZc">crazy ones (1 min)</a> ... who are the ones who end up changing the world" campaign. (similar to George Bernard Shaw's quote that all progress depends on the unreasonable man, who is unwilling to reasonably accept the status quo)
 
-### Value Language examples
+### Apple Value Language examples
 Apple use value language in the way they talk (see sources below): 
-- better, the best, great products; "just want to build great products"
-- enrich, beautiful, easy to use, powerful
-- significant contribution, compelling??
-- "just how much we care" [Apple Video Macbook Pro]??
-- advancing humanity
+- Apple products are better, the best, great products; "just want to build great products"
+- Apple products enrich, are beautiful, easy to use, powerful
+- Apple seeks to make significant contribution, compelling??
+- Apple shows "just how much we care" [Apple Video Macbook Pro]??
+- Apple believes in advancing humanity
 See a detailed list of Apple quotes on value, value dimensions and value activities in the citations below.
 
 ### Compare Apple Value language to smartphone Value Dimensions
