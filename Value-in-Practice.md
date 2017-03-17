@@ -30,6 +30,8 @@ New Technology ($500 - $1000)
 <br>Massive Infrastructure ($43B)
 <br>Personal/Political Opinion
 <br>Value in corporate culture
+<br>Local Infrastructure ($2B)
+<br>Community App
 </td><td>
 
 Value varies by person (is subjective)
@@ -37,7 +39,8 @@ Value varies by person (is subjective)
 <br>Value applies to the big and the small
 <br>Value shifts over time - the value conversation - value management
 <br>Value thinking as culture - value leadership
- 
+<br>Disruption vs engagement - Value Management 
+<br>Value in community sharing - local engaging
 
 </td></tr></table>
 
