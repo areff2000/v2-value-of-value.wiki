@@ -51,11 +51,6 @@ The benefits of the project are described as:
 
 </td></tr></table>
 
-New Parkland
-![New Parkland under SkyRail](https://s3-ap-southeast-2.amazonaws.com/ehq-production-australia/9b189c86fcd0d5f822821b6a825ef9d041e0d26d/projects/images/000/022/107/original/COSEP_project_image.jpg)
-
-<img alt="3D render of what an activated space may look like on the Caulfield to Dandenong line with and elevated rail and new park." class="pull-center" src="https://s3-ap-southeast-2.amazonaws.com/ehq-production-australia/9b189c86fcd0d5f822821b6a825ef9d041e0d26d/projects/images/000/022/107/original/COSEP_project_image.jpg?1480640774" title="">
-
 Before: Murrumbeena Level Crossing
 ![Murrumbeena Level Crossing - before](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Murrumbeena_level_crossing.jpg/1024px-Murrumbeena_level_crossing.jpg)
 
