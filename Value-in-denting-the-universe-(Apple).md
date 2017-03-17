@@ -45,7 +45,7 @@ I’ve talked about this before, and Apple has talked about this before: Doing s
 - Jony Ive -> Steve Jobs: Attributes of Jobs that were 'essentially him': “It was his very, very simple focus on trying to make something beautiful & great” Bergen(2015).
 - Jony Ive: "..you can’t call out by attribute/name areas of value. But I do think..we sense when somebody has cared. And one thing that is incontrovertible is how much we’ve cared. But I think that when you use a product where there has been just tremendous care taken with its development and finally where it ends up, you may struggle to say, “Why might you like it?” But I do think that people know. They know about its biography at some level. They know what it took to get it there." Grobart (2013)
 
-Discussed in Ferrers (2014) and Ferrers (2015). See Value References.
+Discussed in [Ferrers](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2512068)(2014) and [Ferrers](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2595440)(2015). See [Value References](https://github.com/areff2000/v2-value-of-value/wiki/Value-References).
 
 ### References 
 - 1 Viewed online at: apple.com/environment 23.04.2014.
