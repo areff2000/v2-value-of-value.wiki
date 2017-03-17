@@ -4,6 +4,8 @@ In 2009, ALP leader Kevin Rudd took an NBN, the National Broadband Network, plan
 
 An extended discussion of the NBN and value is found at: [Ferrers](http://dx.doi.org/10.18080/ajtde.v4n2.55) (2016) in the Australian Journal of Telecommunications and the Digital Economy, June pre-election NBN Edition.
 
+This case highlights how complex value can be, and showcases some visual tools to decipher the complexities of the many dimensions of value; the radar plot and Aster chart (or The Value Flower).
+
 
 ## Labor FTTP vs Coalition FTTN (MTM)
 Summary of Value Dimensions found in Minister Speeches ([Fifield](http://www.mitchfifield.com/Media/Speeches/tabid/71/articleType/ArticleView/articleId/1136/SPEECH--CommsDay-Summit-2016.aspx
