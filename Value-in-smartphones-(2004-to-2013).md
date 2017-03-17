@@ -56,7 +56,7 @@ There were eight other dimensions noted in the smartphone interview data (from m
 - connection / community (40%)
 - beauty (30%).
 
-The value dimensions can be conveniently displayed on a circle (relative frequency cited by consumers not shown).
+The value dimensions can be conveniently displayed on a circle (relative frequency cited by consumers not shown).<br>
 <img src="http://4.bp.blogspot.com/-Oq_xu37M8PY/Tc-ahYCq0XI/AAAAAAAAANs/IeJicd_wdak/s1600/rose-window-002VDs.jpg" width=60% height=60%><br>
  [Source](http://valman.blogspot.com.au/2014/03/the-abcdef-of-value-meanings-12-value.html)
 <caption> Figure S2 - Value Dimensions found in Smartphone interviews (2011).</caption>
