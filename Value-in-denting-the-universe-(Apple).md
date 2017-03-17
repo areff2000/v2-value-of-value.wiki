@@ -21,8 +21,7 @@ NB:**  - the "Here's to the <a href="https://www.youtube.com/watch?v=-z4NS2zdrZc
 ### Value Language examples
 Apple use value language in the way they talk (see sources below): 
 - better, the best, great products; "just want to build great products"
-- enrich
-- beautiful, easy to use, powerful
+- enrich, beautiful, easy to use, powerful
 - significant contribution, compelling??
 - "just how much we care" [Apple Video Macbook Pro]??
 - advancing humanity
