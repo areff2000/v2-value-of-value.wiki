@@ -1,5 +1,5 @@
-### Value Language
-Apple use value language in the way they talk: 
+### Value Language examples
+Apple use value language in the way they talk (see sources below): 
 - better, the best, great products; "just want to build great products"
 - enrich
 - beautiful, easy to use, powerful
@@ -30,7 +30,7 @@ Apple use value language in the way they talk:
 </table>
 
 
-###Value Language
+### Value Language Citations and Sources
 -  "We strive to create products that are the best in every way. Products that are beautiful, easy to use and powerful. " [1]
 -  "We want to leave the world better than we found it. " [2]
 -  "I think when we build something we love and that others love then we have done our job. For us it matters that people use our products. We really want to enrich people’s lives." [3]
@@ -45,9 +45,9 @@ I’ve talked about this before, and Apple has talked about this before: Doing s
 - Jony Ive -> Steve Jobs: Attributes of Jobs that were 'essentially him': “It was his very, very simple focus on trying to make something beautiful & great” Bergen(2015).
 - Jony Ive: "..you can’t call out by attribute/name areas of value. But I do think..we sense when somebody has cared. And one thing that is incontrovertible is how much we’ve cared. But I think that when you use a product where there has been just tremendous care taken with its development and finally where it ends up, you may struggle to say, “Why might you like it?” But I do think that people know. They know about its biography at some level. They know what it took to get it there." Grobart (2013)
 
-Discussed in Ferrers (2014) and Ferrers (2015).
+Discussed in Ferrers (2014) and Ferrers (2015). See Value References.
 
-###References 
+### References 
 - 1 Viewed online at: apple.com/environment 23.04.2014.
 - 2 Viewed online at: apple.com [homepage message] 23.04.2014.
 - 3 Apple Chiefs Discuss Strategy, Market Share - and the New iPhones, BusinessWeek, Sept. 19, 2013. Online at: http://mobile.businessweek.com/articles/2013-09-19/cook-ive-and-federighi-on- the-new-iphone-and-apples-once-and-future-strategy
