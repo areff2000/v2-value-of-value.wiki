@@ -9,6 +9,7 @@ In response to community concerns the Level Crossing Authority has:
 - a community engagement programme, including notices mailed to local residents requesting input to design, community planning sessions, a local information hub (a shop with information).
 
 ![Community Engagement](http://levelcrossings.vic.gov.au/__data/assets/image/0017/18053/cd9-info-session-1.JPG)
+<caption>Comunity Engagement and Information Session</caption>
 
 Value language is significantly noted in engagement material, including:
 - "The Caulfield to Dandenong project will remove nine of the most dangerous and congested level crossings in Melbourne."
