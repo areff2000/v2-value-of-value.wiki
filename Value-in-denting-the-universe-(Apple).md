@@ -1,3 +1,6 @@
+Apple uses Value language to talk about their work, their products, their motivations in a way that other firms do not.
+While they don't try to make the most money or satisfy the most customers, they say their focus is narrower "to build great products". They also famously say that they don't use focus groups to learn what their customers want. It was on reflecting on this statement that gave rise to an alternative to Value Management - give customers what they want. Apple prefer to be Value Leaders - give customers what they don't even know they need. Below is a chronicle of Apple's evocative use of Value Language.
+
 ### Value Language examples
 Apple use value language in the way they talk (see sources below): 
 - better, the best, great products; "just want to build great products"
@@ -6,6 +9,7 @@ Apple use value language in the way they talk (see sources below):
 - significant contribution, compelling??
 - "just how much we care" [Apple Video Macbook Pro]??
 - advancing humanity
+See a detailed list of Apple quotes on value, value dimensions and value activities in the citations below.
 
 ### Compare Apple Value language to smartphone Value Dimensions
 - any new ones?? great products -> seems like overall value (but excluding price).
