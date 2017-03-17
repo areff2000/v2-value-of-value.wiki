@@ -24,7 +24,7 @@ After: Hughesdale SkyRail
 ## Community Engagement
 In response to community concerns the Level Crossing Authority has:
 - a [information website](http://levelcrossings.vic.gov.au/home), showing designs
-- a [youtube](https://www.youtube.com/channel/UCoeJ13Eg6UyVpW9xSD6yeAA)channel, especially showing innovative technique of building SkyRail while existing trains keep running ([2 mins video](https://www.youtube.com/watch?v=lGtIIDAgwi4))
+- a [youtube](https://www.youtube.com/channel/UCoeJ13Eg6UyVpW9xSD6yeAA)channel, especially showing innovative technique of building SkyRail while existing trains keep running (<a href="https://www.youtube.com/watch?v=lGtIIDAgwi4" target="_blank">2 mins video</a>) 
 - a community engagement programme, including notices mailed to local residents requesting input to design, community planning sessions, a local information hub (a shop with information)
 - an online community [portal](https://your.levelcrossings.vic.gov.au/) with surveys, ideas hub including idea suggestion and voting, threaded discussion
 
