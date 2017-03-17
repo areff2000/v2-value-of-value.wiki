@@ -54,10 +54,12 @@ The benefits of the project are described as:
 Negative Community Points:
 - 250 year old tree felled
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Level Crossing Removal Authority <a href="https://twitter.com/levelcrossings">@levelcrossings</a> lacks expertise and vision to accommodate a 250-year old gum tree in <a href="https://twitter.com/hashtag/Hughesdale?src=hash">#Hughesdale</a>. <a href="https://twitter.com/hashtag/skyrail?src=hash">#skyrail</a> <a href="https://t.co/Qbtm3l2KdK">pic.twitter.com/Qbtm3l2KdK</a></p>&mdash; Helen Doyle (@hwdoyle) <a href="https://twitter.com/hwdoyle/status/831352930003406848">February 14, 2017</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+ 
 -no SkyRail; no-one asked us
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr"><a href="https://twitter.com/hashtag/Murrumbeena?src=hash">#Murrumbeena</a> resident not happy about <a href="https://twitter.com/hashtag/SkyRail?src=hash">#SkyRail</a>!!<br><br>This is Victoria under <a href="https://twitter.com/DanielAndrewsMP">@DanielAndrewsMP</a>.<br>Grubby &amp; Dishonest.<a href="https://twitter.com/hashtag/springst?src=hash">#springst</a> <a href="https://twitter.com/hashtag/lies?src=hash">#lies</a> <a href="https://twitter.com/hashtag/LXRA?src=hash">#LXRA</a> <a href="https://t.co/y7n62BJJ0o">pic.twitter.com/y7n62BJJ0o</a></p>&mdash; Charles Newbury (@charles_newbury) <a href="https://twitter.com/charles_newbury/status/841903270817878017">March 15, 2017</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">First cross beam placed this week as the gantry crane takes shape at <a href="https://twitter.com/hashtag/Murrumbeena?src=hash">#Murrumbeena</a> Station. More on gantry cranes: <a href="https://t.co/dPGqlr2SS2">https://t.co/dPGqlr2SS2</a> <a href="https://t.co/bcqAbmYQKk">pic.twitter.com/bcqAbmYQKk</a></p>&mdash; Level Crossings (@levelcrossings) <a href="https://twitter.com/levelcrossings/status/840055783819694082">March 10, 2017</a></blockquote>
+
 
 
 Before: Murrumbeena Level Crossing
