@@ -17,14 +17,14 @@ Value language is significantly noted in engagement material, including:
 <table>
 <th>Positive</th><th>Negative</th>
 <tr><td>
-new
-open space, parkland
-shared
-tell us what you think
-your feedback
+- new
+- open space, parkland
+- shared
+- tell us what you think
+- your feedback
 
 </td><td>
-most dangerous
-congested
+- most dangerous
+- congested
 
 </td></tr></table>
