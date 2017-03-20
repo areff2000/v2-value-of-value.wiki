@@ -1,4 +1,4 @@
-##Value Cases explored
+## Value Cases explored
 In this section, ten examples / cases of value are explored/investigated.
 
 1. [Value of smartphones to consumers](https://github.com/areff2000/v2-value-of-value/wiki/Value-in-smartphones-(2004-to-2013)); value dimensions, variation by consumer
@@ -9,14 +9,14 @@ In this section, ten examples / cases of value are explored/investigated.
 Text now available: [Trump](http://edition.cnn.com/2017/02/28/politics/donald-trump-speech-transcript-full-text/) (2017) | [Obama](https://obamawhitehouse.archives.gov/the-press-office/remarks-president-barack-obama-address-joint-session-congress) (2009)
 6. Movies with friends. Yet to add.
 
-###Suggest a Value Case
+### Suggest a Value Case
 If you have a case to add, email me at: richard.ferrers [at] monash.edu, tweet me at [@valuemgmt](http://www.twitter.com/valuemgmt), or comment at the Value Management [blog](http://valman.blogspot.com.au/2017/01/the-little-book-of-value.html).
 
-###Value Example 1
+### Value Example 1
 ![Value Example - Builder logo](http://4.bp.blogspot.com/_KLUESWkNCe4/SjhixVusouI/AAAAAAAAADE/hOOoefjsdNc/s320/buildingValue.jpg)
 <caption>Figure 1: Builder Logo - evoking value</caption>
 
-##Lessons from Value Cases
+## Lessons from Value Cases
 
 <table>
 <th>Case</th><th>Case Type</th><th>Lesson learned</th>
@@ -46,14 +46,14 @@ Value varies by person (is subjective)
 
 </td></tr></table>
 
-###Value Example 2
+### Value Example 2
 
 ![Value Example - datavis guidelines](http://infobeautiful4.s3.amazonaws.com/2015/05/2552_What-Makes-a-Good-Infoviz-frame02.png)
 <caption>Figure 2: Datavis Guidelines - what makes datavis good (i.e. value)? Beautiful, Interesting, New, Simple, Honest. Source: [InformationIsBeautiful.net](http://www.informationisbeautiful.net/visualizations/what-makes-a-good-data-visualization/) [Licence](http://www.informationisbeautiful.net/licensing/)</caption>
 
 <hr width ="100">
 
-###Other potential Value examples/cases
+### Other potential Value examples/cases
 - what makes a good visualisation? | 
 [InformationIsBeautiful.net](http://infobeautiful4.s3.amazonaws.com/2015/05/2552_What-Makes-a-Good-Infoviz-frame02.png) (pic) |[Link to post](http://www.informationisbeautiful.net/visualizations/what-makes-a-good-data-visualization/)
 - Lean filmmaking: the value of agile filmmaking [@kylieeddy](http://www.twitter.com/kylieeddy)
