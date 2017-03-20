@@ -1,6 +1,6 @@
 Notes to be expanded:
 
-V1: Measuring Value
+## V1: Measuring Value
 
 An update on some thoughts I had today:<br>
 Source: presentation at eResearch Australasia [conference](http://www.slideshare.net/RichardFerrers/the-value-of-research-data-to-the-nation) 2015 - link to [slideshare](http://www.slideshare.net/RichardFerrers/the-value-of-research-data-to-the-nation)<br>
@@ -9,7 +9,7 @@ Significant Literature: [Sveiby](http://sveiby.com), K.E. (1997) The New Organis
 A step forward today with a number to track intangible value outputs, I call V1.
 The Value of Research Data to the Nation is about V50. the 50th iteration.
 
-V1 = C1 * C2 * E1
+## V1 = C1 * C2 * E1
 where C1 =  satisfaction of customers, who consume or co-create value offerings (1-5 scale)/3 (avg of scale) 
 
 where C2 = C3 (co-contribution of customers ($ or FTEs)) / I1 (investment of value target; $ or FTE equivalents)
@@ -28,7 +28,8 @@ Where X is the value target.
 
 Can apply same formula to ANDS.
 
-Question: Not sure how to apply formula to
+## Question: 
+Not sure how to apply formula to
 - one researcher - who is their customers. No employer. I1 is their research funding.
 - one Institution e.g. Uni of Melbourne. How to split research data activity from other activity. Can use Funding $ received, but how split overhead. Perhaps by % of revenue. Who are the Uni customers of research? Journals? Industry? Govt? 
 
