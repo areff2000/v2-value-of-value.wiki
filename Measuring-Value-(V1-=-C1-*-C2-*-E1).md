@@ -2,9 +2,9 @@ Notes to be expanded:
 
 V1: Measuring Value
 
-An update on some thoughts I had today:
-Source: presentation at eResearch Australasia [conference](http://www.slideshare.net/RichardFerrers/the-value-of-research-data-to-the-nation) 2015 - link to [slideshare](http://www.slideshare.net/RichardFerrers/the-value-of-research-data-to-the-nation)
-Significant Literature: [Sveiby](http://sveiby.com), K.E. (1997) The New Organisational Wealth: Measuring and Managing Intangible Assets. [Link](http://www.sveiby.com/articles/TheNewOrganizational.html)
+An update on some thoughts I had today:<br>
+Source: presentation at eResearch Australasia [conference](http://www.slideshare.net/RichardFerrers/the-value-of-research-data-to-the-nation) 2015 - link to [slideshare](http://www.slideshare.net/RichardFerrers/the-value-of-research-data-to-the-nation)<br>
+Significant Literature: [Sveiby](http://sveiby.com), K.E. (1997) The New Organisational Wealth: Measuring and Managing Intangible Assets. [Link](http://www.sveiby.com/articles/TheNewOrganizational.html)<br>
 
 A step forward today with a number to track intangible value outputs, I call V1.
 The Value of Research Data to the Nation is about V50. the 50th iteration.
