@@ -1,5 +1,15 @@
 Apple and Steve Jobs use value language to talk about their work, their products, their motivations in a way that other firms do not. While they don't try to make the most money or satisfy the most customers, they say their focus is narrower "to build great products". They also famously say that they don't use focus groups to learn what their customers want. It was on reflecting on this statement that gave rise to an alternative to Value Management - give customers what they want. Apple prefer to be Value Leaders - give customers what they don't even know they need. Below is a chronicle of Apple's evocative use of value language. But first a collection of evocative points, and their value interpretation from Steve Jobs, former CEO and founder of Apple Inc.
 
+Compare: Why are Apple's laptops so [cheap](https://www.quora.com/Why-are-Apples-laptops-so-cheap)
+- Calvin Soueid " its price points are practically inexcusable"
+- Andrew Wang "the cost is real but the advantage is fake."
+- Andrew Trgear "Apple sure as shit ain’t cheap"
+- Charles South "it is not unusual to find 10-year-old Macs still performing good service for their owners."
+- Joshua Billings "Apple products are rather lower end computers (aka cheap quality) especially for given their ridiculous prices, simply because they can get away with it.> "
+- Nicolas Schweitzer "I would say macbook pros are the absolute best value you can get on the market."
+- Anthony Grey "price is subjective.. if you really want to buy a “cheap” macbook, go pre-owned.. i got my macbook 6 years ago for $400, and i figure i still have a few more years use out of the thing"
+- Panait Ciprian "Cheap as compared to what?"
+
 ### Steve Jobs Value notes
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Steve Jobs&#39;s Top 10 Rules For Success <a href="https://t.co/tWegaCDvMm">https://t.co/tWegaCDvMm</a></p>&mdash; Kjartan Alvestad (@KjartanAlvestad) <a href="https://twitter.com/KjartanAlvestad/status/841956731458596865">March 15, 2017</a></blockquote>
 
