@@ -26,19 +26,12 @@ The Little Book of Value is a summary and synthesis of my PhD Ferrers (2013) -
 
 About the Author and [a short timeline](https://github.com/areff2000/v2-value-of-value/wiki/About-the-author).
 
-
-
-## Action: 
-1. Define audience value/need/demand<br>
-2. Write Harvard Business School - why buy the book doc<br>
-3. Present to publisher - Timetable<br>
-
-## Chapters
+# Chapters
 
 ### [Glossary](https://github.com/areff2000/v2-value-of-value/wiki/Glossary)  
 - Including Value Dimensions, V.Elements, V.Management, V.Target, V.Momentum, V.Phases, V.Shift (where V. means Value); Attitude, Context, Innovator Strategy.
 
-### What is the problem?
+## What is the problem?
 Value is important, but there are contesting and incomplete definitions of value. Looking at the history of value gives a more complete understanding of value. Looking at data from consumers gives a more practical and thorough understanding of value. Value is studied through philosophy (<a href="https://en.wikipedia.org/wiki/Axiology">axiology</a>), data (grounded theory), and many different disciplines (theoretically), such as economics (creating value), marketing (capturing value), project management (delivering value; for instance <a href="https://en.wikipedia.org/wiki/Earned_value_management">earned value management</a>). It is the breadth and its ease of use that makes 'value' as a descriptor both useful and problematic. Consumers used the word value easily to mean something good or affected if events turned bad. Yet unpacking the many and varied meanings of the word are the purpose of this Little Book of Value.
 
 Value is also a process and an outcome:
@@ -51,7 +44,7 @@ Value is incompletely understood:
 - Domegan et al. (2012): "opportunity... by conceptualising more precisely the valuing activities of subjects, objects to be valued...and how impacted by various forms of value" p.208 
 - Vargo, Magion and Akaka (2008); "exploration of value co-creation raises... questions... what exactly are the processes involved in value creation" p.151 ( in #2)
 
-### Why is value important?
+## Why is value important?
 
 Data:
 - Kim and Mauborgne (2005): successful innovation shows a "leap in value" p.12 for consumers.
@@ -62,7 +55,7 @@ Data:
 - #tweet Why is #Value important? #value is personal, social, emotional, complex (many dimensions), dynamic (sensitive to new information) >> $$,#gdp, behavioural economics (irrationality), design, customer satisfaction
 
 
-### What is value?
+## What is value?
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">What is <a href="https://twitter.com/hashtag/value?src=hash">#value</a>? A grounded theory which explains why consumers adopt new technology, like smartphones. <a href="https://twitter.com/hashtag/phd?src=hash">#phd</a> <a href="https://twitter.com/uqbs">@uqbs</a> <a href="https://t.co/HeOE8neH0Y">https://t.co/HeOE8neH0Y</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/826398017729093632">January 31, 2017</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 Data:
@@ -79,8 +72,8 @@ Data:
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">What is <a href="https://twitter.com/hashtag/value?src=hash">#value</a>? Includes tangibles and <a href="https://twitter.com/hashtag/intangible?src=hash">#intangible</a> benefits and costs...</p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/826184905960808448">January 30, 2017</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
-### Value Propositions: 
-- 2006 (Link - [phd Home, Tentative Thesis](http://web.archive.org/web/20070830094840/http:/www.thejoie.com.au/phd/))
+## Value Propositions: 
+### **2006** (Link - [phd Home, Tentative Thesis](http://web.archive.org/web/20070830094840/http:/www.thejoie.com.au/phd/))
  * P1: Value is dynamic
  * P2: Value changes on the assessment of new information
  * P3: Value is different for different people
@@ -90,7 +83,7 @@ Data:
  * P7: Value is path dependent
  * P8: Value may involve input from others
  * P9: Value causes purchasing
-- 2013 thesis at [Figshare](https://doi.org/10.6084/m9.figshare.680002.v8), p.122-144.
+### **2013** thesis at [Figshare](https://doi.org/10.6084/m9.figshare.680002.v8), p.122-144.
  * Hyp 1.Value is closely linked to consumer actions with new technology.
  * Hyp 1a.Losing value is more closely linked to action than gaining value.
  * Hyp 2.Value has multiple and conflicting meanings.
@@ -100,14 +93,14 @@ Data:
  * Hyp 5.Value is more closely linked to emotion than goals.
 - later data: Spin Out, Where are the jobs?, lessons from smartphones, NBN
 
-### Value paradoxes:
-- <a name="simple">Value is complex/simple</a>.
+## Value paradoxes:
+### <a name="simple">Value is complex/simple</a>.
 
 In the smartphone investigation, consumers described many types of value in their phone. More than 80 types were identified which I condensed to 12 value dimensions. These value dimensions are evidence of **value as complex**. However, consumers also exhibited an overall attitude, an overall value, as a simple emotional vector; positive or negative, strong or weak. They were happy, very happy, unhappy, very unhappy. I could trace these attitudes against multiple value dimensions and overall. The overall attitude demonstrates **value is simple**. A consumer remembers this attitude and can express a simple opinion about a value target, an object of value. But they may have multiple attitudes relating to aspects of their smartphone - for examples, its size, its price, how it makes them feel, its usefulness and so on.
 
 An advanced examination, still incomplete is about holding multiple incompatible attitudes. Consumers could hold positive and negative attitudes simultaneously - "I love my phone, but the price is bad". (add quote). But it seemed problematic if the attitudes were both strong and opposite. I postulated that this could create tension which needs to be defused or could lead to some problem later. A similar example might relate to a cheating partner. While still loved, the pain of being cheated on makes for incompatible and unstable emotions. While a person can live with some faults in a partner, strong negative attitudes make for too much tension. More investigation is needed in this area.
 
-- Value is slow/fast.
+### Value is slow/fast.
 
 Value is a process and an outcome. The process for smartphones is modelled (see picture) here. The model suggests new information shifts value, rather than consumers actively deciding. Information causes a flick, or shift in attitude, almost instantaneously, like a discharge of current as potential builds up across an electrical gap. And maybe brain chemistry is something like this. Thus **value is fast** as this spark leaps the gap and a consumer's attitude shifts; "yes I will buy it" where previously they didn't know, or were undecided. A similar realisation might come when voting in an election. Faced with lots of information, staring at the ballot paper, a voter compresses all that complex information into a single attitude, yes or no, and votes. Another similar realisation might be when a person realises they love someone. Click. Ping. After several or many interactions, of greater or lesser intensity, a person takes a leap. A light goes on and they are not quite ever the same again. 
 
@@ -115,7 +108,7 @@ In marketing textbooks (add cite) a decision is shown as a box, as an activity. 
 
 While relevant information and experience is accumulating, with no shift in attitude, **value is slow**. In the smartphones value process model, there are a number of processes which take place, including: exploring, comparing, listening to messages from social network. A buildup of tension, like static, is value occurring slowly, until in a flash of discharge, the value potential is crystallised into value action. The slow part of the value process I characterise as 'waiting'. The fast part of the process I characterise as a value shift, or a shift in attitude. A single piece of information can trigger the value shift, like the straw which broke the camel's back.
 
-Value language:
+## Value language:
 - Subject, Object, Verb -> Value/r, Value Object, Attitude
 - examples; this book, that bird, my wife, Spin Out; a movie, Trump
 
@@ -123,29 +116,29 @@ Value language:
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr"><a href="https://twitter.com/hashtag/value?src=hash">#value</a> is &quot;everything worthwhile&quot;... vs <a href="https://twitter.com/hashtag/kennedy?src=hash">#kennedy</a> <a href="https://twitter.com/hashtag/gdp?src=hash">#gdp</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/825897259111849985">January 30, 2017</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
-Value Questions:
+## Value Questions:
 - how was your day? e.g. first day of school, after work.
 - what did you think of X? e.g. La La Land, a movie.
 - what does X mean to you?
 - compare: what's important to you? or Describe X.
 - compare: thesis question - how did you come to have your X (smartphone)? i.e. tell me a story
 
-### [The History of Value](https://github.com/areff2000/v2-value-of-value/wiki/History-of-Value)
+## [The History of Value](https://github.com/areff2000/v2-value-of-value/wiki/History-of-Value)
 - Aristotle (Gordon 1964), Adam Smith (1776), Ricardo, Marx, Bailey (1825), Baudrillard (1985)
 - Schumpeter, Porter and Kramer, Kim and Mauborgne (2005), Vargo and Lusch (2004; co-creation)
 - Mick and Fourier, Richins (1995), Zeithaml (1988), Flint et al. (2002), AMA
 - Value vs disruptive innovation, vs agile innovation, vs diffusion of innovation, vs open innovation, vs design, vs lean innovation
 
-### The Value of Value<br>
+## The Value of Value<br>
 - The impact of value: Value Management** 
  - listening to customers and understanding what they value, then delivering that to them. This dialogue, I call the 'Value Conversation'**. It is about what is important to the customer, what are their priorities, what are their needs, how you can help, what is changing, how are they feeling, and influences, both positive and negative.
 - The impact of value: Value Leadership** 
- - understanding customers and delivering what you know but they don't know they value e.g. Apple; "we don't ask customers what they want. We can't show them an iPad and expect a sensible opinion when they have no context for assessing what it is, and if it is any good for them". (paraphrasing)(add quote)
+- understanding customers and delivering what you know but they don't know they value e.g. Apple; "we don't ask customers what they want. We can't show them an iPad and expect a sensible opinion when they have no context for assessing what it is, and if it is any good for them". (paraphrasing)(add quote)
 NB: ** - see <a href="https://github.com/areff2000/v2-value-of-value/wiki/Value-Glossary">Glossary</a>
 
-### Hard Cases<br>
+## Hard Cases<br>
 This is where you can put examples of things which don't fit (easily) with value.
 For instance, "I didn't think it was a good idea, but I bought it anyway".
 
-### Part 2: Cases - Value in Practice<br>
+## Part 2: Cases - Value in Practice<br>
 <a href="https://github.com/areff2000/v2-value-of-value/wiki/Value-in-Practice">Link</a>
