@@ -11,7 +11,10 @@ History
 - 17.2.17 14pp. text plus 6pp. pics plus Refs. Case 1 (Value in smartphones) draft in progress.
 - 3.2.17 8pp. text plus 5pp. pics.
 
-<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">I am writing a <a href="https://twitter.com/hashtag/lbov?src=hash">#lbov</a> a Little Book of Value (75pp) for understanding how to create <a href="https://twitter.com/hashtag/value?src=hash">#value</a> - what <a href="https://twitter.com/hashtag/value?src=hash">#value</a> is? <a href="https://t.co/WcsfbQFfT4">https://t.co/WcsfbQFfT4</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/827311539010965504">February 3, 2017</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">I am writing a <a href="https://twitter.com/hashtag/lbov?src=hash">#lbov</a> a Little Book of Value (75pp) for understanding how to create <a href="https://twitter.com/hashtag/value?src=hash">#value</a> - what <a href="https://twitter.com/hashtag/value?src=hash">#value</a> is? <a href="https://t.co/WcsfbQFfT4">https://t.co/WcsfbQFfT4</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/827311539010965504">February 3, 2017</a></blockquote> 
+<!--
+<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+-->
 
 ## Background
 This book is a condensed practitioners view of the PhD, blog and tweet examples. It aims to be simple, practical and easy to follow.
@@ -134,6 +137,7 @@ While relevant information and experience is accumulating, with no shift in atti
  - listening to customers and understanding what they value, then delivering that to them. This dialogue, I call the 'Value Conversation'**. It is about what is important to the customer, what are their priorities, what are their needs, how you can help, what is changing, how are they feeling, and influences, both positive and negative.
 ### The impact of value: Value Leadership** 
 - understanding customers and delivering what you know but they don't know they value e.g. Apple; "we don't ask customers what they want. We can't show them an iPad and expect a sensible opinion when they have no context for assessing what it is, and if it is any good for them". (paraphrasing)(add quote)
+
 NB: ** - see <a href="https://github.com/areff2000/v2-value-of-value/wiki/Value-Glossary">Glossary</a>
 
 ## Hard Cases<br>
