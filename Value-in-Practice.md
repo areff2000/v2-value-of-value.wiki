@@ -69,3 +69,4 @@ Value varies by person (is subjective)
 - Nemo: the value of street art
 - The Conversation: Academic rigour, journalistic flair; 2.5M readers per month, Uni funded online newspaper (Apr '15)
 - Digital Science; figshare, altmetric, Symplectic Elements; especially connections between projects and global vision; The Future of Digital Research: Innovations in Research Management (Apr '15)
+- Random conversation across/over Value; @Muchfoolishness, @fakedantosello(SignalInterfence)
