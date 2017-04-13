@@ -18,7 +18,7 @@ This book is a condensed practitioners view of the PhD, blog and tweet examples.
 
 For Tabitha, the market researcher who moved in next door.
 
-<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">In my research, I seek to learn how to measure &amp; manage <a href="https://twitter.com/hashtag/value?src=hash">#value</a>/value creation to better understand innovation as a complex, dynamic system.</p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/672626782328098816">December 4, 2015</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">In my research, I seek to learn how to measure &amp; manage <a href="https://twitter.com/hashtag/value?src=hash">#value</a>/value creation to better understand innovation as a complex, dynamic system.</p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/672626782328098816">December 4, 2015</a></blockquote> 
 
 In my PhD I asked the question: how do consumers understand the value in a 3G mobile phone? In my blog, [Value Management: Innovation 2.0](http://www.valman.blogspot.com), I explore what is [Value Management](https://github.com/areff2000/v2-value-of-value/wiki/Glossary) in a conversation with readers, in a process I describe as Innovation for the 21st Century - interactive, online, but hindered by a data deluge.
 The Little Book of Value is a summary and synthesis of my PhD Ferrers (2013) - 
@@ -56,7 +56,7 @@ Data:
 
 
 ## What is value?
-<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">What is <a href="https://twitter.com/hashtag/value?src=hash">#value</a>? A grounded theory which explains why consumers adopt new technology, like smartphones. <a href="https://twitter.com/hashtag/phd?src=hash">#phd</a> <a href="https://twitter.com/uqbs">@uqbs</a> <a href="https://t.co/HeOE8neH0Y">https://t.co/HeOE8neH0Y</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/826398017729093632">January 31, 2017</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">What is <a href="https://twitter.com/hashtag/value?src=hash">#value</a>? A grounded theory which explains why consumers adopt new technology, like smartphones. <a href="https://twitter.com/hashtag/phd?src=hash">#phd</a> <a href="https://twitter.com/uqbs">@uqbs</a> <a href="https://t.co/HeOE8neH0Y">https://t.co/HeOE8neH0Y</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/826398017729093632">January 31, 2017</a></blockquote> 
 
 Data:
 - Value has an audience. Tabitha, the management consultant who wants to know about value, and apply it in her Market Research work.
@@ -66,11 +66,11 @@ Data:
 - #tweet V is a grounded theory to explain why consumers adopt new technology, such as smartphones.
 - Design Behar (2017) vs Design Rams (1970s) - Is my design good design? Behar. 30.1.17 Fast Co Design.
 
-<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr"><a href="https://twitter.com/hashtag/Rams?src=hash">#Rams</a> good <a href="https://twitter.com/hashtag/design?src=hash">#design</a> is.... <a href="https://twitter.com/hashtag/value?src=hash">#value</a> <a href="https://t.co/SyZgitmmbJ">pic.twitter.com/SyZgitmmbJ</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/748064218973249536">June 29, 2016</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr"><a href="https://twitter.com/hashtag/Rams?src=hash">#Rams</a> good <a href="https://twitter.com/hashtag/design?src=hash">#design</a> is.... <a href="https://twitter.com/hashtag/value?src=hash">#value</a> <a href="https://t.co/SyZgitmmbJ">pic.twitter.com/SyZgitmmbJ</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/748064218973249536">June 29, 2016</a></blockquote> 
 
-<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Read Sept 2016 <a href="https://twitter.com/hashtag/harvardbusiness?src=hash">#harvardbusiness</a> <a href="https://twitter.com/hashtag/hbr?src=hash">#hbr</a> on <a href="https://twitter.com/hashtag/value?src=hash">#value</a> - what customers <a href="https://twitter.com/hashtag/want?src=hash">#want</a> <a href="https://t.co/HHMEu2krR9">pic.twitter.com/HHMEu2krR9</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/777702657360220160">September 19, 2016</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Read Sept 2016 <a href="https://twitter.com/hashtag/harvardbusiness?src=hash">#harvardbusiness</a> <a href="https://twitter.com/hashtag/hbr?src=hash">#hbr</a> on <a href="https://twitter.com/hashtag/value?src=hash">#value</a> - what customers <a href="https://twitter.com/hashtag/want?src=hash">#want</a> <a href="https://t.co/HHMEu2krR9">pic.twitter.com/HHMEu2krR9</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/777702657360220160">September 19, 2016</a></blockquote> 
 
-<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">What is <a href="https://twitter.com/hashtag/value?src=hash">#value</a>? Includes tangibles and <a href="https://twitter.com/hashtag/intangible?src=hash">#intangible</a> benefits and costs...</p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/826184905960808448">January 30, 2017</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">What is <a href="https://twitter.com/hashtag/value?src=hash">#value</a>? Includes tangibles and <a href="https://twitter.com/hashtag/intangible?src=hash">#intangible</a> benefits and costs...</p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/826184905960808448">January 30, 2017</a></blockquote> 
 
 ## Value Propositions: 
 ### **2006** (Link - [phd Home, Tentative Thesis](http://web.archive.org/web/20070830094840/http:/www.thejoie.com.au/phd/))
@@ -112,9 +112,9 @@ While relevant information and experience is accumulating, with no shift in atti
 - Subject, Object, Verb -> Value/r, Value Object, Attitude
 - examples; this book, that bird, my wife, Spin Out; a movie, Trump
 
-<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Examples of <a href="https://twitter.com/hashtag/value?src=hash">#value</a> -&gt; Bobby Kennedy speech on failings of <a href="https://twitter.com/hashtag/gdp?src=hash">#gdp</a> &quot;measures everything except that which is worthwhile&quot; <a href="https://t.co/MvwlKb4JGg">https://t.co/MvwlKb4JGg</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/825896955020611584">January 30, 2017</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Examples of <a href="https://twitter.com/hashtag/value?src=hash">#value</a> -&gt; Bobby Kennedy speech on failings of <a href="https://twitter.com/hashtag/gdp?src=hash">#gdp</a> &quot;measures everything except that which is worthwhile&quot; <a href="https://t.co/MvwlKb4JGg">https://t.co/MvwlKb4JGg</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/825896955020611584">January 30, 2017</a></blockquote> 
 
-<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr"><a href="https://twitter.com/hashtag/value?src=hash">#value</a> is &quot;everything worthwhile&quot;... vs <a href="https://twitter.com/hashtag/kennedy?src=hash">#kennedy</a> <a href="https://twitter.com/hashtag/gdp?src=hash">#gdp</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/825897259111849985">January 30, 2017</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr"><a href="https://twitter.com/hashtag/value?src=hash">#value</a> is &quot;everything worthwhile&quot;... vs <a href="https://twitter.com/hashtag/kennedy?src=hash">#kennedy</a> <a href="https://twitter.com/hashtag/gdp?src=hash">#gdp</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/825897259111849985">January 30, 2017</a></blockquote> 
 
 ## Value Questions:
 - how was your day? e.g. first day of school, after work.
