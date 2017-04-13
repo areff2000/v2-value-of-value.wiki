@@ -59,18 +59,18 @@ Data:
 - Porter and Kramer (2011); argue for redefining corporate focus from 'just' profit to creating shared value
 - Drucker (1999): value is important to explain the action of firms: "The starting point [of management] has to be what consumers value" (p.85)
 - Vargo and Lusch (2004, 2008): FP10 "Value is always uniquely and phenomenologically determined by the beneficiary" i.e. the customer only determines value - value is subjective
+- #tweet Why is #Value important? #value is personal, social, emotional, complex (many dimensions), dynamic (sensitive to new information) >> $$,#gdp, behavioural economics (irrationality), design, customer satisfaction
 
 
-### What is value? <br>
+### What is value?
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">What is <a href="https://twitter.com/hashtag/value?src=hash">#value</a>? A grounded theory which explains why consumers adopt new technology, like smartphones. <a href="https://twitter.com/hashtag/phd?src=hash">#phd</a> <a href="https://twitter.com/uqbs">@uqbs</a> <a href="https://t.co/HeOE8neH0Y">https://t.co/HeOE8neH0Y</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/826398017729093632">January 31, 2017</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
-- an audience. Tabitha, the management consultant who wants to know about value, and apply it in her Market Research work.
+
+Data:
+- Value has an audience. Tabitha, the management consultant who wants to know about value, and apply it in her Market Research work.
 - compare value to profit, GDP, productivity, cost/benefit, risk/return.
-- #tweet What is #value? 2006 Value explains consumers' decision to adopt new technology. A successful tech adds value. #LBOV http://web.archive.org/web/20070830094840/http:/www.thejoie.com.au/phd/
-- #tweet What is #value? 2006 A failed new technology/product/policy fails to add #value. Little Book of Value - #LBOV
-- #tweet 
-Why is #Value important? #value is personal, social, emotional, complex (many dimensions), dynamic (sensitive to new information) >> $$,#gdp, behavioural economics (irrationality), design, customer satisfaction
+- #tweet 2006 Value explains consumers' decision to adopt new technology. A successful tech adds value. #LBOV http://web.archive.org/web/20070830094840/http:/www.thejoie.com.au/phd/
+- #tweet 2006 A failed new technology/product/policy fails to add #value. Little Book of Value - #LBOV
 - #tweet V is a grounded theory to explain why consumers adopt new technology, such as smartphones.
-- #tweet What is #value? A grounded theory which explains why consumers adopt new technology, like smartphones. 
 - Design Behar (2017) vs Design Rams (1970s) - Is my design good design? Behar. 30.1.17 Fast Co Design.
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr"><a href="https://twitter.com/hashtag/Rams?src=hash">#Rams</a> good <a href="https://twitter.com/hashtag/design?src=hash">#design</a> is.... <a href="https://twitter.com/hashtag/value?src=hash">#value</a> <a href="https://t.co/SyZgitmmbJ">pic.twitter.com/SyZgitmmbJ</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/748064218973249536">June 29, 2016</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
