@@ -130,9 +130,9 @@ While relevant information and experience is accumulating, with no shift in atti
 - Value vs disruptive innovation, vs agile innovation, vs diffusion of innovation, vs open innovation, vs design, vs lean innovation
 
 ## The Value of Value<br>
-- The impact of value: Value Management** 
+### The impact of value: Value Management** 
  - listening to customers and understanding what they value, then delivering that to them. This dialogue, I call the 'Value Conversation'**. It is about what is important to the customer, what are their priorities, what are their needs, how you can help, what is changing, how are they feeling, and influences, both positive and negative.
-- The impact of value: Value Leadership** 
+### The impact of value: Value Leadership** 
 - understanding customers and delivering what you know but they don't know they value e.g. Apple; "we don't ask customers what they want. We can't show them an iPad and expect a sensible opinion when they have no context for assessing what it is, and if it is any good for them". (paraphrasing)(add quote)
 NB: ** - see <a href="https://github.com/areff2000/v2-value-of-value/wiki/Value-Glossary">Glossary</a>
 
