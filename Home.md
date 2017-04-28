@@ -5,7 +5,7 @@
 - How to contribute? Post a reply on the [blog](http://valman.blogspot.com.au/2017/01/the-little-book-of-value.html). Mail me at: areff2000 [at] yahoo.com. Tweet me at [@valuemgmt](http://twitter.com/valuemgmt).
 
 History
-- 28.4.17 23pp. Minor edits. Case 5 (Value as process - consumer NBN) in progress 2pp. Pickup - add reality of using NBN, install process, Shifting value with more information.
+- 28.4.17 24pp. Minor edits. Case 5 (Value as process - consumer NBN) in progress 3pp. Pickup - add reality of using NBN, install process, Shifting value with more information.
 - 13.4.17 21pp. Editing Homepage. 
 - 17.3.17 21pp. text Case 4 (Value of SkyRail) in progress 2pp. Pickup - more examples of Value Language, opposition.
 - 4.3.17 19pp. text Case 3 (Value of Apple) in progress 2pp. Pickup - more Apple examples eg MacBook Pro video.
