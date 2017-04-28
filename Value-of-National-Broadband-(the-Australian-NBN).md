@@ -67,7 +67,7 @@ You can create your own radar chart by changing the values in the html source wh
 
 ![Figure 2: Aster Plot (Value Flower) ](http://telsoc.org/sites/default/files/styles/large/public/images/tja/55-513-1-sp.jpg?itok=alVop8O3)
 ![](http://telsoc.org/sites/default/files/styles/large/public/images/tja/55-512-1-sp.jpg?itok=SaRciO1l)
-<caption>Figure 2: Aster Plot (Value Flower) of FTTP vs FTTN - comparing outcomes on multiple value dimensions</caption><br>
+<caption>Figure 2: Aster Plot (Value Flower) of FTTP vs FTTN - comparing outcomes on multiple value dimensions. The larger the colour blocks, the greater the value.</caption><br>
 
 ## Value Flower
 The many petals of the aster plot seemed to me like petals on a flower. So I called the aster plot a 'Value Flower'.
