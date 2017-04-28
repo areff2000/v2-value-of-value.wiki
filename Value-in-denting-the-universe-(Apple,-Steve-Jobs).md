@@ -45,12 +45,12 @@ See a detailed list of Apple quotes on value, value dimensions and value activit
 
 <table><th>Smartphones Value - Consumer language</th><th>Apple Value - Great products</th>
 <tr><td>Overall value</td><td>better, the best, great products; emphasis</td></tr>
-<tr><td>price</td><td>less expensive - iPad Mini - Cook vs Jobs differentiator</td></tr>
+<tr><td>price</td><td>less expensive - iPad Mini - Cook vs Jobs differentiator<br>New Macs are expensive given their power. PCs are cheaper with better specs, so can make Macs seem under-powered for the price.</td></tr>
 <tr><td>function</td><td>?? - useful</td></tr>
 <tr><td>time/convenience</td><td>?? - fast</td></tr>
 <tr><td>service/reliability</td><td>Apple products last, and hold their resale value, because they last. They are reliable. I typically buy three year old machines and use them for another 3-5 years. I currently use (in 2017) a 2009 MacBook. Apple Stores provide problem solving and attentive service, though their highly attentive staff make them seem like they are all about selling.</td></tr>
 <tr><td>beauty</td><td>yes</td></tr>
-<tr><td>power</td><td>yes - powerful, easy to use</td></tr>
+<tr><td>power</td><td>yes - powerful, easy to use, but less powerful than PCs of similar price.</td></tr>
 <tr><td>community</td><td>??</td></tr>
 <tr><td>simplicity</td><td>yes - "very very simple focus"</td></tr>
 <tr><td>novelty</td><td>"Doing something that’s different is actually relatively easy": necessary to have novelty but not sufficient for Apple's achieving better or great products </td></tr>
