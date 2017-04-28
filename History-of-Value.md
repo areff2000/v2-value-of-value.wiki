@@ -2,7 +2,7 @@
 - Aristotle, Adam Smith, Ricardo, Marx, Schumpeter, Porter, Kim and Mauborgne, Vargo and Lusch (co-creation)
 - Value vs disruptive innovation, vs agile innovation, vs diffusion of innovation, vs open innovation, vs design, vs lean innovation
 
-##Detail
+## Detail
 - Aristotle 400BCE: how does the shoemaker and the builder negotiate to trade services? How do they determine fair value? (cf Hayek, the invisible hand of the market sets fair value)
  - exchange value vs use value
  - value of public/conspicuous consumption (cf Veblen)
