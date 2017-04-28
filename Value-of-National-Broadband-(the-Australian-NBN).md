@@ -58,7 +58,8 @@ The radar plot compares two alternatives, in this case FTTP (shown in red) and F
 <br> **Weaknesses**: each dimension has the same weighting, so Minor and Major dimensions are treated equivalently. The Aster plot gets around this weakness.
 
 ![Figure 1: Radar Plot](http://telsoc.org/sites/default/files/styles/large/public/images/tja/55-511-1-sp.jpg?itok=VNYYDECF)
-<caption>Figure 1: Radar Plot of FTTP vs FTTN - comparing outcomes on multiple value dimensions</caption><br>
+<caption>Figure 1: Radar Plot of FTTP vs FTTN - comparing outcomes on multiple value dimensions. The larger the shadow, the greater the value.
+ </caption><br>
 To insert this image:<br> 
 `<iframe width="800" height="800" frameborder="0" scrolling="no" src="http://areff2000.github.io/d3-bubble-plot/radarPlot/"></iframe>`
 
