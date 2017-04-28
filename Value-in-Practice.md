@@ -2,12 +2,13 @@
 In this section, ten examples / cases of value are explored/investigated.
 
 1. [Value of smartphones to consumers](https://github.com/areff2000/v2-value-of-value/wiki/Value-in-smartphones-(2004-to-2013)); value dimensions, variation by consumer
-2. [Value of national broadband - NBN](https://github.com/areff2000/v2-value-of-value/wiki/Value-of-National-Broadband-(the-Australian-NBN)); FTTP vs FTTN; current value vs future value; gigabit speeds. Comparing expert and political party opinions and approaches - what value types do they emphasise? Two multi-dimensional value analysis tools - radar/aster plot. The Value Flower tool.
-3. Value of ["denting the universe"](https://github.com/areff2000/v2-value-of-value/wiki/Value-in-denting-the-universe-(Apple)) - Apple; value management, value leadership.
-4. [Level Crossing](https://github.com/areff2000/v2-value-of-value/wiki/Value-of-local-infrastructure-(SkyRail)) Project; value of local train infrastructure; talking value.
-5. Obama vs Trump; State of the Union (address to Joint Session of Congress) - [What do they value?](https://github.com/areff2000/v2-value-of-value/wiki/Value-in-Presidential-speeches)
+2. Value of broadband (the NBN) to consumers - value as a process and an outcome
+3. [Value of national broadband - NBN](https://github.com/areff2000/v2-value-of-value/wiki/Value-of-National-Broadband-(the-Australian-NBN)); FTTP vs FTTN; current value vs future value; gigabit speeds. Comparing expert and political party opinions and approaches - what value types do they emphasise? Two multi-dimensional value analysis tools - radar/aster plot. The Value Flower tool.
+4. Value of ["denting the universe"](https://github.com/areff2000/v2-value-of-value/wiki/Value-in-denting-the-universe-(Apple)) - Apple; value management, value leadership.
+5. [Level Crossing](https://github.com/areff2000/v2-value-of-value/wiki/Value-of-local-infrastructure-(SkyRail)) Project; value of local train infrastructure; talking value.
+6. Obama vs Trump; State of the Union (address to Joint Session of Congress) - [What do they value?](https://github.com/areff2000/v2-value-of-value/wiki/Value-in-Presidential-speeches)
 Text now available: [Trump](http://edition.cnn.com/2017/02/28/politics/donald-trump-speech-transcript-full-text/) (2017) | [Obama](https://obamawhitehouse.archives.gov/the-press-office/remarks-president-barack-obama-address-joint-session-congress) (2009)
-6. Movies with friends. Yet to add.
+7. Movies with friends. Yet to add.
 
 ### Suggest a Value Case
 If you have a case to add, email me at: richard.ferrers [at] monash.edu, tweet me at [@valuemgmt](http://www.twitter.com/valuemgmt), or comment at the Value Management [blog](http://valman.blogspot.com.au/2017/01/the-little-book-of-value.html).
