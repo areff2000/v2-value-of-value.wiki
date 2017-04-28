@@ -18,8 +18,8 @@ A short timeline
 * 2014 Publish on SSRN; [What Consumers Value; Lessons from ten years of smartphones](http://ssrn.com/abstract=2512068)
 * 2014 eRsch Conference Presentation: [Value of Research Data to the Nation](https://www.slideshare.net/RichardFerrers/the-value-of-research-data-to-the-nation) (longer [draft](https://www.slideshare.net/RichardFerrers/the-value-of-research-data-to-the-nation-more))
 * 2015 Publish on SSRN; [Managing 21st Century Innovation; Learning from ten years of smartphones](https://ssrn.com/abstract=2595440)
-* 2016 Publish about [Value of NBN](http://telsoc.org/ajtde/2016-06-v4-n2/a55); National Broadband Network; two value visualisation tools ([DOI: http://dx.doi.org/10.18080/ajtde.v4n2.55](http://dx.doi.org/10.18080/ajtde.v4n2.55))
-* 2016 Analysing ATO jobs data; see dataset ([DOI:https://doi.org/10.6084/m9.figshare.4522895.v3](https://doi.org/10.6084/m9.figshare.4522895.v3))[PhD](https://doi.org/10.6084/m9.figshare.680002.v9) and visualisations ([DOI: https://doi.org/10.6084/m9.figshare.4056282.v7](https://doi.org/10.6084/m9.figshare.4056282.v7))
+* 2016 Publish about [Value of NBN](http://telsoc.org/ajtde/2016-06-v4-n2/a55); National Broadband Network; two value visualisation tools ([DOI](http://dx.doi.org/10.18080/ajtde.v4n2.55))
+* 2016 Analysing ATO jobs data; see dataset ([DOI](https://doi.org/10.6084/m9.figshare.4522895.v3)) and visualisations ([DOI](https://doi.org/10.6084/m9.figshare.4056282.v7))
 * 2017 Writing #LBOV with you...
 
 ###Help
