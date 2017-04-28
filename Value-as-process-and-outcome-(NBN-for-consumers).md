@@ -24,19 +24,19 @@ Today I ordered an NBN service, and am excited. I am also impatient and nervous.
 
 In my PhD I proposed phases in the value process. Before purchase, there is an exploring phase, as information is gathered, weighed and assessed. If sufficient positive information is gathered, a consumer acts. Today, I acted to place an NBN order. Yesterday, I was frustrated, as unexpectedly my ISP requested payment before the installation process could begin. I had to send an EFT payment, which they had to receive to my new ISP account before the order could be triggered. Yesterday, I was frustrated... waiting. Today, the payment appeared and I placed the order. Now, again I wait.
 
-## Service
+### Service
 
 Whirlpool has many stories of long waits for installation, missed installation appointments. My Aunty in a nearby suburb has had frustration as six technician visits have not resulted in a completed install.
 
-## Function, price, reliability
+### Function, price, reliability
 The new service I ordered is close to ten times faster than my current service (around 6mbps, down from 10mbps a couple of years ago), for the same price. I am a little anxious about what, if anything, I can do with a faster service. In the short term, I can't think of much that will be different. I already stream Netflix, so there will likely be less waiting, but I rarely wait now.
 
-## Community
+### Community
 Our neighbours pay double what we pay for a faster service (30mbps) on a two year contract. In our house, we are not interested to pay such a high monthly price. They are a family with teenage boys, so have higher needs than ours, with two adults and a five year old. Netflix is the highest consuming current online activity. The next highest bandwidth using activity is likely software and smartphone/tablet app updates.
 
 Our neighbours on the other side might need some tech help. They have teenage children, but don't know how to connect their printer to their computer. They have reached out to sound me out about helping them with tech things. I said, "knock on my door anytime."
 
-## Reliability
+### Reliability
 Will the new service drop out? Will network speeds vary depending on time of the day? This unknown reliability of the new service leaves me a little anxious about the future outcome.
 
 ## Value is comparative
@@ -47,3 +47,11 @@ I would also compare my NBN service to the experience other people get on the NB
 Advertising is another source of useful information, for assessing value. I looked at the MyRepublic ISP, who offered fastest NBN speeds, unlimited download for $60 per month. But Whirlpool users reported extreme congestion at peak hour, poor customer service such as trying to reach service desk. The MyRepublic website has a link for jobs on LinkedIn and there reports they only have 17 staff. The news also reports that some 10,000 people have signed up to their inexpensive NBN plan. However, I was concerned that $60 would not be value for money if the service was poor, and unreliable in terms of speed drop-off in peak time.
 
 Thus I was attracted to Telecube. On Whirlpool, Telecube corresponded with NBN enthusiasts asking what structure plan would work for them. They answered questions at all times of the day and on the weekend. Telecube staff answered a question I posed at 8.00pm at 10.00pm. Consumers enthused about their customer service. Telecube instituted rules to avoid congestion at peak hours, including not only monthly data limits, but also daily and in peak time, hourly data usage limits. This is a good idea so long as it does not unfairly limit normal or ordinary usage. Some web traffic is not captured by these limits. This is traffic which is peered, that is comes through a short link, rather than across the wider internet. Such traffic includes Netflix, Youtube, and Apple iTunes, App, and OSX update traffic. Today I ordered Telecube's NBN service, and now I wait to see how that works out in practice. 
+
+## Value as an Outcome
+28 April 2017 - Today I ordered the service and I am excited, impatient and anxious. Excited and impatient to start using a faster service and to see what it is like. I am anxious about whether there will be an installation service problems or service reliability problems in ordinary usage. I will report the updates as they occur in this section.
+
+## Value Targets
+The NBN is complex because it is a multitude of value targets, rather than a single thing. The NBN can mean two different things (like 'value'; value the process and value the outcome).The first meaning is NBN the service, the fast internet a consumer receives and uses in their house. The second meaning is NBN the organisation. Previously called NBN Co., this NBN is a wholesaler who sells access the NBN the service to retailers, the ISPs. Thus when consumers value the NBN, or are frustrated, excited, happy or angry, they could be referring to NBN the service, NBN the organisation or their ISP. These are all value targets. The NBN service is partly provided by an ISP and partly by NBN the organisation.
+
+When there is a NBN service problem, consumers are meant to contact their ISP to seek resolution. NBN the organisation only deals with ISPs, so don't want to talk to consumers. Even though NBN's website doesn't strongly make the distinction between NBN the service and NBN the organisation. A better name for NBN the organisation would be 'NBN Wholesale to distinguish the organisation from the service, and to indicate to consumers that NBN Wholesale do not deal directly with consumers. From here on (on this page), I will refer to NBN the organisation as NBN Wholesale, and to NBN the service as NBN.
