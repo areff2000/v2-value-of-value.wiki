@@ -63,6 +63,7 @@ Value varies by person (is subjective)
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Untangling <a href="https://twitter.com/hashtag/value?src=hash">#value</a> of <a href="https://twitter.com/hashtag/nbn?src=hash">#nbn</a> <a href="https://twitter.com/hashtag/fttp?src=hash">#fttp</a> <a href="https://twitter.com/hashtag/fttn?src=hash">#fttn</a>... <a href="https://twitter.com/hashtag/value?src=hash">#value</a> is subjective and emotional; comments: <a href="https://t.co/rLS1OGJqCZ">https://t.co/rLS1OGJqCZ</a> <a href="https://t.co/3nZHttWbzr">pic.twitter.com/3nZHttWbzr</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/735992427794726917">May 27, 2016</a></blockquote> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 - ATO Innovation analysis; the value of seeing the future in the past.
+- Consumer experience with NBN. Shopping for, choosing, installing, using. #3166_NBN
 - [Hazel Dooney](http://www.hazeldooney.com) the value of artist as art
 - ANDS: the Value of Research Data 
 -- Ross Interview; ANDS website says you "add value to research data". What does value mean to you? (3 min video). Case: Opening up the VCA film repository.
