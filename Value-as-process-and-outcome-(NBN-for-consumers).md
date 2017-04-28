@@ -1,16 +1,17 @@
-This case explores a technology purchase from a consumer's perspective. Australia is rolling out a National Broadband Network (2007 - 2020) to replace (mostly) the copper phone system. The NBN will provide 
+This case explores a technology purchase from a consumer's perspective. Australia is rolling out a National Broadband Network (2007 - 2020) to replace (mostly) the copper phone system. The government directs NBN through a Statement of Expectations. Some of the key statements are:
 
 <blockquote>
 The Australian Government is committed to completing the National Broadband Network (‘NBN’) and ensuring all Australians have access to very fast broadband as soon as possible, at affordable prices, and at least cost to taxpayers.
 </blockquote>
 <blockquote>
-"The design of a multi-technology mix NBN will be guided by the Government’s policy objectives of providing download data rates (and proportionate upload rates) of at least 25 megabits per second to all premises and at least 50 megabits per second to 90 per cent of fixed line premises as soon as possible."
+The design of a multi-technology mix NBN will be guided by the Government’s policy objectives of providing download data rates (and proportionate upload rates) of at least 25 megabits per second to all premises and at least 50 megabits per second to 90 per cent of fixed line premises as soon as possible.
 </blockquote>
 Source: [NBN Statement of Expectations](https://www.communications.gov.au/departmental-news/statement-expectations-nbn-co)
- [NBN Statement of Expectations](https://www.communications.gov.au/departmental-news/statement-expectations-nbn-co)
 
 ## Consuming the NBN
-NBN takes place over many years, to reach the 10M plus premises in Australia. NBN advises consumers through several processes, when their the NBN will reach each residence. Firstly, a three year plan, communicated which order suburbs and towns would receive the new network. On the NBN website, a resident can leave an email connected to their address to be notified when the network is enabled at their location. ISPs and aggregator websites (eg finder.com.au) have similar services. As the network nears the end of rollout planning, an NBN website ("Check your address") tool provides an indicative three month period when the rollout will reach a location. As areas are turned on, ISP (internet service providers) send unsolicited mail to residents to encourage use of the new network. After 18 months availability, the old phone network is retired to encourage all residents to swap over to the new service.
+NBN takes place over many years, to reach the 10M plus premises in Australia. In this year (2017), some 2.3M premises will be passed by the network in suburbs and towns (Brownfields locations) - NBN Corporate Plan (2017), bring the rollout to 50% of Australian premises. Next year, even more are planned to be passed during the year, bringing the rollout close to 80% complete. See data [here](http://bit.ly/2kyX4gD).
+
+NBN advises consumers through several processes, when their the NBN will reach each residence. Firstly, a three year plan, communicated which order suburbs and towns would receive the new network. On the NBN website, a resident can leave an email connected to their address to be notified when the network is enabled at their location. ISPs and aggregator websites (eg finder.com.au) have similar services. As the network nears the end of rollout planning, an NBN website ("Check your address") tool provides an indicative three month period when the rollout will reach a location. As areas are turned on, ISP (internet service providers) send unsolicited mail to residents to encourage use of the new network. After 18 months availability, the old phone network is retired to encourage all residents to swap over to the new service.
 
 A community website, [whirlpool.net.au](http://forums.whirlpool.net.au/forum/142), hosts millions of conversations about the NBN. With nearly 800,000 members (who commonly post thousands of times) and over 53M posts, and NBN threads having ten of thousands of views and thousands of comments, a tech-savvy section of the Australian community is actively discussing the NBN. Discussions occur around significantly around regional rollout, technology types, and rollout progress.
 
