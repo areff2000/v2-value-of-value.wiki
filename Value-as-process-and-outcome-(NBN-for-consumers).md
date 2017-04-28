@@ -1,4 +1,13 @@
-This case explores a technology purchase from a consumer's perspective. Australia is rolling out a National Broadband Network (2007 - 2020) to replace (mostly) the copper phone system. 
+This case explores a technology purchase from a consumer's perspective. Australia is rolling out a National Broadband Network (2007 - 2020) to replace (mostly) the copper phone system. The NBN will provide 
+
+<blockquote>
+The Australian Government is committed to completing the National Broadband Network (‘NBN’) and ensuring all Australians have access to very fast broadband as soon as possible, at affordable prices, and at least cost to taxpayers.
+</blockquote>
+<blockquote>
+"The design of a multi-technology mix NBN will be guided by the Government’s policy objectives of providing download data rates (and proportionate upload rates) of at least 25 megabits per second to all premises and at least 50 megabits per second to 90 per cent of fixed line premises as soon as possible."
+</blockquote>
+Source: [NBN Statement of Expectations](https://www.communications.gov.au/departmental-news/statement-expectations-nbn-co)
+ [NBN Statement of Expectations](https://www.communications.gov.au/departmental-news/statement-expectations-nbn-co)
 
 ## Consuming the NBN
 NBN takes place over many years, to reach the 10M plus premises in Australia. NBN advises consumers through several processes, when their the NBN will reach each residence. Firstly, a three year plan, communicated which order suburbs and towns would receive the new network. On the NBN website, a resident can leave an email connected to their address to be notified when the network is enabled at their location. ISPs and aggregator websites (eg finder.com.au) have similar services. As the network nears the end of rollout planning, an NBN website ("Check your address") tool provides an indicative three month period when the rollout will reach a location. As areas are turned on, ISP (internet service providers) send unsolicited mail to residents to encourage use of the new network. After 18 months availability, the old phone network is retired to encourage all residents to swap over to the new service.
