@@ -52,7 +52,7 @@ Need to explain the scales. Which is better - larger or smaller? Larger indicate
 
 What the radar plot shows is... what the aster plot shows is...
 
-The radar plot compares two alternatives, in this case FTTP (shown in red) and FTTN (shown in yellow) on a number of dimensions. On some dimensions, one alternative is preferred, while on other dimensions the other alternative is preferred. The overall value is shown by the size of the radar shadow created by linking the scores on each dimension together. 
+The radar plot compares two alternatives, in this case FTTP (shown in red) and FTTN (shown in yellow) on a number of dimensions. On some dimensions, one alternative is preferred, while on other dimensions the other alternative is preferred. The overall value is shown by the size of the radar shadow created by linking the scores on each dimension together. The larger the shadow, the greater the value.
 <br>
 <br> **Strengths**: you see all the dimensions together and the size of the radar shadow gives an impression of overall value. The shape creates an assessment of strengths and weaknesses for an alternative analysed. A radar plot can have any number of dimensions, since the circle can be split up in any number of dimensions. Much above 12 and it is likely less and less useful.
 <br> **Weaknesses**: each dimension has the same weighting, so Minor and Major dimensions are treated equivalently. The Aster plot gets around this weakness.
