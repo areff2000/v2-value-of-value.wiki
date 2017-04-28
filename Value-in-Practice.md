@@ -20,15 +20,16 @@ If you have a case to add, email me at: richard.ferrers [at] monash.edu, tweet m
 
 <table>
 <th>Case</th><th>Case Type</th><th>Lesson learned</th>
-<tr><td>
+<tr><td width="100">
 Smartphones<br>
-NBN
+NBN - the consumer purchase<br>
+NBN - the national infrastructure<br>
 <br>Trump vs Obama
 <br>Apple
 <br>Train line upgrade
 <br>Movies with friends - App
 </td><td>
-New Technology (up to $1000)
+New Technology (up to $1000, $50-100/mth)
 <br>Massive Infrastructure ($43B)
 <br>Personal/Political Opinion
 <br>Value in corporate culture
@@ -38,6 +39,7 @@ New Technology (up to $1000)
 
 Value varies by person (is subjective)
 <br>Value is multi-dimensional (is complex; 12 dimensions)
+<br>Value is a process (to value) and an outcome (the value)
 <br>Value applies to the big and the small
 <br>Value shifts over time - the value conversation - value management
 <br>Value thinking as culture - value leadership
