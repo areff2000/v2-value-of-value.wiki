@@ -54,14 +54,15 @@ Value is incompletely understood:
 
 ## Why is value important?
 
-Data:
-- Kim and Mauborgne (2005): successful innovation shows a "leap in value" p.12 for consumers.
+Data from my PhD literature:
+- Kim and Mauborgne (2005)^^: successful innovation shows a "leap in value" p.12 for consumers.
 - Schumpeter (1934, p.12): sees innovation as "useful things... to satisfy [consumer] needs" i.e. value creating
 - Porter and Kramer (2011); argue for redefining corporate focus from 'just' profit to creating shared value
 - Drucker (1999): value is important to explain the action of firms: "The starting point [of management] has to be what consumers value" (p.85)
 - Vargo and Lusch (2004, 2008): FP10 "Value is always uniquely and phenomenologically determined by the beneficiary" i.e. the customer only determines value - value is subjective
 - #tweet Why is #Value important? #value is personal, social, emotional, complex (many dimensions), dynamic (sensitive to new information) >> $$,#gdp, behavioural economics (irrationality), design, customer satisfaction
 
+NB: ^^ - see [References](https://github.com/areff2000/v2-value-of-value/wiki/Value-References).
 
 ## What is value?
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">What is <a href="https://twitter.com/hashtag/value?src=hash">#value</a>? A grounded theory which explains why consumers adopt new technology, like smartphones. <a href="https://twitter.com/hashtag/phd?src=hash">#phd</a> <a href="https://twitter.com/uqbs">@uqbs</a> <a href="https://t.co/HeOE8neH0Y">https://t.co/HeOE8neH0Y</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/826398017729093632">January 31, 2017</a></blockquote> 
@@ -133,10 +134,12 @@ While relevant information and experience is accumulating, with no shift in atti
 - compare: thesis question - how did you come to have your X (smartphone)? i.e. tell me a story
 
 ## [The History of Value](https://github.com/areff2000/v2-value-of-value/wiki/History-of-Value)
-- Aristotle (Gordon 1964), Adam Smith (1776), Ricardo, Marx, Bailey (1825), Baudrillard (1985)
+- Aristotle (Gordon 1964)^^, Adam Smith (1776), Ricardo, Marx, Bailey (1825), Baudrillard (1985)
 - Schumpeter, Porter and Kramer, Kim and Mauborgne (2005), Vargo and Lusch (2004; co-creation)
 - Mick and Fourier, Richins (1995), Zeithaml (1988), Flint et al. (2002), AMA
 - Value vs disruptive innovation, vs agile innovation, vs diffusion of innovation, vs open innovation, vs design, vs lean innovation
+
+NB: ^^ - see [References](https://github.com/areff2000/v2-value-of-value/wiki/Value-References).
 
 ## The Value of Value<br>
 ### The impact of value: Value Management** 
