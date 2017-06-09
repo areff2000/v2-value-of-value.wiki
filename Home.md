@@ -3,6 +3,7 @@
 [is a 75pp eBook to publish by end 2017.](http://valman.blogspot.com.au/2017/01/the-little-book-of-value.html) 
 - Community Version $free (when you contribute your Value story).  
 - How to contribute? Post a reply on the [blog](http://valman.blogspot.com.au/2017/01/the-little-book-of-value.html). Mail me at: areff2000 [at] yahoo.com. Tweet me at [@valuemgmt](http://twitter.com/valuemgmt).
+![Cover page](https://raw.githubusercontent.com/areff2000/v2-value-of-value/master/cover.jpg)
 
 History
 - 9.6.17
