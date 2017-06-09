@@ -23,9 +23,9 @@ Thesis Poster for DRUID Innovation Conference; Copenhagen 2008. Paper [here](htt
 <caption>Figure 5 - A simplified model of Value concepts emerging from Smartphone data</caption>
 
 
-![A complex model of Value (PhD 2011)](http://1.bp.blogspot.com/-0Cqow6URI14/TnaAHuNWH8I/AAAAAAAAAO8/w5vnp9PE9ws/s400/complexValueModelFerrers2011.JPG)
+![A complex model of Value (PhD 2011)](http://1.bp.blogspot.com/-0Cqow6URI14/TnaAHuNWH8I/AAAAAAAAAO8/w5vnp9PE9ws/s400/complexValueModelFerrers2011.JPG)[Enlarge](https://github.com/areff2000/v2-value-of-value/wiki/Picturing-the-Value-Process)
 <caption>Figure 6 - A comprehensive model of Value concepts emerging from Smartphone data</caption>
-[Larger Version](https://github.com/areff2000/v2-value-of-value/wiki/Picturing-the-Value-Process)
+
 
 ### The dynamics of value
 ![Value as a resolution of forces I (2011)](http://2.bp.blogspot.com/-hbCdkWV0p5Y/Tc-UcGYos-I/AAAAAAAAANM/GbB4BrBD8T0/s320/rose-window-003Annot.jpg) [Post](http://valman.blogspot.com.au/2011/05/value-as-resolution-of-forces.html) [Post](http://valman.blogspot.com.au/2011/05/value-as-resolution-of-forces.html)
