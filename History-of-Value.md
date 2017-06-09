@@ -8,7 +8,7 @@
  - value of public/conspicuous consumption (cf Veblen)
 - Adam Smith 1776; 
  - use value vs scarcity; water vs diamonds - water useful but not scarce, diamonds not so useful but scarce; cf hardest stone, value of beauty, to a thirsty man water is more valuable
-- Marx 1870^^; labour theory of value - something's value depends on the amount of labour contained in its production; value as an objective fact
+- Marx 1865^^; labour theory of value - something's value depends on the amount of labour contained in its production; value as an objective fact
 - W 1825; value is what someone is prepared to pay for something; value as subjective e.g. art, beauty
 - Kim and Mauborgne 2005; value innovation; for an innovation to be successful it must add value for the consumer, while removing unwanted costs to create a profit for the supplier e.g. Cirque Du Soleil (more than a circus, theatre and acrobatics, which removing costs of animals)
 - Schumpeter (1908, 1944); creative destruction, entrepreneurship
