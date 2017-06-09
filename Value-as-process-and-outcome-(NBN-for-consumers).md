@@ -7,6 +7,7 @@ The Australian Government is committed to completing the National Broadband Netw
 The design of a multi-technology mix NBN will be guided by the Government’s policy objectives of providing download data rates (and proportionate upload rates) of at least 25 megabits per second to all premises and at least 50 megabits per second to 90 per cent of fixed line premises as soon as possible.
 </blockquote>
 Source: [NBN Statement of Expectations](https://www.communications.gov.au/departmental-news/statement-expectations-nbn-co)
+What's missing? The consumer experience is not part of the goal. So there is no for instance, "at high levels of consumer satisfaction."
 
 ## Consuming the NBN
 NBN takes place over many years, to reach the 10M plus premises in Australia. In this year (2017), some 2.3M premises will be passed by the network in suburbs and towns (Brownfields locations) - NBN Corporate Plan (2017), bring the rollout to 50% of Australian premises. Next year, even more are planned to be passed during the year, bringing the rollout close to 80% complete. See data [here](http://bit.ly/2kyX4gD).
