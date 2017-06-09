@@ -117,7 +117,7 @@ In marketing textbooks (add cite) a decision is shown as a box, as an activity. 
 While relevant information and experience is accumulating, with no shift in attitude, **value is slow**. In the smartphones value process model, there are a number of processes which take place, including: exploring, comparing, listening to messages from social network. A buildup of tension, like static, is value occurring slowly, until in a flash of discharge, the value potential is crystallised into value action. The slow part of the value process I characterise as 'waiting'. The fast part of the process I characterise as a value shift, or a shift in attitude. A single piece of information can trigger the value shift, like the straw which broke the camel's back.
 
 ## Value language:
-- Subject, Object, Verb -> Value/r, Value Object, Attitude
+- Subject, Object, Verb -> Value/r, Value Object, Attitude; I love my wife, texting just shits me, iPad Pro is too expensive.
 - examples; this book, that bird, my wife, Spin Out; a movie, Trump
 - "A cynic... knows the price of everything and the value of nothing... and a sentimentalist... sees an absurd value in everything, and doesn’t know the market price of any single thing"; [Oscar Wilde](http://www.goodreads.com/quotes/454-a-cynic-is-a-man-who-knows-the-price-of) - Lady Windermere's Fan, [Third Act](http://www.gutenberg.org/files/790/790-h/790-h.htm).
 
