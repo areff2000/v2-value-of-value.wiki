@@ -3,3 +3,4 @@
 This model is the visual representation of the grounded theory of Value. Ferrers (2013) PhD, p.A26 in Appendix 14. This is last page of the thesis. This image is CC_BY-SA. Image available at: [https://doi.org/10.6084/m9.figshare.680002.v9](https://doi.org/10.6084/m9.figshare.680002.v9).
 
 ![Value Model](https://c1.staticflickr.com/1/446/32551961081_d9c914ede8_b.jpg)
+<caption>Image: CC-BY-SA: Ferrers, R. (2013). Available online at: [https://doi.org/10.6084/m9.figshare.680002.v9](https://doi.org/10.6084/m9.figshare.680002.v9)</caption>
