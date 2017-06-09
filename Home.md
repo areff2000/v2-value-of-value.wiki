@@ -4,7 +4,7 @@
 - Community Version $free (when you contribute your Value story).  
 - How to contribute? Post a reply on the [blog](http://valman.blogspot.com.au/2017/01/the-little-book-of-value.html). Mail me at: areff2000 [at] yahoo.com. Tweet me at [@valuemgmt](http://twitter.com/valuemgmt).
 
-<p><img src="https://raw.githubusercontent.com/areff2000/v2-value-of-value/master/cover.jpg" width=200 height=300></p>
+<p align="center"><img src="https://raw.githubusercontent.com/areff2000/v2-value-of-value/master/cover.jpg" width=200 height=300></p>
 
 History
 - 9.6.17 Minor edits to consumer NBN case.
