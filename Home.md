@@ -119,6 +119,7 @@ While relevant information and experience is accumulating, with no shift in atti
 ## Value language:
 - Subject, Object, Verb -> Value/r, Value Object, Attitude
 - examples; this book, that bird, my wife, Spin Out; a movie, Trump
+- "A cynic... knows the price of everything and the value of nothing... and a sentimentalist... sees an absurd value in everything, and doesn’t know the market price of any single thing"; [Oscar Wilde](http://www.goodreads.com/quotes/454-a-cynic-is-a-man-who-knows-the-price-of) - Lady Windermere's Fan, Third Act.
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Examples of <a href="https://twitter.com/hashtag/value?src=hash">#value</a> -&gt; Bobby Kennedy speech on failings of <a href="https://twitter.com/hashtag/gdp?src=hash">#gdp</a> &quot;measures everything except that which is worthwhile&quot; <a href="https://t.co/MvwlKb4JGg">https://t.co/MvwlKb4JGg</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/825896955020611584">January 30, 2017</a></blockquote> 
 
