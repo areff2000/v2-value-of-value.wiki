@@ -7,7 +7,7 @@
 ![Cover page](https://raw.githubusercontent.com/areff2000/v2-value-of-value/master/cover.jpg)
 
 History
-- 9.6.17
+- 9.6.17 Minor edits to consumer NBN case.
 - 28.4.17 24pp. Minor edits. Case 5 (Value as process - consumer NBN) in progress 3pp. Pickup - add reality of using NBN, install process, Shifting value with more information.
 - 13.4.17 21pp. Editing Homepage. 
 - 17.3.17 21pp. text Case 4 (Value of SkyRail) in progress 2pp. Pickup - more examples of Value Language, opposition.
