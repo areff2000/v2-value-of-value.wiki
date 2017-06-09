@@ -91,7 +91,7 @@ Data:
  * P7: Value is path dependent
  * P8: Value may involve input from others
  * P9: Value causes purchasing
-### **2013** thesis at [Figshare](https://doi.org/10.6084/m9.figshare.680002.v8), p.122-144.
+### **2013** published PhD thesis at [Figshare](https://doi.org/10.6084/m9.figshare.680002.v8), p.122-144.
  * Hyp 1.Value is closely linked to consumer actions with new technology.
  * Hyp 1a.Losing value is more closely linked to action than gaining value.
  * Hyp 2.Value has multiple and conflicting meanings.
