@@ -80,8 +80,8 @@ Data:
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">What is <a href="https://twitter.com/hashtag/value?src=hash">#value</a>? Includes tangibles and <a href="https://twitter.com/hashtag/intangible?src=hash">#intangible</a> benefits and costs...</p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/826184905960808448">January 30, 2017</a></blockquote> 
 
-## Value Propositions: 
-### **2006** (Link - [phd Home, Tentative Thesis](http://web.archive.org/web/20070830094840/http:/www.thejoie.com.au/phd/))
+## Value Propositions: an evolution
+### **2006** (Link - [Tentative PhD Thesis](http://web.archive.org/web/20070830094840/http:/www.thejoie.com.au/phd/))
  * P1: Value is dynamic
  * P2: Value changes on the assessment of new information
  * P3: Value is different for different people
@@ -99,7 +99,7 @@ Data:
  * Hyp 3a.Consumers express attitude at two value levels; as relating to multiple specific value meanings and as a single overall attitude summarising value generally.
  * Hyp 4.[Closing](https://github.com/areff2000/v2-value-of-value/wiki/Glossary) is an important value practice and simplicity is an important value meaning.
  * Hyp 5.Value is more closely linked to emotion than goals.
-- later data: Spin Out, Where are the jobs?, lessons from smartphones, NBN
+- <a href="https://github.com/areff2000/v2-value-of-value/wiki/Value-in-Practice">later data</a>: Spin Out, Where are the jobs?, lessons from smartphones, NBN
 
 ## Value paradoxes:
 ### <a name="simple">Value is complex/simple</a>.
