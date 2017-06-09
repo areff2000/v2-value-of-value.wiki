@@ -38,7 +38,7 @@ The new service I ordered is close to ten times faster than my current service (
 ### Community
 Our neighbours pay double what we pay for a faster service (30mbps) on a two year contract. In our house, we are not interested to pay such a high monthly price. They are a family with teenage boys, so have higher needs than ours, with two adults and a five year old. Netflix is the highest consuming current online activity. The next highest bandwidth using activity is likely software and smartphone/tablet app updates.
 
-Our neighbours on the other side might need some tech help. They have teenage children, but don't know how to connect their printer to their computer. They have reached out to sound me out about helping them with tech things. I said, "knock on my door anytime."
+Our neighbours on the other side might need some tech help. The neighbours have teenage children, but don't know how to connect their printer to their computer. They have reached out to sound me out about helping them with tech things. I said, "knock on my door anytime."
 
 ### Reliability
 Will the new service drop out? Will network speeds vary depending on time of the day? This unknown reliability of the new service leaves me a little anxious about the future outcome.
