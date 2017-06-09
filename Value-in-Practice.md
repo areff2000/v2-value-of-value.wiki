@@ -2,7 +2,7 @@
 In this section, ten examples / cases of value are explored/investigated.
 
 1. [Value of smartphones to consumers](https://github.com/areff2000/v2-value-of-value/wiki/Value-in-smartphones-(2004-to-2013)); value dimensions, variation by consumer
-2. Value of broadband (the NBN) to consumers - value as a process and an outcome
+2. [Value of broadband (the NBN) to consumers](https://github.com/areff2000/v2-value-of-value/wiki/Value-as-process-and-outcome-(NBN-for-consumers)) - value as a process and an outcome
 3. [Value of national broadband - NBN](https://github.com/areff2000/v2-value-of-value/wiki/Value-of-National-Broadband-(the-Australian-NBN)); FTTP vs FTTN; current value vs future value; gigabit speeds. Comparing expert and political party opinions and approaches - what value types do they emphasise? Two multi-dimensional value analysis tools - radar/aster plot. The Value Flower tool.
 4. Value of ["denting the universe"](https://github.com/areff2000/v2-value-of-value/wiki/Value-in-denting-the-universe-(Apple)) - Apple; value management, value leadership.
 5. [Level Crossing](https://github.com/areff2000/v2-value-of-value/wiki/Value-of-local-infrastructure-(SkyRail)) Project; value of local train infrastructure; talking value.
