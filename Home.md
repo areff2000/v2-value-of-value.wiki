@@ -7,6 +7,7 @@
 <p align="center"><img src="https://raw.githubusercontent.com/areff2000/v2-value-of-value/master/cover.jpg" width=200 height=300><a href="http://zerotoonebook.com">Cover inspiration</a></p>
 
 History
+- 7.7.17 Reflection on what done so far... is it working. Am I getting useful content, detail.
 - 9.6.17 Minor edits to consumer NBN case, and main pages.
 - 28.4.17 24pp. Minor edits. Case 5 (Value as process - consumer NBN) in progress 3pp. Pickup - add reality of using NBN, install process, Shifting value with more information.
 - 13.4.17 21pp. Editing Homepage. 
