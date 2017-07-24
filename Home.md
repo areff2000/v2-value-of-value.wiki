@@ -62,6 +62,9 @@ Data from my PhD literature:
 - Schumpeter (1934, p.12): sees innovation as "useful things... to satisfy [consumer] needs" i.e. value creating
 - Porter and Kramer (2011); argue for redefining corporate focus from 'just' profit to creating shared value
 - Drucker (1999): value is important to explain the action of firms: "The starting point [of management] has to be what consumers value" (p.85)
+<blockquote>
+In 1954, Peter Drucker offered one such solution (to why does a firm exist) in his book, The Practice of Management, (HarperCollins). “There is only one valid definition of business purpose,” he wrote unequivocally: “to create a customer.” It is the customer,” Drucker wrote, “who determines what a business is. For it is the customer, and he alone, who through being willing to pay for a good or for a service, converts economic resources into wealth, things into goods. What the business thinks it produces is not of first importance—especially not to the future of the business and to its success. What the customer thinks he is buying, what he considers ‘value’, is decisive—it determines what a business is, what it produces and whether it will prosper.”
+<br>Source: Forbes 17.07.17 Making Sense Of Shareholder Value: 'The World's Dumbest Idea' </blockquote>
 - Vargo and Lusch (2004, 2008): FP10 "Value is always uniquely and phenomenologically determined by the beneficiary" i.e. the customer only determines value - value is subjective
 - #tweet Why is #Value important? #value is personal, social, emotional, complex (many dimensions), dynamic (sensitive to new information) >> $$,#gdp, behavioural economics (irrationality), design, customer satisfaction
 
