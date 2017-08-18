@@ -6,7 +6,7 @@ In this section, ten examples / cases of value are explored/investigated.
 3. [Value of national broadband - NBN](https://github.com/areff2000/v2-value-of-value/wiki/Value-of-National-Broadband-(the-Australian-NBN)); FTTP vs FTTN; current value vs future value; gigabit speeds. Comparing expert and political party opinions and approaches - what value types do they emphasise? Two multi-dimensional value analysis tools - radar/aster plot. The Value Flower tool.
 4. Value of ["denting the universe"](https://github.com/areff2000/v2-value-of-value/wiki/Value-in-denting-the-universe-(Apple)) - Apple; value management, value leadership.
 5. [Level Crossing](https://github.com/areff2000/v2-value-of-value/wiki/Value-of-local-infrastructure-(SkyRail)) Project; value of local train infrastructure; talking value.
-6. Happy wife: happy life - the value of partnership. Small things matter.
+6. [Happy wife: happy life](https://github.com/areff2000/v2-value-of-value/wiki/Happy-Wife:-Happy-Life---the-value-of-partnership) - the value of partnership. Small things matter.
 7. Obama vs Trump; State of the Union (address to Joint Session of Congress) - [What do they value?](https://github.com/areff2000/v2-value-of-value/wiki/Value-in-Presidential-speeches)
 Text now available: [Trump](http://edition.cnn.com/2017/02/28/politics/donald-trump-speech-transcript-full-text/) (2017) | [Obama](https://obamawhitehouse.archives.gov/the-press-office/remarks-president-barack-obama-address-joint-session-congress) (2009)
 8. Movies with friends. Yet to add.
