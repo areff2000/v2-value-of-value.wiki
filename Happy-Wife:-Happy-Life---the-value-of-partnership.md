@@ -6,6 +6,7 @@ Anyway my wife, let's just call her Ed, when I first met her was much taken when
 
 Like any woman (I imagine), Ed is complex. Sweet, strong, sassy, thoughtful, gentle, kind, tyrannical, fierce, brave, fearful, forgetful. Loving. 
 
+##Pillars of Value
 I wanted to share some of the pillars that have served our partnership well over the years:
 1. "Happy Wife, Happy Life" - goes without saying. Ed is the boss. When the boss is happy, the family is happy.
 2. Share the load. No one wants to feel taken for granted. But the work is a gift, given without thought of compensation. You aren't buying your partners love. It's not a deal. It's a gift given because you love her. And if she reciprocates great, if not, that's fine too.
@@ -15,3 +16,9 @@ I wanted to share some of the pillars that have served our partnership well over
 - 3b. "The Crap card". I love to joke. Sometimes they don't work. Sometimes I say things which sound funny in my head but just turn out to be offensive. We have negotiated a solution. A crap card takes back, without penalty, something said, so long as played almost immediately. Occasionally a wry eyebrow and a "I think you should crap card that" indicates the value of the crap card. Similar to 
 4. Leave arguments outside the bedroom. The bedroom is a haven for physical and intimate contact (see 2. above). Better still sort out the arguments before you get into the bedroom. I can't recall an argument lasting longer than hours, let alone days, so can't remember going to bed with an issue unresolved.
 5. Play to your strengths. We call them ministries in our house. Let each of you be in charge of what you are best at, and let the other help if they want. I am Minister of Records, because Ed forgets things. Ed is Minister of Style because she can tell if my outfit looks like aliens have landed.
+
+##What does marriage have to do with value?
+Marriage is a non-financial exchange of time. What in our society we call a bundle of duties, rights and powers, in reality is an emotional conversation of gifts, physical, emotional and social contact for mutual benefit. I love my wife because she makes me a better person, and I know I make her life easier (and hopefully better) too. She would say "of course
+
+###Marriage is value creating and value disturbing. 
+I remember comparing meeting Ed, with being knocked over by a train. That is the kind of impact she had on my life. Everything was thrown in the air. Nothing made sense any more. My value had unlocked. And I didn't feel comfortable, settled you might say, until the uncertainty, the heady intoxication of engagement, the emotional intensity of rebuilding your life after a massive emotional shock. Over a few weeks, (and I might be an extreme case) I resigned my job, moved cities, transferring to the same company in the new city, and moved in with Ed. She was also shocked (on occasions) when I arrived, and I quickly (and briefly) moved out again so she could process the change. Within six months we were married though we had not planned it so. A family illness accelerated our plans.
