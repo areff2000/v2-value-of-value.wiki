@@ -29,6 +29,7 @@ NBN - the national infrastructure<br>
 Trump vs Obama
 <br>Apple
 <br>Train line upgrade
+<br>Happy wife
 <br>Movies with friends - App
 </td><td>
 New Technology ($1000, $50-100/mth)
@@ -47,6 +48,7 @@ Value varies by person (is subjective)
 <br>Value thinking as culture - value leadership
 <br>Disruption vs engagement - Value Management 
 <br>Value in community sharing - local engaging
+<br>Marriage a one to one value exchange
 
 </td></tr></table>
 
