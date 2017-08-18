@@ -18,7 +18,17 @@ I wanted to share some of the pillars that have served our partnership well over
 5. Play to your strengths. We call them ministries in our house. Let each of you be in charge of what you are best at, and let the other help if they want. I am Minister of Records, because Ed forgets things. Ed is Minister of Style because she can tell if my outfit looks like aliens have landed.
 
 ## What does marriage have to do with value?
-Marriage is a non-financial exchange of time. What in our society we call a bundle of duties, rights and powers, in reality is an emotional conversation of gifts, physical, emotional and social contact for mutual benefit. I love my wife because she makes me a better person, and I know I make her life easier (and hopefully better) too. She would say "of course
+Marriage is a non-financial exchange of time. What in our society we call a bundle of duties, rights and powers, in reality is an emotional conversation of gifts, physical, emotional and social contact for mutual benefit. I love my wife because she makes me a better person, and I know I make her life easier (and hopefully better) too. She would say "of course... don't talk nonsense to say otherwise."
 
 ### Marriage is value creating and value disturbing. 
-I remember comparing meeting Ed, with being knocked over by a train. That is the kind of impact she had on my life. Everything was thrown in the air. Nothing made sense any more. My value had unlocked. And I didn't feel comfortable, settled you might say, until the uncertainty, the heady intoxication of engagement, the emotional intensity of rebuilding your life after a massive emotional shock. Over a few weeks, (and I might be an extreme case) I resigned my job, moved cities, transferring to the same company in the new city, and moved in with Ed. She was also shocked (on occasions) when I arrived, and I quickly (and briefly) moved out again so she could process the change. Within six months we were married though we had not planned it so. A family illness accelerated our plans.
+I remember comparing meeting Ed, with being knocked over by a train. That is the kind of impact she had on my life. Everything was thrown in the air. Nothing made sense any more. My value had unlocked. And I didn't feel comfortable, settled you might say, until the uncertainty, the heady intoxication of engagement, the emotional intensity of rebuilding your life after a massive emotional shock. Over a few weeks, (and I might be an extreme case) I resigned my job, moved cities, transferring to the same company in the new city, and moved in with Ed. She was also shocked (on occasions) when I arrived, and I quickly (and briefly) moved out again so she could process the change. Within six months we were married though we had not planned it so. 
+
+### Marriage is working together for agreed outcomes.
+I remember thinking long term - buying cutlery that would last decades, for our wedding present.
+We constantly negotiate where we are going:
+- holidays
+- jobs
+- what movie to see 
+- what we are eating
+- who we are seeing
+- what we hope to buy in the future; cars, tvs
