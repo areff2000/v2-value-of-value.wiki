@@ -9,6 +9,7 @@ The Little Book of Value [is a 75pp eBook to publish by end 2017.](http://valman
 <p align="center"><img src="https://raw.githubusercontent.com/areff2000/v2-value-of-value/master/cover.jpg" width=200 height=300><a href="http://zerotoonebook.com">Cover inspiration</a></p>
 
 History
+- 15.9.17 Add intro to home page. Add pdf version to downloads.
 - 18.8.17 Happy Wife: Happy Life (Value of partnership 121); Case 6 (in draft)
 - 13, 19, 21.7.17 Export writing to iBooks Author. Also ePub version now <a href="https://github.com/areff2000/v2-value-of-value">loaded and available</a>.
 - 7.7.17 Export writing to date as pdf (43pp), pub (188pp). Look at leanpub.com ($99). Load to iBooks Author (76pp).
