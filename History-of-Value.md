@@ -19,7 +19,7 @@
 5. Schumpeter (1908/34, 1944); creative destruction, entrepreneurship - (Ferrers 2013, p.152) innovation as novelty, innovation as "useful things... to satisfy [consumer] needs" (Schumpeter 1934, p.12) and innovation as "new combinations ... are necessarily more advantageous" (Schumpeter 1934, p.129). So value is novel, satisfies needs and adds advantage. Also the entrepreneur is driven by "joy of creating, getting things done or simply of exercising oner's energy and ingenuity" (Schumpeter 1934, p.93). Here the creating something new is evidenced by an emotional "joy", which is of personal value to the entrepreneur, and I argue for the consumer. Value is emotional.
 
 
-6. Christensen (1995) Disruptive innovation, adds a new dimension to value e.g. smaller disk drives, notwithstanding they were slower, less reliable, smaller capacity; (2003); jobs to be done theory. A person buys a hole (service or outcome; job to be done) not a drill (product).
+6. Christensen (1995) Disruptive innovation, adds a new value dimension to current product performance e.g. smaller disk drives, notwithstanding they were slower, less reliable, smaller capacity; (2003); jobs to be done theory. A person buys a hole (service or outcome; job to be done) not a drill (product).
 
 7. Vargo and Lusch (2004); everything is a service, including products. It is the end user benefit that is paramount. Co-creation of value. If everything is a service, you need to know what a customer wants to service that need. Beyond products where they are all the same, and independent of the customer's needs.
 
