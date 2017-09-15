@@ -25,7 +25,8 @@
 
 8. Kim and Mauborgne 2005; value innovation; for an innovation to be successful it must add value for the consumer, while removing unwanted costs to create a profit for the supplier e.g. Cirque Du Soleil (more than a circus, theatre and acrobatics, which removing costs of animals)
 
-9. Steve Jobs (Isaacson 2011); built a business that "delights customers" and "inspires employees". As I say in Ferrers (2013, p.vii), I can think of no better definition of value.
+9. Steve Jobs (Isaacson 2011); built a business that "delights customers" and "inspires employees". As I say in Ferrers (2013, p.vii), I can think of no better definition of value. Current Apple CEO, Tim Cook echoes the sentiment saying ([Panzarino](https://thenextweb.com/apple/2011/08/25/tim-cooks-letter-to-apple-employees-i-love-apple/) 2011):
+<blockquote>"We are going to continue to make the best products in the world that delight our customers and make our employees incredibly proud of what they do."</blockquote>
 
 10. Porter (2012); shared value economy
 
