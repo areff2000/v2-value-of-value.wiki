@@ -83,6 +83,7 @@ NB: ^^ - see [References](https://github.com/areff2000/v2-value-of-value/wiki/Va
 Data:
 - Value has an audience. Tabitha, the management consultant who wants to know about value, and apply it in her Market Research work.
 - compare value to profit, GDP, productivity, cost/benefit, risk/return.
+- Value has multiple, conflicting meanings e.g. power vs beauty, function vs reliability, price vs time (see Value Proposition; H2 below).
 - #tweet 2006 Value explains consumers' decision to adopt new technology. A successful tech adds value. #LBOV http://web.archive.org/web/20070830094840/http:/www.thejoie.com.au/phd/
 - #tweet 2006 A failed new technology/product/policy fails to add #value. Little Book of Value - #LBOV
 - #tweet V is a grounded theory to explain why consumers adopt new technology, such as smartphones.
