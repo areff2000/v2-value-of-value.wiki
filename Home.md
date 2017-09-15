@@ -60,6 +60,7 @@ Value is incompletely understood:
 - Gummerus (2013, p.20): "competing conceptualisations of customer value but **no consensus exists**... value research remains 'an area of continuing ambiguity... with no clear theroretical anchor'... customer value as a concept lacks clarity"  
 - Domegan et al. (2012): "opportunity... by conceptualising more precisely the valuing activities of subjects, objects to be valued...and how impacted by various forms of value" p.208 
 - Vargo, Magion and Akaka (2008); "exploration of value co-creation raises... questions... what exactly are the processes involved in value creation" p.151 ( in #2)
+See Value [References](https://github.com/areff2000/v2-value-of-value/wiki/Value-References).
 
 ## Why is value important?
 
