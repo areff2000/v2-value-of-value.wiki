@@ -1,4 +1,6 @@
 # Welcome to the The Little Book of Value wiki!
+This book is about value; what value is, why do people value things, what is value creation, how does value work. In my research, I seek to learn how to measure and manage value and value creation (to better understand innovation as a complex dynamic system). This book is a practitioners guide, a case book, to understanding value. If you would like to share your value story see 'How to contribute' below.
+
 \#LBOV \#LBOvalue \#LittleBookofValue The Little Book of Value 
 [is a 75pp eBook to publish by end 2017.](http://valman.blogspot.com.au/2017/01/the-little-book-of-value.html) 
 - Community Version $free (when you contribute your Value story).  
