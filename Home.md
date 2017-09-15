@@ -87,6 +87,7 @@ Data:
 - #tweet 2006 A failed new technology/product/policy fails to add #value. Little Book of Value - #LBOV
 - #tweet V is a grounded theory to explain why consumers adopt new technology, such as smartphones.
 - Design Behar (2017) vs Design Rams (1970s) - Is my design good design? Behar. 30.1.17 Fast Co Design.
+Value and design cover a lot of similar ground e.g. Value/design is simple, aesthetic, useful, long-lasting. Click the tweet pic (link below), to see Rams [10 Principles](https://www.vitsoe.com/gb/about/good-design) of Good Design (late 70s).
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr"><a href="https://twitter.com/hashtag/Rams?src=hash">#Rams</a> good <a href="https://twitter.com/hashtag/design?src=hash">#design</a> is.... <a href="https://twitter.com/hashtag/value?src=hash">#value</a> <a href="https://t.co/SyZgitmmbJ">pic.twitter.com/SyZgitmmbJ</a></p>&mdash; Richard Ferrers (@ValueMgmt) <a href="https://twitter.com/ValueMgmt/status/748064218973249536">June 29, 2016</a></blockquote> 
 
