@@ -26,7 +26,7 @@ C1 = satisfaction of users of Research Data (statistical sample)
 Satisfaction question: how satisfied overall are you with X? 
 Where X is the value target.
 
-Can apply same formula to ANDS.
+Can apply same formula to ANDS or any NCRIS facility or NCRIS as a whole.
 
 ## Question: 
 Not sure how to apply formula to
