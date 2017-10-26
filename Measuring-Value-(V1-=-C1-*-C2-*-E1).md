@@ -9,7 +9,7 @@ An update on some thoughts I had today (30.9.14):<br>
 A step forward today with a number to track intangible value outputs, I call V1.
 The Value of Research Data to the Nation is about V50. the 50th iteration.
 
-## V1 = C1 * C2 * E1
+## V1 = C1 * C2 * E1; value created or destroyed
 where C1 =  satisfaction of customers, who consume or co-create value offerings (1-5 scale)/3 (avg of scale) 
 
 where C2 = C3 (co-contribution of customers ($ or FTEs)) divided by (/) I1 (investment of value target; $ or FTE equivalents)
