@@ -17,7 +17,7 @@ where C2 = C3 (co-contribution of customers ($ or FTEs)) divided by (/) I1 (inve
 where E1 = satisfaction of employees, who create value offerings (1-5 scale)/3 (avg of scale)
 
 V1 will be a percentage; effort added / effort$ input multiplied by a satisfaction loading for inputs (E1) and outputs (C1).
-So V1 at 100% indicates value returned equivalent to $ invested. Where V1 is 150%, then $ invested are amplified by co-contribution and satisfaction. Where V1 is 75%, then co-contribution or satisfaction is weak.
+So V1 at 100% indicates value returned equivalent to $ invested. Where V1 is 150%, then $ invested are amplified by co-contribution and satisfaction - value is being created. Where V1 is 75%, then co-contribution or satisfaction is weak - value is being destroyed.
 
 When measuring Research Data for the Nation, then: I1 = $9B, plus international $.
 C2 = co-investment by funding recipients; unfunded effort on research project
