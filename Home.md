@@ -5,7 +5,8 @@ This project is an online collaborative book project, partnering innovation rese
 
 \#LBOV \#LBOvalue \#LittleBookofValue 
 The Little Book of Value [is a 75pp eBook to publish by end 2017.](http://valman.blogspot.com.au/2017/01/the-little-book-of-value.html) 
-- Community Version $free (when you contribute your Value story).  Draft [epub](https://github.com/areff2000/v2-value-of-value/blob/master/LBOV_text210717.epub) | [pdf](https://github.com/areff2000/v2-value-of-value/blob/master/LBOV_070717.pdf) | [all](https://github.com/areff2000/v2-value-of-value). 
+- Community Version $free (when you contribute your Value story).  
+- Draft at June '17: [epub](https://github.com/areff2000/v2-value-of-value/blob/master/LBOV_text210717.epub) | [pdf](https://github.com/areff2000/v2-value-of-value/blob/master/LBOV_070717.pdf) | [all](https://github.com/areff2000/v2-value-of-value). 
 - How to contribute? Post a reply on the [blog](http://valman.blogspot.com.au/2017/01/the-little-book-of-value.html). Mail me at: areff2000 [at] yahoo.com. Tweet me at [@valuemgmt](http://twitter.com/valuemgmt).
 
 <p align="center"><img src="https://raw.githubusercontent.com/areff2000/v2-value-of-value/master/cover.jpg" width=200 height=300><a href="http://zerotoonebook.com">Cover inspiration</a></p>
