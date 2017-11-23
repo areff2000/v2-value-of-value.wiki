@@ -12,8 +12,8 @@ The Little Book of Value [is a 75pp eBook to publish by end 2017.](http://valman
 <p align="center"><img src="https://raw.githubusercontent.com/areff2000/v2-value-of-value/master/cover.jpg" width=200 height=300><a href="http://zerotoonebook.com">Cover inspiration</a></p>
 
 History
-- 24.11.17 Exporting from Github to iBooks Author, for final editing.
-- 10.11.17 Clean up, ready for finalising. Testing [Gittobook](https://gittobook.org) as Git export to epub tool. Prefer iBooks Author for pdf epub export, printing.
+- 24.11.17 Exporting from Github to iBooks Author, for final editing. Export Chapter 2 - ...
+- 10.11.17 Clean up, ready for finalising. Testing [Gittobook](https://gittobook.org) as Git export to epub tool. Prefer iBooks Author for pdf epub export, printing. Export Chapter 1.
 - 27.10.17 (After four weeks in EU) Revising text. Sourcing images and permissions(??).
 - 15.9.17 Add intro to home page. Add pdf version to downloads.
 - 18.8.17 Happy Wife: Happy Life (Value of partnership 121); Case 6 (in draft)
