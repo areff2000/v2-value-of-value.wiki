@@ -6,6 +6,8 @@ Anyway my wife, let's just call her Ed, when I first met her was much taken when
 
 Like any woman (I imagine), Ed is complex. Sweet, strong, sassy, thoughtful, gentle, kind, tyrannical, fierce, brave, fearful, forgetful. Loving. 
 
+For a contrast see Quora - [Do you regret your marriage and why?](https://www.quora.com/Do-you-regret-your-marriage-and-why)
+
 ## Pillars of Value
 I wanted to share some of the pillars that have served our partnership well over the years:
 1. "Happy Wife, Happy Life" - goes without saying. Ed is the boss. When the boss is happy, the family is happy.
