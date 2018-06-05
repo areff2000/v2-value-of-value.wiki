@@ -13,6 +13,8 @@ The Little Book of Value [is a 75pp eBook to publish by end 2017.](http://valman
 
 History
 - Next steps - final editing for sense and cleaning up. Licensing pictures.
+- May '18; Apple ends support for iBooks Author; piloting copy in Pages.
+- March '18; writing Senate Submission on NBN using Observable [link](https://doi.org/10.6084/m9.figshare.6030926).
 - 24.11.17 Exporting from Github to iBooks Author, for final editing. Export Chapter 2 (short history), 3 (Case Intro), 4 (NBN consumer), 5(NBN infrastructure), 6 (Smartphones), 7(Apple), 8 (Skyrail), 9 (Happy Wife) - ...
 - 10.11.17 Clean up, ready for finalising. Testing [Gittobook](https://gittobook.org) as Git export to epub tool. Prefer iBooks Author for pdf epub export, printing. Export Chapter 1.
 - 27.10.17 (After four weeks in EU) Revising text. Sourcing images and permissions(??).
