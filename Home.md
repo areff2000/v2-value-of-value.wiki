@@ -13,7 +13,7 @@ The Little Book of Value [is a 75pp eBook to publish by end 2017.](http://valman
 
 History
 
-- SEE LITTLE BOOK OF VALUE - VOL.1 AT: <a href="https://doi.org/10.6084/m9.figshare.7376879">Figshare</a>.
+- SEE LITTLE BOOK OF VALUE - VOL.1 AT: <a href="https://doi.org/10.6084/m9.figshare.7376879">Figshare</a> (Dec '18).
 - Next steps - final editing for sense and cleaning up. Licensing pictures.
 - May '18; Apple ends support for iBooks Author; piloting copy in Pages.
 - March '18; writing Senate Submission on NBN using Observable [link](https://doi.org/10.6084/m9.figshare.6030926).
