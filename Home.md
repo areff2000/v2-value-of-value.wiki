@@ -12,6 +12,8 @@ The Little Book of Value [is a 75pp eBook to publish by end 2017.](http://valman
 <p align="center"><img src="https://raw.githubusercontent.com/areff2000/v2-value-of-value/master/cover.jpg" width=200 height=300><a href="http://zerotoonebook.com">Cover inspiration</a></p>
 
 History
+
+- SEE LITTLE BOOK OF VALUE - VOL.1 AT: <a href"https://doi.org/10.6084/m9.figshare.7376879">Figshare</a>.
 - Next steps - final editing for sense and cleaning up. Licensing pictures.
 - May '18; Apple ends support for iBooks Author; piloting copy in Pages.
 - March '18; writing Senate Submission on NBN using Observable [link](https://doi.org/10.6084/m9.figshare.6030926).
